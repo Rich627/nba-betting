@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:36:00-07:00",
+ "generated_at": "2026-11-29T14:35:42-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -287,7 +287,7 @@
   {
    "game_id": "2026-11-29_MIA@CLE",
    "game_date": "2026-11-29",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-11-29T20:30:00Z",
    "tw": "11/29(日) 13:30",
    "home": "CLE",
@@ -298,8 +298,8 @@
    "away_name": "Miami Heat",
    "home_en": "Cavaliers",
    "away_en": "Heat",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 47,
+   "away_score": 52,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T20:35:03Z",
@@ -447,7 +447,7 @@
   {
    "game_id": "2026-11-29_LAL@MEM",
    "game_date": "2026-11-29",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-11-29T21:00:00Z",
    "tw": "11/29(日) 14:00",
    "home": "MEM",
@@ -458,8 +458,8 @@
    "away_name": "Los Angeles Lakers",
    "home_en": "Grizzlies",
    "away_en": "Lakers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 16,
+   "away_score": 31,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T20:35:03Z",
@@ -593,7 +593,7 @@
   {
    "game_id": "2026-11-29_BOS@SAS",
    "game_date": "2026-11-29",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-11-29T21:00:00Z",
    "tw": "11/29(日) 14:00",
    "home": "SAS",
@@ -604,8 +604,8 @@
    "away_name": "Boston Celtics",
    "home_en": "Spurs",
    "away_en": "Celtics",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 19,
+   "away_score": 23,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T20:35:03Z",
@@ -754,23 +754,23 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:35:03Z",
-    "ml_home": 2.57,
+    "fetched_at": "2026-11-29T21:35:03Z",
+    "ml_home": 2.56,
     "ml_away": 1.54,
     "spread_line": 4.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
    "consensus": {
-    "home_win_prob": 0.289,
-    "pred_margin": -8.9,
-    "pred_total": 221.7,
+    "home_win_prob": 0.303,
+    "pred_margin": -7.6,
+    "pred_total": 223.6,
     "agreement": 1.0,
     "n_models": 7,
     "fav": "PHX",
     "fav_zh": "太陽",
     "fav_en": "Suns",
-    "fav_prob": 0.711
+    "fav_prob": 0.697
    },
    "models": [
     {
@@ -778,12 +778,12 @@
      "pick": "PHX",
      "pick_zh": "太陽",
      "pick_en": "Suns",
-     "home_win_prob": 0.28,
-     "pred_margin": -10.0,
-     "pred_total": 222.0,
+     "home_win_prob": 0.31,
+     "pred_margin": -7.0,
+     "pred_total": 223.0,
      "confidence": "med",
-     "reasoning": "Phoenix has the clearer matchup and availability advantages, especially against a depleted Utah frontcourt. Utah's poor home record and weaker recent efficiency make PHX the objective pick despite both teams entering on losing streaks.",
-     "reasoning_zh": "鳳凰城在對位與可用戰力上都有明顯優勢，尤其猶他前場主力缺陣。儘管兩隊目前都處於連敗，爵士低迷的主場戰績與較差的近期攻守效率，仍使太陽成為較合理的選擇。",
+     "reasoning": "Phoenix owns the better overall and recent form, and Utah's major absences deepen an already unfavorable efficiency matchup. Home court offers limited reassurance because the Jazz are 1-10 at home and have lost four straight.",
+     "reasoning_zh": "鳳凰城在整體與近期狀態上都較佳，而猶他多名主力缺陣，讓原本就不利的攻防效率對位更加惡化。爵士主場僅1勝10敗且正值4連敗，因此主場優勢的支撐有限。",
      "odds": 1.54,
      "result": null,
      "pnl": null
@@ -797,8 +797,8 @@
      "pred_margin": -7.0,
      "pred_total": 223.0,
      "confidence": "med",
-     "reasoning": "Utah is badly depleted without Markkanen and Jackson Jr. and has been one of the league's worst home teams. Phoenix holds a clear efficiency edge over the last 10 games. NBA variance and a modest Suns road profile keep this short of a lock, so the Suns win by roughly 7 points.",
-     "reasoning_zh": "爵士缺少馬卡寧與小傑克森，主場戰績僅1勝10敗，近況低迷。太陽近十場效率值明顯占優，但考量NBA比賽的變數及太陽普通的客場表現，預測太陽約贏7分。",
+     "reasoning": "Utah is badly depleted without Markkanen and Jaren Jackson Jr. and has been dreadful at home, while Phoenix holds a clear net-rating edge with rest even. Phoenix should win by roughly 6-8 points, slightly more than the market implies.",
+     "reasoning_zh": "爵士缺少馬卡寧與小傑克森，主場戰績僅1勝10敗，太陽在淨效率上明顯佔優且雙方休息天數相同。預期太陽約贏6至8分，略高於盤口預期。",
      "odds": 1.54,
      "result": null,
      "pnl": null
@@ -808,12 +808,12 @@
      "pick": "PHX",
      "pick_zh": "太陽",
      "pick_en": "Suns",
-     "home_win_prob": 0.28,
+     "home_win_prob": 0.25,
      "pred_margin": -10.0,
      "pred_total": 222.0,
      "confidence": "high",
-     "reasoning": "The Jazz are already struggling mightily with a 3-17 record and will now be without their top two frontcourt players, Lauri Markkanen and Jaren Jackson Jr. The Suns are relatively healthy and hold a significant statistical advantage on both ends of the floor. Expect Phoenix to capitalize on Utah's depleted roster and poor home form to secure a comfortable road victory.",
-     "reasoning_zh": "爵士目前的戰績僅有 3 勝 17 敗，且此役將缺少陣中兩大前場核心馬卡南（Lauri Markkanen）與傑克森（Jaren Jackson Jr.），戰力大打折扣。太陽陣容相對健康，且在攻防兩端的數據皆佔據明顯優勢。預期太陽能把握爵士人手短缺與主場表現低迷的機會，輕鬆在客場拿下勝利。",
+     "reasoning": "The Jazz are severely depleted without their top frontcourt duo, Lauri Markkanen and Jaren Jackson Jr., which will cripple both their scoring and defense. Phoenix comes in relatively healthy and boasts a significantly better net rating, making them heavy favorites against a Utah team that is just 1-10 at home.",
+     "reasoning_zh": "爵士隊在缺少主力前場雙核（馬卡南和傑克森）的情況下戰力大損，攻防兩端都將面臨嚴峻考驗。太陽隊陣容相對健康，且淨效率值明顯優於對手，面對主場戰績僅1勝10敗的爵士，太陽有極高的勝算。",
      "odds": 1.54,
      "result": null,
      "pnl": null
@@ -823,12 +823,12 @@
      "pick": "PHX",
      "pick_zh": "太陽",
      "pick_en": "Suns",
-     "home_win_prob": 0.3,
-     "pred_margin": -9.0,
-     "pred_total": 221.0,
+     "home_win_prob": 0.28,
+     "pred_margin": -8.0,
+     "pred_total": 222.0,
      "confidence": "med",
-     "reasoning": "Phoenix is the better team by form, health, and efficiency; Utah's home struggles and missing top scorers make an upset unlikely. Expect the Suns to control the game and win by around 9 points.",
-     "reasoning_zh": "鳳凰城太陽在近期狀態、健康程度與效率上都優於猶他爵士；爵士主場戰績不佳且缺少主力得分手，爆冷機會不高。預期太陽掌控比賽，以約9分差距獲勝。",
+     "reasoning": "Phoenix's healthier rotation and Utah's depleted frontcourt plus poor home record point to a road win, though Utah's home pace keeps the total moderate.",
+     "reasoning_zh": "鳳凰城太陽陣容較健康，猶他爵士缺少 Markkanen、Jackson Jr. 等主力且主場戰績僅 1 勝 10 敗，量化模組也偏向太陽，因此預測太陽客場取勝。",
      "odds": 1.54,
      "result": null,
      "pnl": null
@@ -838,12 +838,12 @@
      "pick": "PHX",
      "pick_zh": "太陽",
      "pick_en": "Suns",
-     "home_win_prob": 0.25,
-     "pred_margin": -8.0,
-     "pred_total": 218.0,
+     "home_win_prob": 0.32,
+     "pred_margin": -6.0,
+     "pred_total": 228.0,
      "confidence": "high",
-     "reasoning": "Utah’s massive injury deficit and league-worst home record make them heavy underdogs against a healthier Phoenix team that holds a significant per-possession efficiency edge and features Devin Booker.",
-     "reasoning_zh": "爵士因傷兵導致輪替缺口高達73分鐘，且主場戰績聯盟墊底，面對陣容完整、百回合淨效率顯著領先且擁有Devin Booker的太陽，主場落敗機率極高。",
+     "reasoning": "Utah is severely depleted with three key rotation players out including their best scorer Markkanen, while Phoenix is nearly at full strength. The Jazz have the West's worst record, a brutal home record (1-10), and are on a four-game losing streak. Phoenix holds meaningful edges in every quantitative module and should comfortably cover even on the road.",
+     "reasoning_zh": "爵士嚴缺陣，包括頭號得分手Markkanen在內三名球員缺陣，而太陽幾乎完整。爵士戰績西區墊底、主場僅1勝10負，且吞下四連敗。太陽在各項量化模組皆佔優，客場應能輕鬆取勝。",
      "odds": 1.54,
      "result": null,
      "pnl": null
@@ -853,12 +853,12 @@
      "pick": "PHX",
      "pick_zh": "太陽",
      "pick_en": "Suns",
-     "home_win_prob": 0.32,
-     "pred_margin": -9.0,
-     "pred_total": 223.0,
+     "home_win_prob": 0.34,
+     "pred_margin": -8.0,
+     "pred_total": 224.0,
      "confidence": "med",
-     "reasoning": "Phoenix holds clear edges in record, recent form, and efficiency, while Utah’s 1-10 home mark and the absences of Markkanen and Jackson erase any real home-court boost. Even rest and a near-flat player-ability gap do not offset that minutes and defensive mismatch, so the Suns are favored in a moderate-scoring game.",
-     "reasoning_zh": "太陽在戰績、近況與攻防效率上都明顯占優，爵士主場僅1勝10敗，又缺陣馬卡寧與傑克森，主場優勢幾乎被抵銷。雙方休息天數相同、球員能力差距不大，但缺陣分鐘數與對位效率明顯偏向客隊，因此預測太陽以中等比分取勝。",
+     "reasoning": "Utah’s home record (1-10), four-game skid, and absence of Markkanen, Jackson Jr., and Mykhailiuk are a much larger hit than Phoenix missing Mark Williams. Efficiency and last-10 form also favor the Suns, with an even rest edge, so Phoenix is the clearer side by a mid-single-digit margin rather than a toss-up.",
+     "reasoning_zh": "爵士主場僅1勝10敗、連敗4場，又缺馬凱南、傑克森二世與米哈伊柳克，傷兵影響遠大於太陽缺威廉斯。攻防效率與近10場狀態同樣偏向太陽，雙方休息天數相同，因此客隊以中個位數分差取勝的機率較高，並非五五波。",
      "odds": 1.54,
      "result": null,
      "pnl": null
@@ -868,12 +868,12 @@
      "pick": "PHX",
      "pick_zh": "太陽",
      "pick_en": "Suns",
-     "home_win_prob": 0.27,
-     "pred_margin": -9.0,
+     "home_win_prob": 0.3,
+     "pred_margin": -7.0,
      "pred_total": 223.0,
-     "confidence": "high",
-     "reasoning": "Every quantitative module and the injury report point to Phoenix: Utah is missing its two leading frontcourt players (~73 minutes) and sits at 1-10 at home with a -7.8 differential, while Phoenix is 6-4 over its last 10 behind Booker. Expect the Suns to control the game and win by high single digits, around 116-107.",
-     "reasoning_zh": "所有量化模組與傷兵報告都指向太陽隊：爵士缺少兩大前場主力（合計約 73 分鐘上場時間），主場戰績僅 1 勝 10 敗且淨勝分 -7.8，而太陽近 10 場 6 勝 4 敗，並由 Booker 領軍。預期太陽將掌控比賽，以約 116 比 107 的個位數差距取勝。",
+     "confidence": "med",
+     "reasoning": "All quantitative modules favor Phoenix: Utah is missing roughly 77 minutes per game of rotation (Markkanen, Jackson Jr., Mykhailiuk) and sits at 1-10 at home on a four-game skid, while Phoenix is near full strength with a superior recent profile (6-4 last 10, -1.3 net vs -7.8). Phoenix's modest .500 record and two-game skid keep this from being a high-confidence lock, but the talent and availability gap points clearly to a road win around 115-108.",
+     "reasoning_zh": "所有量化模組皆傾向太陽隊：爵士缺少約每場77分鐘的輪替戰力（馬卡南、傑克森、米哈伊柳克），主場僅1勝10敗且處於4連敗，而太陽隊傷兵影響極小、近10場6勝4敗且淨勝分明顯較佳。太陽隊勝率僅五成且近期2連敗，因此信心為中等，但戰力與可用性差距明顯指向客場獲勝，預估約115比108。",
      "odds": 1.54,
      "result": null,
      "pnl": null
@@ -889,7 +889,7 @@
      "line": -4.5,
      "edge": null,
      "confidence": "med",
-     "why": "共識分差 -9.1 vs 盤口 +4.5（差 4.6 分）",
+     "why": "共識分差 -8.2 vs 盤口 +4.5（差 3.7 分）",
      "result": null,
      "pnl": null
     }
@@ -914,12 +914,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:35:03Z",
-    "ml_home": 1.56,
-    "ml_away": 2.53,
+    "fetched_at": "2026-11-29T21:35:03Z",
+    "ml_home": 1.57,
+    "ml_away": 2.5,
     "spread_line": -4.0,
-    "spread_home_odds": 1.88,
-    "spread_away_odds": 1.95
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.593,
@@ -1060,12 +1060,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:35:03Z",
-    "ml_home": 1.49,
-    "ml_away": 2.7,
-    "spread_line": -5.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-11-29T21:35:03Z",
+    "ml_home": 1.45,
+    "ml_away": 2.85,
+    "spread_line": -5.5,
+    "spread_home_odds": 1.9,
+    "spread_away_odds": 1.94
    },
    "consensus": {
     "home_win_prob": 0.624,
@@ -1206,12 +1206,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:35:03Z",
-    "ml_home": 2.26,
-    "ml_away": 1.68,
+    "fetched_at": "2026-11-29T21:35:03Z",
+    "ml_home": 2.2,
+    "ml_away": 1.7,
     "spread_line": 2.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.93
    },
    "consensus": {
     "home_win_prob": 0.356,
@@ -1366,11 +1366,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:35:03Z",
-    "ml_home": 1.23,
-    "ml_away": 4.4,
-    "spread_line": -10.5,
-    "spread_home_odds": 1.91,
+    "fetched_at": "2026-11-29T21:35:03Z",
+    "ml_home": 1.19,
+    "ml_away": 4.94,
+    "spread_line": -12.0,
+    "spread_home_odds": 1.9,
     "spread_away_odds": 1.91
    },
    "consensus": {
@@ -1512,9 +1512,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:35:03Z",
-    "ml_home": 1.67,
-    "ml_away": 2.25,
+    "fetched_at": "2026-11-29T21:35:03Z",
+    "ml_home": 1.65,
+    "ml_away": 2.29,
     "spread_line": -3.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -1542,7 +1542,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:35:03Z",
+    "fetched_at": "2026-11-29T21:35:03Z",
     "ml_home": 4.01,
     "ml_away": 1.26,
     "spread_line": 9.5,
