@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:35:42-07:00",
+ "generated_at": "2026-11-29T15:00:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -298,8 +298,8 @@
    "away_name": "Miami Heat",
    "home_en": "Cavaliers",
    "away_en": "Heat",
-   "home_score": 47,
-   "away_score": 52,
+   "home_score": 63,
+   "away_score": 68,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T20:35:03Z",
@@ -458,8 +458,8 @@
    "away_name": "Los Angeles Lakers",
    "home_en": "Grizzlies",
    "away_en": "Lakers",
-   "home_score": 16,
-   "away_score": 31,
+   "home_score": 36,
+   "away_score": 54,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T20:35:03Z",
@@ -604,8 +604,8 @@
    "away_name": "Boston Celtics",
    "home_en": "Spurs",
    "away_en": "Celtics",
-   "home_score": 19,
-   "away_score": 23,
+   "home_score": 49,
+   "away_score": 44,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T20:35:03Z",
