@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:05:23-07:00",
+ "generated_at": "2026-11-28T19:00:08-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Gemini",
-   "bets": 162,
-   "wins": 113,
-   "pnl": 52.0
+   "bets": 164,
+   "wins": 114,
+   "pnl": -3.0
   },
   {
    "model": "DeepSeek",
-   "bets": 162,
-   "wins": 111,
-   "pnl": -225.0
+   "bets": 164,
+   "wins": 112,
+   "pnl": -280.0
   },
   {
    "model": "Claude",
-   "bets": 160,
-   "wins": 111,
-   "pnl": -255.0
+   "bets": 162,
+   "wins": 112,
+   "pnl": -310.0
   },
   {
    "model": "GPT",
-   "bets": 162,
-   "wins": 111,
-   "pnl": -364.0
+   "bets": 164,
+   "wins": 112,
+   "pnl": -419.0
   },
   {
    "model": "Grok",
-   "bets": 162,
-   "wins": 109,
-   "pnl": -470.0
+   "bets": 164,
+   "wins": 110,
+   "pnl": -525.0
   },
   {
    "model": "GLM",
-   "bets": 161,
-   "wins": 108,
-   "pnl": -638.0
+   "bets": 163,
+   "wins": 109,
+   "pnl": -693.0
   },
   {
    "model": "Kimi",
-   "bets": 161,
-   "wins": 106,
-   "pnl": -770.0
+   "bets": 163,
+   "wins": 107,
+   "pnl": -825.0
   }
  ],
  "wallet_history": {
@@ -117,7 +117,7 @@
     38.0,
     38.0,
     -255.0,
-    -255.0
+    -310.0
    ],
    "DeepSeek": [
     61.0,
@@ -144,7 +144,7 @@
     68.0,
     68.0,
     -225.0,
-    -225.0
+    -280.0
    ],
    "GLM": [
     46.0,
@@ -171,7 +171,7 @@
     -345.0,
     -345.0,
     -638.0,
-    -638.0
+    -693.0
    ],
    "GPT": [
     61.0,
@@ -198,7 +198,7 @@
     -71.0,
     -71.0,
     -364.0,
-    -364.0
+    -419.0
    ],
    "Gemini": [
     61.0,
@@ -225,7 +225,7 @@
     114.0,
     114.0,
     52.0,
-    52.0
+    -3.0
    ],
    "Grok": [
     61.0,
@@ -252,7 +252,7 @@
     -177.0,
     -177.0,
     -470.0,
-    -470.0
+    -525.0
    ],
    "Kimi": [
     61.0,
@@ -279,161 +279,15 @@
     -708.0,
     -708.0,
     -770.0,
-    -770.0
+    -825.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-11-28_BKN@CHA",
-   "game_date": "2026-11-28",
-   "status": "live",
-   "commence_time": "2026-11-28T23:00:00Z",
-   "tw": "11/28(六) 16:00",
-   "home": "CHA",
-   "away": "BKN",
-   "home_zh": "黃蜂",
-   "away_zh": "籃網",
-   "home_name": "Charlotte Hornets",
-   "away_name": "Brooklyn Nets",
-   "home_en": "Hornets",
-   "away_en": "Nets",
-   "home_score": 96,
-   "away_score": 104,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-11-28T22:00:08Z",
-    "ml_home": 1.38,
-    "ml_away": 3.17,
-    "spread_line": -7.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
-   },
-   "consensus": {
-    "home_win_prob": 0.659,
-    "pred_margin": 5.9,
-    "pred_total": 214.1,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "CHA",
-    "fav_zh": "黃蜂",
-    "fav_en": "Hornets",
-    "fav_prob": 0.659
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "CHA",
-     "pick_zh": "黃蜂",
-     "pick_en": "Hornets",
-     "home_win_prob": 0.62,
-     "pred_margin": 4.0,
-     "pred_total": 214.0,
-     "confidence": "low",
-     "reasoning": "Charlotte's substantial rest and home-court advantages outweigh Brooklyn's slight recent matchup edge. However, both teams have four wins and similarly weak point differentials, so CHA is only a modest favorite in an uncertain game.",
-     "reasoning_zh": "夏洛特擁有明顯的休息天數與主場優勢，足以壓過布魯克林近期對位上的些微優勢。不過兩隊都只有4勝，整季得失分差也同樣不理想，因此黃蜂僅是小幅占優，賽果仍有高度不確定性。",
-     "odds": 1.37,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "CHA",
-     "pick_zh": "黃蜂",
-     "pick_en": "Hornets",
-     "home_win_prob": 0.62,
-     "pred_margin": 4.0,
-     "pred_total": 214.0,
-     "confidence": "low",
-     "reasoning": "These are two nearly equal bottom-tier teams. Charlotte's rest advantage against a Brooklyn team on a back-to-back and home court give the Hornets the edge. Brooklyn's slightly better recent efficiency and Charlotte's weak offense keep this closer than the 7-point market line.",
-     "reasoning_zh": "兩隊實力相近，皆為聯盟墊底球隊。黃蜂坐擁休息優勢，籃網則是背靠背出賽，加上主場因素，黃蜂略佔上風。不過籃網近期效率稍佳，黃蜂進攻疲弱，預期比分會比市場讓7分來得接近。",
-     "odds": 1.37,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "CHA",
-     "pick_zh": "黃蜂",
-     "pick_en": "Hornets",
-     "home_win_prob": 0.71,
-     "pred_margin": 7.0,
-     "pred_total": 217.0,
-     "confidence": "med",
-     "reasoning": "Although both teams are at the bottom of the Eastern Conference, the Hornets have a massive rest advantage with three days off compared to the Nets playing on the second night of a back-to-back. Brooklyn's abysmal defense should provide Charlotte enough scoring opportunities to snap their losing streak at home.",
-     "reasoning_zh": "儘管兩隊都處於東區墊底，但黃蜂擁有三天的充分休息，而籃網則面臨背靠背出賽的體能考驗。籃網近期的防守表現極度糟糕，這將給予黃蜂足夠的得分機會，有望在主場終止連敗。",
-     "odds": 1.37,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "CHA",
-     "pick_zh": "黃蜂",
-     "pick_en": "Hornets",
-     "home_win_prob": 0.63,
-     "pred_margin": 5.0,
-     "pred_total": 215.0,
-     "confidence": "med",
-     "reasoning": "Rest and home court give Charlotte the edge, and Brooklyn's poor defense plus back-to-back fatigue outweigh the Nets' slightly better offense. Charlotte's poor form keeps confidence moderate.",
-     "reasoning_zh": "休息天數與主場優勢讓夏洛特佔上風，布魯克林防守不佳且背靠背出賽，抵銷了籃網略佳的進攻。不過黃蜂近況不佳，因此信心中等。",
-     "odds": 1.37,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "CHA",
-     "pick_zh": "黃蜂",
-     "pick_en": "Hornets",
-     "home_win_prob": 0.7,
-     "pred_margin": 7.0,
-     "pred_total": 215.0,
-     "confidence": "med",
-     "reasoning": "Brooklyn plays on a back-to-back with heavy road fatigue, while Charlotte benefits from three days of home rest and an identical injury burden. The schedule and recovery differential is the clearest edge in an otherwise evenly-matched bottom-tier contest, pointing to a moderate Hornets win.",
-     "reasoning_zh": "布魯克林籃網背靠背客場出戰、體能疲憊，夏洛特黃蜂則坐擁主場與三天休息優勢，且雙方傷兵影響相近。這道體能與備戰落差是這場東區墊底對決中最明確的優勢，看好黃蜂以中等分差勝出。",
-     "odds": 1.37,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "CHA",
-     "pick_zh": "黃蜂",
-     "pick_en": "Hornets",
-     "home_win_prob": 0.63,
-     "pred_margin": 6.0,
-     "pred_total": 208.0,
-     "confidence": "med",
-     "reasoning": "Season point differentials are almost the same and both clubs are missing similar rotation minutes, so this is not a talent mismatch. Brooklyn is on a back-to-back after a 24-point loss while Charlotte is at home with three days of rest, which is enough to make the Hornets a moderate favorite rather than a large one.",
-     "reasoning_zh": "兩隊賽季分差幾乎相同，缺陣輪替時間也大致相當，因此這不是天賦差距。籃網在大敗24分後打背靠背，黃蜂則在主場休息三天，這足以讓黃蜂成為中等熱門，而非大勝方。",
-     "odds": 1.37,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "CHA",
-     "pick_zh": "黃蜂",
-     "pick_en": "Hornets",
-     "home_win_prob": 0.7,
-     "pred_margin": 8.0,
-     "pred_total": 216.0,
-     "confidence": "med",
-     "reasoning": "Both teams are struggling badly, but Charlotte holds the decisive edges: 3 days of rest versus Brooklyn's back-to-back following a 24-point loss, plus home court. Brooklyn's last-10 defense (122.5 DRTG) is the worst unit on the floor and should deteriorate further on tired legs, while injury absences are roughly even (~39 minutes each side).",
-     "reasoning_zh": "兩隊近況都很差，但黃蜂握有關鍵優勢：三天休息對上籃網背靠背出賽（前一晚剛被暴龍大比分擊敗），加上主場之利。籃網近十場防守效率（DRTG 122.5）是場上最差的單位，疲勞下恐更加惡化；雙方傷兵影響大致相當（各約39分鐘），因此休息與主場成為決勝因素。",
-     "odds": 1.37,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
    "game_id": "2026-11-28_IND@CHI",
    "game_date": "2026-11-28",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-11-29T01:00:00Z",
    "tw": "11/28(六) 18:00",
    "home": "CHI",
@@ -444,8 +298,8 @@
    "away_name": "Indiana Pacers",
    "home_en": "Bulls",
    "away_en": "Pacers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 50,
+   "away_score": 58,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T01:05:02Z",
@@ -593,7 +447,7 @@
   {
    "game_id": "2026-11-28_OKC@MIL",
    "game_date": "2026-11-28",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-11-29T01:00:00Z",
    "tw": "11/28(六) 18:00",
    "home": "MIL",
@@ -604,8 +458,8 @@
    "away_name": "Oklahoma City Thunder",
    "home_en": "Bucks",
    "away_en": "Thunder",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 53,
+   "away_score": 60,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T01:05:02Z",
@@ -739,7 +593,7 @@
   {
    "game_id": "2026-11-28_PHI@HOU",
    "game_date": "2026-11-28",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-11-29T01:30:00Z",
    "tw": "11/28(六) 18:30",
    "home": "HOU",
@@ -750,8 +604,8 @@
    "away_name": "Philadelphia 76ers",
    "home_en": "Rockets",
    "away_en": "76ers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 23,
+   "away_score": 20,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-29T01:05:02Z",
@@ -1153,6 +1007,152 @@
  ],
  "results": [
   {
+   "game_id": "2026-11-28_BKN@CHA",
+   "game_date": "2026-11-28",
+   "status": "final",
+   "commence_time": "2026-11-28T23:00:00Z",
+   "tw": "11/28(六) 16:00",
+   "home": "CHA",
+   "away": "BKN",
+   "home_zh": "黃蜂",
+   "away_zh": "籃網",
+   "home_name": "Charlotte Hornets",
+   "away_name": "Brooklyn Nets",
+   "home_en": "Hornets",
+   "away_en": "Nets",
+   "home_score": 116,
+   "away_score": 118,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-11-28T22:00:08Z",
+    "ml_home": 1.38,
+    "ml_away": 3.17,
+    "spread_line": -7.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
+   "consensus": {
+    "home_win_prob": 0.659,
+    "pred_margin": 5.9,
+    "pred_total": 214.1,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "CHA",
+    "fav_zh": "黃蜂",
+    "fav_en": "Hornets",
+    "fav_prob": 0.659
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "CHA",
+     "pick_zh": "黃蜂",
+     "pick_en": "Hornets",
+     "home_win_prob": 0.62,
+     "pred_margin": 4.0,
+     "pred_total": 214.0,
+     "confidence": "low",
+     "reasoning": "Charlotte's substantial rest and home-court advantages outweigh Brooklyn's slight recent matchup edge. However, both teams have four wins and similarly weak point differentials, so CHA is only a modest favorite in an uncertain game.",
+     "reasoning_zh": "夏洛特擁有明顯的休息天數與主場優勢，足以壓過布魯克林近期對位上的些微優勢。不過兩隊都只有4勝，整季得失分差也同樣不理想，因此黃蜂僅是小幅占優，賽果仍有高度不確定性。",
+     "odds": 1.37,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Claude",
+     "pick": "CHA",
+     "pick_zh": "黃蜂",
+     "pick_en": "Hornets",
+     "home_win_prob": 0.62,
+     "pred_margin": 4.0,
+     "pred_total": 214.0,
+     "confidence": "low",
+     "reasoning": "These are two nearly equal bottom-tier teams. Charlotte's rest advantage against a Brooklyn team on a back-to-back and home court give the Hornets the edge. Brooklyn's slightly better recent efficiency and Charlotte's weak offense keep this closer than the 7-point market line.",
+     "reasoning_zh": "兩隊實力相近，皆為聯盟墊底球隊。黃蜂坐擁休息優勢，籃網則是背靠背出賽，加上主場因素，黃蜂略佔上風。不過籃網近期效率稍佳，黃蜂進攻疲弱，預期比分會比市場讓7分來得接近。",
+     "odds": 1.37,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "CHA",
+     "pick_zh": "黃蜂",
+     "pick_en": "Hornets",
+     "home_win_prob": 0.71,
+     "pred_margin": 7.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "Although both teams are at the bottom of the Eastern Conference, the Hornets have a massive rest advantage with three days off compared to the Nets playing on the second night of a back-to-back. Brooklyn's abysmal defense should provide Charlotte enough scoring opportunities to snap their losing streak at home.",
+     "reasoning_zh": "儘管兩隊都處於東區墊底，但黃蜂擁有三天的充分休息，而籃網則面臨背靠背出賽的體能考驗。籃網近期的防守表現極度糟糕，這將給予黃蜂足夠的得分機會，有望在主場終止連敗。",
+     "odds": 1.37,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "CHA",
+     "pick_zh": "黃蜂",
+     "pick_en": "Hornets",
+     "home_win_prob": 0.63,
+     "pred_margin": 5.0,
+     "pred_total": 215.0,
+     "confidence": "med",
+     "reasoning": "Rest and home court give Charlotte the edge, and Brooklyn's poor defense plus back-to-back fatigue outweigh the Nets' slightly better offense. Charlotte's poor form keeps confidence moderate.",
+     "reasoning_zh": "休息天數與主場優勢讓夏洛特佔上風，布魯克林防守不佳且背靠背出賽，抵銷了籃網略佳的進攻。不過黃蜂近況不佳，因此信心中等。",
+     "odds": 1.37,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "CHA",
+     "pick_zh": "黃蜂",
+     "pick_en": "Hornets",
+     "home_win_prob": 0.7,
+     "pred_margin": 7.0,
+     "pred_total": 215.0,
+     "confidence": "med",
+     "reasoning": "Brooklyn plays on a back-to-back with heavy road fatigue, while Charlotte benefits from three days of home rest and an identical injury burden. The schedule and recovery differential is the clearest edge in an otherwise evenly-matched bottom-tier contest, pointing to a moderate Hornets win.",
+     "reasoning_zh": "布魯克林籃網背靠背客場出戰、體能疲憊，夏洛特黃蜂則坐擁主場與三天休息優勢，且雙方傷兵影響相近。這道體能與備戰落差是這場東區墊底對決中最明確的優勢，看好黃蜂以中等分差勝出。",
+     "odds": 1.37,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Grok",
+     "pick": "CHA",
+     "pick_zh": "黃蜂",
+     "pick_en": "Hornets",
+     "home_win_prob": 0.63,
+     "pred_margin": 6.0,
+     "pred_total": 208.0,
+     "confidence": "med",
+     "reasoning": "Season point differentials are almost the same and both clubs are missing similar rotation minutes, so this is not a talent mismatch. Brooklyn is on a back-to-back after a 24-point loss while Charlotte is at home with three days of rest, which is enough to make the Hornets a moderate favorite rather than a large one.",
+     "reasoning_zh": "兩隊賽季分差幾乎相同，缺陣輪替時間也大致相當，因此這不是天賦差距。籃網在大敗24分後打背靠背，黃蜂則在主場休息三天，這足以讓黃蜂成為中等熱門，而非大勝方。",
+     "odds": 1.37,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "GLM",
+     "pick": "CHA",
+     "pick_zh": "黃蜂",
+     "pick_en": "Hornets",
+     "home_win_prob": 0.7,
+     "pred_margin": 8.0,
+     "pred_total": 216.0,
+     "confidence": "med",
+     "reasoning": "Both teams are struggling badly, but Charlotte holds the decisive edges: 3 days of rest versus Brooklyn's back-to-back following a 24-point loss, plus home court. Brooklyn's last-10 defense (122.5 DRTG) is the worst unit on the floor and should deteriorate further on tired legs, while injury absences are roughly even (~39 minutes each side).",
+     "reasoning_zh": "兩隊近況都很差，但黃蜂握有關鍵優勢：三天休息對上籃網背靠背出賽（前一晚剛被暴龍大比分擊敗），加上主場之利。籃網近十場防守效率（DRTG 122.5）是場上最差的單位，疲勞下恐更加惡化；雙方傷兵影響大致相當（各約39分鐘），因此休息與主場成為決勝因素。",
+     "odds": 1.37,
+     "result": "LOST",
+     "pnl": -100.0
+    }
+   ],
+   "recs": [],
+   "hits": "0/7"
+  },
+  {
    "game_id": "2026-11-28_ORL@WAS",
    "game_date": "2026-11-28",
    "status": "final",
@@ -1201,8 +1201,8 @@
      "reasoning": "Orlando's road performance, superior recent defense, and remaining top-end talent give it the edge despite significant absences on both teams. Washington's availability advantage and Orlando's two-game losing streak keep the projection relatively close.",
      "reasoning_zh": "儘管兩隊都有多名球員缺陣，奧蘭多較佳的客場表現、近期防守效率，以及仍可出賽的高階主力，讓魔術稍占優勢。華盛頓在人員可用性上較有利，加上魔術正值二連敗，因此預估分差不會太大。",
      "odds": 1.45,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 45.0
     },
     {
      "name": "Claude",
@@ -1216,8 +1216,8 @@
      "reasoning": "Washington's loss of Anthony Davis offsets much of Orlando's injury burden, and Orlando keeps the better healthy core with Wagner and Bane plus the stronger recent defense. Orlando's solid road record against Washington's weak home form tilts the game toward the Magic, but the depleted rosters keep the margin narrower than the market implies.",
      "reasoning_zh": "巫師缺少Anthony Davis，大致抵銷了魔術的傷兵影響。魔術仍保有Wagner與Bane這組較健康的核心，近期防守也較好。魔術客場戰績穩定，巫師主場表現疲弱，因此看好魔術，但雙方陣容都不完整，分差應比盤口預期小。",
      "odds": 1.45,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 45.0
     },
     {
      "name": "Gemini",
@@ -1231,8 +1231,8 @@
      "reasoning": "Although both teams are dealing with significant injuries to their star forwards (Anthony Davis for Washington, Paolo Banchero for Orlando), the Magic have proven to be a capable road team. Washington's defense is highly vulnerable without Davis, allowing Orlando's remaining creators like Franz Wagner and Desmond Bane to exploit the matchups and secure a road win.",
      "reasoning_zh": "儘管兩隊都面臨主力前鋒缺陣的困境（巫師的 Anthony Davis 和魔術的 Paolo Banchero），但魔術本季在客場展現出不錯的競爭力（6勝4敗）。巫師在失去 Davis 後防守端顯得相當脆弱，這將讓魔術的 Franz Wagner 和 Desmond Bane 有機可乘，預計魔術能在客場拿下勝利。",
      "odds": 1.45,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 45.0
     },
     {
      "name": "DeepSeek",
@@ -1246,8 +1246,8 @@
      "reasoning": "Orlando is favored by form, road/home splits, and available top-end talent despite missing Banchero. Washington's poor home record and defense without Anthony Davis make an upset less likely, though Orlando's own injuries keep confidence moderate.",
      "reasoning_zh": "魔術在客場戰績、近期狀態與可用頂尖戰力上都優於巫師，即使缺少 Banchero。巫師主場戰績差且缺少 Anthony Davis 後防守更弱，爆冷機會較低，但魔術自身傷兵讓信心維持中等。",
      "odds": 1.45,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 45.0
     },
     {
      "name": "Kimi",
@@ -1261,8 +1261,8 @@
      "reasoning": "Despite both teams missing star players, Orlando's remaining core of Franz Wagner and Desmond Bane provides higher availability-weighted talent than Washington's depleted roster. The Magic's superior road record and defensive efficiency against the Wizards' struggling home defense tilt the outcome in a tight, moderately high-scoring affair.",
      "reasoning_zh": "儘管兩隊都缺少明星球員，但奧蘭多剩餘陣容由 Franz Wagner 與 Desmond Bane 領軍，可用戰力加權值仍高於華盛頓殘缺的前場。魔術優異的客場戰績與防守效率，面對巫師低迷的主場防線，將在這場比分接近的比賽中佔上風。",
      "odds": 1.45,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 45.0
     },
     {
      "name": "Grok",
@@ -1276,8 +1276,8 @@
      "reasoning": "Orlando’s road record, recent form, and stronger remaining creators outweigh Washington’s modest injury-minute edge. Both teams are heavily depleted, so this projects as a close Magic win rather than a large favorite’s margin.",
      "reasoning_zh": "魔術客場戰績與近期表現較佳，剩餘主力（華格納、貝恩）仍優於缺少戴維斯的巫師，足以抵銷華盛頓在傷兵分鐘上的些微優勢。兩隊都大量缺陣，因此預期魔術小勝，而非大幅領先。",
      "odds": 1.45,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 45.0
     },
     {
      "name": "GLM",
@@ -1291,12 +1291,12 @@
      "reasoning": "Although Orlando loses more total minutes to injury, it keeps its two best available players (Wagner, Bane) while Washington loses Anthony Davis, its top availability-weighted performer. Combined with Orlando's strong 6-4 road record versus Washington's weak 3-6 home mark and a better last-10 net rating, the Magic project as modest road favorites in a low-quality, injury-depleted matchup.",
      "reasoning_zh": "雖然魔術傷停損失的總上場分鐘較多，但陣中仍保留 Franz Wagner 與 Desmond Bane 兩位可用主力，而巫師則失去自家最強球員 Anthony Davis。加上魔術客場戰績 6 勝 4 敗明顯優於巫師主場 3 勝 6 敗，近十場淨效率也偏向魔術，預測魔術在這場傷兵眾多的對決中客場小勝。",
      "odds": 1.45,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 45.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "7/7"
   },
   {
    "game_id": "2026-11-27_LAL@SAS",
