@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:04:22-07:00",
+ "generated_at": "2026-11-29T13:36:00-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -302,9 +302,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
-    "ml_home": 1.87,
-    "ml_away": 1.97,
+    "fetched_at": "2026-11-29T20:35:03Z",
+    "ml_home": 1.86,
+    "ml_away": 1.98,
     "spread_line": -1.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -462,8 +462,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
-    "ml_home": 2.67,
+    "fetched_at": "2026-11-29T20:35:03Z",
+    "ml_home": 2.65,
     "ml_away": 1.51,
     "spread_line": 4.5,
     "spread_home_odds": 1.91,
@@ -608,7 +608,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
+    "fetched_at": "2026-11-29T20:35:03Z",
     "ml_home": 1.59,
     "ml_away": 2.46,
     "spread_line": -3.5,
@@ -616,15 +616,15 @@
     "spread_away_odds": 1.91
    },
    "consensus": {
-    "home_win_prob": 0.639,
+    "home_win_prob": 0.633,
     "pred_margin": 5.4,
-    "pred_total": 217.7,
+    "pred_total": 218.9,
     "agreement": 1.0,
     "n_models": 7,
     "fav": "SAS",
     "fav_zh": "馬刺",
     "fav_en": "Spurs",
-    "fav_prob": 0.639
+    "fav_prob": 0.633
    },
    "models": [
     {
@@ -633,12 +633,12 @@
      "pick_zh": "馬刺",
      "pick_en": "Spurs",
      "home_win_prob": 0.64,
-     "pred_margin": 5.0,
-     "pred_total": 217.0,
+     "pred_margin": 6.0,
+     "pred_total": 216.0,
      "confidence": "med",
-     "reasoning": "San Antonio's stronger recent performance, home-court results, and player-level advantage outweigh Boston's slight edge in injury availability. Boston's elite defense should keep the margin competitive, but SAS is more likely to win a relatively close game.",
-     "reasoning_zh": "聖安東尼奧較佳的近期表現、主場戰績與球員能力優勢，足以抵銷波士頓在人員健康度上的些微優勢。塞爾提克的頂尖防守可望讓比賽維持接近，但馬刺仍較可能在拉鋸戰中勝出。",
-     "odds": 1.56,
+     "reasoning": "San Antonio has the stronger current profile, with an 8-2 last-10 record and a +10.8 scoring differential compared with Boston's 5-5 and +8.8. Equal rest limits scheduling effects, but home court and the available lineup data give SAS the edge.",
+     "reasoning_zh": "聖安東尼奧目前整體表現較強，近10場為8勝2敗、得失分差為+10.8，優於波士頓的5勝5敗與+8.8。雙方休息天數相同，賽程因素有限，但主場優勢與現有陣容資料讓馬刺較占上風。",
+     "odds": 1.59,
      "result": null,
      "pnl": null
     },
@@ -651,9 +651,9 @@
      "pred_margin": 6.0,
      "pred_total": 222.0,
      "confidence": "med",
-     "reasoning": "San Antonio has the stronger point differential, the better recent form and the edge in top-end talent behind Wembanyama, and it is at home. Boston's elite defense and the Spurs' injuries to Harris and possibly Johnson keep the margin modest, around 4-6 points.",
-     "reasoning_zh": "馬刺淨勝分較高，近況較佳，且有溫班亞馬領軍的頂級天賦優勢，又坐擁主場之利。塞爾提克防守出色，加上馬刺哈里斯缺陣、強森可能缺陣，預期分差不大，約4至6分。",
-     "odds": 1.56,
+     "reasoning": "San Antonio has the better point differential, home court and the top individual player in Wembanyama, while Boston is middling on the road and lost its last game. Harris's absence and Boston's strong defense keep this a moderate edge in line with the market.",
+     "reasoning_zh": "馬刺淨勝分較佳、坐擁主場，且有溫班亞馬這位頂級球員；塞爾提克客場戰績普通，上一場也輸球。不過哈里斯缺陣加上塞爾提克防守穩健，馬刺優勢僅屬中等，與盤口大致相符。",
+     "odds": 1.59,
      "result": null,
      "pnl": null
     },
@@ -662,13 +662,13 @@
      "pick": "SAS",
      "pick_zh": "馬刺",
      "pick_en": "Spurs",
-     "home_win_prob": 0.65,
+     "home_win_prob": 0.64,
      "pred_margin": 6.0,
-     "pred_total": 212.0,
+     "pred_total": 216.0,
      "confidence": "med",
-     "reasoning": "The Spurs are dominating the Western Conference with a 16-4 record and strong home court advantage. Victor Wembanyama's elite two-way impact, combined with Stephon Castle's recent surge, gives San Antonio the edge over a Celtics team that has been mediocre (5-5) over their last 10 games. Expect a defensive battle, but the Spurs' superior momentum should carry them to a win.",
-     "reasoning_zh": "馬刺目前以 16 勝 4 敗傲視西區，並擁有強大的主場優勢。文班亞馬（Victor Wembanyama）在攻防兩端的統治力，加上卡斯爾（Stephon Castle）近期的爆發，讓聖安東尼奧在面對近況平庸（近10場5勝5敗）的塞爾提克時佔據上風。預計這將是一場防守大戰，但馬刺的氣勢有望幫助他們贏下比賽。",
-     "odds": 1.56,
+     "reasoning": "The Spurs are dominating the West with a +10.8 point differential and Victor Wembanyama playing at an MVP level. Boston boasts a strong defense but has been inconsistent on the road (6-5) and in their last 10 games (5-5). With San Antonio at home and fully rested, their offensive firepower and interior presence should overcome the Celtics.",
+     "reasoning_zh": "馬刺目前在西區獨占鰲頭，擁有高達 +10.8 的淨勝分，且文班亞馬（Victor Wembanyama）正打出 MVP 級別的表現。塞爾提克防守雖然強悍，但近期客場表現不穩（6勝5敗），且近10場僅拿下5勝。在馬刺擁有主場優勢且休息充足的情況下，他們強大的進攻火力和禁區優勢預計能擊退綠衫軍。",
+     "odds": 1.59,
      "result": null,
      "pnl": null
     },
@@ -677,13 +677,13 @@
      "pick": "SAS",
      "pick_zh": "馬刺",
      "pick_en": "Spurs",
-     "home_win_prob": 0.64,
+     "home_win_prob": 0.62,
      "pred_margin": 5.0,
-     "pred_total": 219.0,
+     "pred_total": 217.0,
      "confidence": "med",
-     "reasoning": "San Antonio's strong home form, Wembanyama/Castle edge, and superior recent play give them the advantage. Boston is slightly inconsistent and coming off a low-scoring loss, though its defense should keep the game within single digits. Rest and schedule are even, so the Spurs are favored but not overwhelmingly.",
-     "reasoning_zh": "聖安東尼奧主場強勢，加上 Wembanyama 與 Castle 的球員能力優勢及近期較佳表現，讓馬刺佔上風。波士頓近期略顯不穩且剛吞下低比分敗仗，但其防守強勢，勝分應在個位數。休息天數相同，馬刺佔優但並非壓倒性。",
-     "odds": 1.56,
+     "reasoning": "San Antonio's home edge, better recent form, and injury advantage outweigh Boston's strong defense. The quantitative modules all lean SAS, projecting a close but lower-scoring game with a small margin.",
+     "reasoning_zh": "聖安東尼奧的主場優勢、近期狀態與傷病影響較小，蓋過波士頓的防守強度。量化模組在傷病/休息、陣容節奏與球員能力皆偏向馬刺，預期比賽節奏偏慢、分差不大。",
+     "odds": 1.59,
      "result": null,
      "pnl": null
     },
@@ -692,13 +692,13 @@
      "pick": "SAS",
      "pick_zh": "馬刺",
      "pick_en": "Spurs",
-     "home_win_prob": 0.63,
-     "pred_margin": 5.0,
-     "pred_total": 221.0,
+     "home_win_prob": 0.64,
+     "pred_margin": 4.0,
+     "pred_total": 222.0,
      "confidence": "med",
-     "reasoning": "San Antonio's superior player ability, home dominance, and stronger recent form outweigh Boston's slight injury advantage. The Spurs' elite two-way efficiency and Wembanyama's matchup edge project a narrow home victory in a moderately high-scoring game.",
-     "reasoning_zh": "聖安東尼奧在球員戰力、主場優勢與近期狀態皆優於波士頓，抵銷了塞爾提克微幅的傷兵優勢。馬刺頂尖的攻防效率與溫班亞瑪的對位優勢，預計能帶來一場分差適中的主場勝利。",
-     "odds": 1.56,
+     "reasoning": "San Antonio's top-tier home performance, superior recent form, and favorable quantitative edges in player ability and injury impact outweigh Boston's positive point differential, giving the Spurs a narrow but clear home victory in a moderately high-scoring game.",
+     "reasoning_zh": "聖安東尼奧頂尖的主場表現、更佳的近期狀態，以及球員能力與傷病影響的量化優勢，壓過了波士頓不錯的淨勝分數據；預計馬刺在主場以小幅差距贏下一場得分中上的比賽。",
+     "odds": 1.59,
      "result": null,
      "pnl": null
     },
@@ -711,9 +711,9 @@
      "pred_margin": 5.0,
      "pred_total": 219.0,
      "confidence": "med",
-     "reasoning": "San Antonio is the better team by record, net rating, and availability-weighted player ability, with home court and equal rest. Boston’s top-tier defense and a small injury-minute edge narrow the gap, so this is a Spurs win but not a blowout.",
-     "reasoning_zh": "馬刺在戰績、淨勝分與加權球員能力上都優於塞爾提克，且坐擁主場、休息日相同。波士頓頂級防守與略微有利的傷兵分鐘數會縮小差距，因此預測馬刺小勝而非大勝。",
-     "odds": 1.56,
+     "reasoning": "San Antonio is the better team by record, net rating, recent form, and availability-weighted talent, and all three quantitative modules lean home with rest even. Boston’s strong defense and respectable road record (6-5) argue against a blowout, so the Spurs are favored by about five in a competitive home win rather than a lock.",
+     "reasoning_zh": "馬刺在戰績、淨效率、近況與加權天賦上都優於塞爾提克，三項量化模組都偏向主場，且雙方休息天數相同。塞爾提克防守出色、客場戰績尚可（6-5），因此不宜看好大勝，預期馬刺主場小勝約五分，而非穩贏。",
+     "odds": 1.59,
      "result": null,
      "pnl": null
     },
@@ -722,13 +722,13 @@
      "pick": "SAS",
      "pick_zh": "馬刺",
      "pick_en": "Spurs",
-     "home_win_prob": 0.65,
+     "home_win_prob": 0.63,
      "pred_margin": 6.0,
-     "pred_total": 214.0,
+     "pred_total": 220.0,
      "confidence": "med",
-     "reasoning": "San Antonio's stronger overall form, home court, and Wembanyama-led talent edge outweigh Boston's marginal injury advantage; the quantitative modules net roughly +0.27 toward SAS, consistent with a ~5-point home win. Expect a moderately paced game near 214 total points with SAS controlling the second half.",
-     "reasoning_zh": "馬刺近期戰績與整體淨勝分明顯優於塞爾提克，加上主場優勢與溫班亞瑪領軍的戰力優勢，足以抵銷波士頓些微的傷兵優勢；量化模組合計約 +0.27 偏向馬刺，符合約 5 分的主場勝分預期。預估比賽節奏中等、總分約 214，馬刺可望在下半場掌控戰局。",
-     "odds": 1.56,
+     "reasoning": "San Antonio enters as the clearly superior team right now: 16-4 atop the West, 8-2 in their last 10, and riding a Wembanyama-fueled win over the Lakers, while Boston is 5-5 in its last 10 and just dropped an 87-86 game to Atlanta. All three quantitative modules favor the Spurs, Boston is without Mitchell Robinson, and home court plus a slightly faster pace should carry SAS to a win by roughly five to six points.",
+     "reasoning_zh": "馬刺目前狀態明顯較佳：16勝4敗高居西區第一，近10場拿8勝，溫班亞瑪領軍擊敗湖人；反觀塞爾提克近10場僅5勝5敗，剛以87比86輸給老鷹。三項量化模組皆偏向馬刺，塞爾提克又少了米契爾·羅賓森，加上主場優勢與稍快的比賽節奏，預期馬刺以約5至6分之差取勝。",
+     "odds": 1.59,
      "result": null,
      "pnl": null
     }
@@ -754,7 +754,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
+    "fetched_at": "2026-11-29T20:35:03Z",
     "ml_home": 2.57,
     "ml_away": 1.54,
     "spread_line": 4.5,
@@ -914,12 +914,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
+    "fetched_at": "2026-11-29T20:35:03Z",
     "ml_home": 1.56,
-    "ml_away": 2.55,
-    "spread_line": -4.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.89
+    "ml_away": 2.53,
+    "spread_line": -4.0,
+    "spread_home_odds": 1.88,
+    "spread_away_odds": 1.95
    },
    "consensus": {
     "home_win_prob": 0.593,
@@ -1060,7 +1060,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
+    "fetched_at": "2026-11-29T20:35:03Z",
     "ml_home": 1.49,
     "ml_away": 2.7,
     "spread_line": -5.0,
@@ -1206,12 +1206,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
-    "ml_home": 2.25,
+    "fetched_at": "2026-11-29T20:35:03Z",
+    "ml_home": 2.26,
     "ml_away": 1.68,
     "spread_line": 2.5,
-    "spread_home_odds": 1.92,
-    "spread_away_odds": 1.88
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
    },
    "consensus": {
     "home_win_prob": 0.356,
@@ -1366,7 +1366,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
+    "fetched_at": "2026-11-29T20:35:03Z",
     "ml_home": 1.23,
     "ml_away": 4.4,
     "spread_line": -10.5,
@@ -1512,8 +1512,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
-    "ml_home": 1.68,
+    "fetched_at": "2026-11-29T20:35:03Z",
+    "ml_home": 1.67,
     "ml_away": 2.25,
     "spread_line": -3.0,
     "spread_home_odds": 1.91,
@@ -1542,7 +1542,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-11-29T20:00:14Z",
+    "fetched_at": "2026-11-29T20:35:03Z",
     "ml_home": 4.01,
     "ml_away": 1.26,
     "spread_line": 9.5,
