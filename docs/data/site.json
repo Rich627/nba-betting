@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:35:40-07:00",
+ "generated_at": "2026-11-29T19:00:08-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -16,51 +16,51 @@
   "n_predicted_games": 177,
   "n_recs": 37,
   "recs_won": 17,
-  "recs_graded": 35,
-  "recs_pnl": -167.0
+  "recs_graded": 37,
+  "recs_pnl": -367.0
  },
  "wallet": [
   {
    "model": "Gemini",
-   "bets": 170,
-   "wins": 119,
-   "pnl": 229.0
+   "bets": 175,
+   "wins": 120,
+   "pnl": -154.0
   },
   {
    "model": "DeepSeek",
-   "bets": 170,
-   "wins": 117,
-   "pnl": -48.0
+   "bets": 175,
+   "wins": 118,
+   "pnl": -431.0
   },
   {
    "model": "Claude",
-   "bets": 168,
-   "wins": 117,
-   "pnl": -78.0
-  },
-  {
-   "model": "GPT",
-   "bets": 170,
-   "wins": 117,
-   "pnl": -187.0
-  },
-  {
-   "model": "Grok",
-   "bets": 170,
-   "wins": 115,
-   "pnl": -293.0
-  },
-  {
-   "model": "GLM",
-   "bets": 169,
-   "wins": 114,
+   "bets": 173,
+   "wins": 118,
    "pnl": -461.0
   },
   {
+   "model": "GPT",
+   "bets": 175,
+   "wins": 118,
+   "pnl": -570.0
+  },
+  {
+   "model": "Grok",
+   "bets": 175,
+   "wins": 116,
+   "pnl": -676.0
+  },
+  {
    "model": "Kimi",
-   "bets": 169,
-   "wins": 112,
-   "pnl": -593.0
+   "bets": 174,
+   "wins": 114,
+   "pnl": -734.0
+  },
+  {
+   "model": "GLM",
+   "bets": 174,
+   "wins": 115,
+   "pnl": -844.0
   }
  ],
  "wallet_history": {
@@ -119,7 +119,7 @@
     38.0,
     -255.0,
     -279.0,
-    -78.0
+    -461.0
    ],
    "DeepSeek": [
     61.0,
@@ -147,7 +147,7 @@
     68.0,
     -225.0,
     -249.0,
-    -48.0
+    -431.0
    ],
    "GLM": [
     46.0,
@@ -175,7 +175,7 @@
     -345.0,
     -638.0,
     -662.0,
-    -461.0
+    -844.0
    ],
    "GPT": [
     61.0,
@@ -203,7 +203,7 @@
     -71.0,
     -364.0,
     -388.0,
-    -187.0
+    -570.0
    ],
    "Gemini": [
     61.0,
@@ -231,7 +231,7 @@
     114.0,
     52.0,
     28.0,
-    229.0
+    -154.0
    ],
    "Grok": [
     61.0,
@@ -259,7 +259,7 @@
     -177.0,
     -470.0,
     -494.0,
-    -293.0
+    -676.0
    ],
    "Kimi": [
     61.0,
@@ -287,161 +287,15 @@
     -708.0,
     -770.0,
     -794.0,
-    -593.0
+    -734.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-11-29_NOP@POR",
-   "game_date": "2026-11-29",
-   "status": "live",
-   "commence_time": "2026-11-29T23:00:00Z",
-   "tw": "11/29(日) 16:00",
-   "home": "POR",
-   "away": "NOP",
-   "home_zh": "拓荒者",
-   "away_zh": "鵜鶘",
-   "home_name": "Portland Trail Blazers",
-   "away_name": "New Orleans Pelicans",
-   "home_en": "Trail Blazers",
-   "away_en": "Pelicans",
-   "home_score": 100,
-   "away_score": 104,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-11-29T22:35:03Z",
-    "ml_home": 1.17,
-    "ml_away": 5.43,
-    "spread_line": -12.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.9
-   },
-   "consensus": {
-    "home_win_prob": 0.837,
-    "pred_margin": 12.6,
-    "pred_total": 225.4,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "POR",
-    "fav_zh": "拓荒者",
-    "fav_en": "Trail Blazers",
-    "fav_prob": 0.837
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.84,
-     "pred_margin": 14.0,
-     "pred_total": 224.0,
-     "confidence": "high",
-     "reasoning": "Portland owns the stronger season profile, recent form, home record, and last-10 efficiency matchup. New Orleans' depleted lineup and 2-6 road record make POR the clear pick, though Portland's absences add some uncertainty.",
-     "reasoning_zh": "波特蘭在本季整體表現、近期狀態、主場戰績與近10場攻守效率對位上都明顯占優。紐奧良陣容殘缺且客場僅2勝6敗，因此看好拓荒者取勝，但波特蘭自身的傷兵仍帶來一些不確定性。",
-     "odds": 1.17,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.8,
-     "pred_margin": 12.0,
-     "pred_total": 226.0,
-     "confidence": "med",
-     "reasoning": "Portland is much stronger on both ends and New Orleans is without its two best creators in Zion and Murray. That outweighs Portland losing Lillard, especially with Morant back. The margin may land slightly under the -12.5 line because of Portland's absences and Morant's possible minutes limit.",
-     "reasoning_zh": "拓荒者攻守兩端都明顯較強，鵜鶘又少了錫安與莫瑞兩大主要持球核心，影響大於拓荒者缺少里拉德，何況莫蘭特已經復出。不過考量拓荒者自身傷兵，以及莫蘭特可能受到上場時間限制，分差可能略低於讓分盤的12.5分。",
-     "odds": 1.17,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.85,
-     "pred_margin": 15.0,
-     "pred_total": 227.0,
-     "confidence": "high",
-     "reasoning": "Portland is in excellent form and gets a massive boost with Ja Morant returning to the lineup, even with Damian Lillard sidelined. Meanwhile, New Orleans is severely depleted without Zion Williamson and Dejounte Murray, and their defense has been porous all season. The Trail Blazers' significant statistical advantages on both ends of the floor should lead to a comfortable home victory.",
-     "reasoning_zh": "拓荒者近況極佳，加上莫蘭特（Ja Morant）傷癒歸隊，即使里拉德（Damian Lillard）缺陣仍如虎添翼。反觀鵜鶘受到嚴重傷兵困擾，缺少威廉森（Zion Williamson）與莫瑞（Dejounte Murray）兩大主力，且本季防守端漏洞百出。拓荒者在攻守兩端皆佔據絕對優勢，預期能在主場輕鬆取勝。",
-     "odds": 1.17,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.86,
-     "pred_margin": 12.0,
-     "pred_total": 224.0,
-     "confidence": "high",
-     "reasoning": "Portland's home form, rest, and much stronger recent net rating give them a clear edge, especially with New Orleans missing its top two scorers/creators. The Pelicans' poor road defense should allow Portland to score efficiently.",
-     "reasoning_zh": "波特蘭主場表現強勢且近期淨效率遠優於紐奧良，加上鵜鶘缺少 Zion Williamson 與 Dejounte Murray 兩大主力，進攻與組織都受影響。鵜鶘客場防守不佳，預計拓荒者能有效得分並拿下勝利。",
-     "odds": 1.17,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.85,
-     "pred_margin": 12.0,
-     "pred_total": 226.0,
-     "confidence": "high",
-     "reasoning": "Portland's lineup-adjusted efficiency, home dominance, and New Orleans' severe injury absences and defensive collapse over the last 10 games create a lopsided matchup favoring the Trail Blazers.",
-     "reasoning_zh": "拓荒者近10場攻防效率遠優於鵜鶘，加上主場戰績強勢，而鵜鶘不僅客場戰績低迷，更因Zion Williamson與Dejounte Murray缺陣導致進攻與防守體系嚴重受損，雙方戰力差距懸殊。",
-     "odds": 1.17,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.81,
-     "pred_margin": 12.0,
-     "pred_total": 226.0,
-     "confidence": "high",
-     "reasoning": "Portland’s efficiency gap, home court, and recent form outweigh shared absences. New Orleans is 2-6 on the road with a -7.5 differential and is without Zion Williamson and Dejounte Murray, while Portland’s defense should limit a depleted Pelicans offense. A double-digit home win near the market spread is the objective read, with some uncertainty from Lillard and Sharpe being out and Morant just returning.",
-     "reasoning_zh": "拓荒者的攻防效率、主場與近期狀態明顯優於鵜鶘，雙方雖都有主力缺陣，但鵜鶘客場僅2勝6敗、淨勝分-7.5，又缺少Zion Williamson與Dejounte Murray。波特蘭防守應能壓制殘陣進攻，客觀預期主場雙位數獲勝、接近盤口；不確定性來自里拉德與Sharpe缺陣，以及Morant剛復出。",
-     "odds": 1.17,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.85,
-     "pred_margin": 11.0,
-     "pred_total": 225.0,
-     "confidence": "high",
-     "reasoning": "Portland's superior two-way form and home edge, combined with New Orleans missing Zion Williamson and Dejounte Murray (roughly 64 combined minutes per game), creates a clear advantage even without Lillard, as Ja Morant returns and role players like Avdija and Camara fill the scoring gap. The matchup module shows a +18.6 per-100 net edge for POR, supporting a comfortable double-digit home win around 118-107.",
-     "reasoning_zh": "拓荒者近況出色（13勝6敗、3連勝、淨勝分+7.2），且鵜鶘缺少 Zion Williamson 與 Dejounte Murray 兩大主力（合計每場約64分鐘），即使里拉德缺陣，莫蘭特傷癒回歸加上 Avdija、Camara 等板凳戰力補上火力，拓荒者仍佔明顯優勢。對位模組顯示拓荒者每百回合淨勝+18.6，預期主場約以118比107輕鬆過關。",
-     "odds": 1.17,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
    "game_id": "2026-11-29_LAC@GSW",
    "game_date": "2026-11-29",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-11-30T01:30:00Z",
    "tw": "11/29(日) 18:30",
    "home": "GSW",
@@ -452,8 +306,8 @@
    "away_name": "Los Angeles Clippers",
    "home_en": "Warriors",
    "away_en": "Clippers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 19,
+   "away_score": 31,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-11-30T01:35:03Z",
@@ -935,8 +789,8 @@
      "reasoning": "Detroit's superior scoring margin, recent matchup metrics, and rest advantage narrowly outweigh Orlando's strong 7-4 road record and Detroit's significant absences. The inconsistent listing of Cade Cunningham as an Orlando injury creates additional lineup uncertainty.",
      "reasoning_zh": "底特律較佳的得失分差、近期對位數據與休息優勢，略為勝過奧蘭多客場7勝4敗的表現及活塞多名輪替球員缺陣的影響。傷兵名單將Cade Cunningham列在奧蘭多名下，資訊明顯矛盾，也增加了陣容不確定性。",
      "odds": 1.6,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Claude",
@@ -950,8 +804,8 @@
      "reasoning": "Detroit has the better record and efficiency profile, plays at home and is fresher, while Orlando is on a back-to-back without Banchero. DET's frontcourt absences and the uncertainty around Cade Cunningham's status keep the edge modest, which roughly matches the -3.5 market line.",
      "reasoning_zh": "活塞戰績與攻守效率較佳，主場作戰且休息較充足；魔術則是背靠背出賽，且Banchero缺陣。不過活塞前場有多人傷缺，Cade Cunningham的出賽狀態也不明朗，因此優勢有限，與市場讓3.5分的盤口大致相符。",
      "odds": 1.6,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -965,8 +819,8 @@
      "reasoning": "Detroit holds a significant rest advantage with two days off, while Orlando is playing on a road back-to-back. The Pistons boast a superior net rating and point differential, and the Magic will likely struggle offensively without Paolo Banchero.",
      "reasoning_zh": "底特律活塞擁有兩天的休息優勢，而奧蘭多魔術則面臨客場背靠背的體能考驗。活塞在淨效率和得分差上表現明顯更佳，且魔術在缺少班切羅（Paolo Banchero）的情況下，進攻端將面臨不小的挑戰。",
      "odds": 1.6,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -980,8 +834,8 @@
      "reasoning": "Detroit's better efficiency, home rest, and lineup/pace edge outweigh Orlando's slight rest/injury edge and strong road record. Expect a competitive game with Detroit pulling away late.",
      "reasoning_zh": "活塞較佳的淨效率、主場休息優勢與陣容節奏對位佔優，足以蓋過魔術在傷兵與背靠背方面的些微優勢。預期比賽接近，但活塞末段拉開取勝。",
      "odds": 1.6,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -995,8 +849,8 @@
      "reasoning": "Although Detroit owns the better overall record and rest advantage, the highest-confidence quantitative module favors Orlando due to Detroit's significantly heavier injury burden (-61 mpg versus -34). Orlando's superior road record (7-4) compared to Detroit's shaky home mark (4-3) further supports a tight upset. Detroit's lineup and player-ability edges are present but carry lower confidence and may not fully account for missing rotation pieces.",
      "reasoning_zh": "雖然活塞整體戰績較佳且休息更充分，但信心度最高的量化模組因活塞傷兵負擔遠較沉重（-61 分鐘對 -34 分鐘）而偏向魔術。魔術優異的客場戰績（7勝4負）相較活塞平庸的主場表現（4勝3負），進一步支持這場緊湊的爆冷。活塞在陣容與球員能力上的優勢雖存在，但信心度較低，且可能未完全反映缺陣輪替球員的影響。",
      "odds": 2.42,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 142.0
     },
     {
      "name": "Grok",
@@ -1010,8 +864,8 @@
      "reasoning": "Detroit is the stronger side by record, net rating, and the lineup matchup, and Orlando is on a back-to-back without Banchero. Detroit’s own absences and a mediocre 4-3 home mark keep this from being a blowout, but a narrow home win is the more likely result.",
      "reasoning_zh": "活塞戰績、淨勝分與對位效率都優於魔術，且魔術背靠背又缺班凱羅。活塞雖也少了羅賓森與杜倫、主場戰績僅4勝3敗，優勢因此收斂，但仍較可能小勝。",
      "odds": 1.6,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1025,12 +879,12 @@
      "reasoning": "Detroit's superior net rating, last-10 efficiency edge and rest advantage (Orlando on a back-to-back) make them clear home favorites. However, the Pistons' mediocre 4-3 home mark, roughly 60 missing rotation minutes (Robinson, Duren) and Orlando's strong 7-4 road form keep the projected margin around five points rather than a blowout.",
      "reasoning_zh": "底特律憑藉較佳的淨勝分、近十場效率優勢,加上魔術背靠背作戰的體能劣勢,成為明確的主場熱門。但活塞主場僅4勝3敗、缺少約60分鐘的輪替戰力(羅賓森、杜倫),加上魔術客場7勝4敗的韌性,預估分差約在5分左右而非大勝。",
      "odds": 1.6,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "1/7"
   },
   {
    "game_id": "2026-11-29_ATL@NYK",
@@ -1081,8 +935,8 @@
      "reasoning": "New York's recent two-way efficiency and home-court profile outweigh Atlanta's five-game winning streak and 7-3 road record. Atlanta's faster pace creates variance, but the Knicks have the stronger projected matchup and a slight injury-availability edge.",
      "reasoning_zh": "紐約近期的攻守效率與主場表現，足以壓過亞特蘭大的五連勝及7勝3敗客場戰績。老鷹的快節奏會增加比賽變數，但尼克在對位預測與傷兵影響方面仍略占優勢。",
      "odds": 1.47,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Claude",
@@ -1096,8 +950,8 @@
      "reasoning": "NYK holds the better point differential and a clear efficiency edge in recent games, plus home court, while injuries roughly cancel out (Hart out for NYK, McCollum and Landale out for ATL). ATL's hot streak and road form keep this competitive, so NYK is a modest favorite, slightly below the market price.",
      "reasoning_zh": "尼克擁有較佳的得失分差與近期效率優勢，再加上主場之利，而雙方傷兵影響大致相抵（尼克缺Hart，老鷹缺McCollum與Landale）。老鷹目前五連勝且客場表現強勁，比賽應該會很接近，因此尼克只是小幅看好，勝率略低於盤口隱含機率。",
      "odds": 1.47,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1111,8 +965,8 @@
      "reasoning": "The Knicks boast a superior defense and a significant net rating advantage over their last 10 games, which should help them control the pace against the fast-breaking Hawks. Although Atlanta is on a five-game winning streak, the absence of CJ McCollum hurts their offensive firepower, giving New York the edge at home.",
      "reasoning_zh": "尼克擁有出色的防守以及在近十場比賽中顯著的淨效率優勢，這將有助於他們在面對節奏明快的老鷹時控制比賽步調。儘管亞特蘭大正處於五連勝，但 CJ McCollum 的缺陣削弱了他們的進攻火力，這讓紐約在主場更具優勢。",
      "odds": 1.47,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -1126,8 +980,8 @@
      "reasoning": "The Knicks' home edge, stronger point differential, and lineup/pace advantage outweigh Atlanta's win streak and slight player-ability edge. Expect a close game with New York pulling away late.",
      "reasoning_zh": "尼克的主場優勢、較佳的淨勝分及陣容/節奏對位優勢，抵銷老鷹的連勝氣勢與些微球員能力優勢。預期比分接近，尼克末段拉開取勝。",
      "odds": 1.47,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1141,8 +995,8 @@
      "reasoning": "New York's elite per-100 offensive and defensive efficiency provides a measurable home-court edge, though Atlanta's five-game winning streak and superior player-ability metrics keep the projected margin tight.",
      "reasoning_zh": "尼克隊頂尖的每百回合攻防效率提供了可量化的主場優勢，但老鷹隊的五連勝與較佳的球員能力指標使預計勝分差維持在緊繃範圍。",
      "odds": 1.47,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1156,8 +1010,8 @@
      "reasoning": "New York’s defense and per-100 matchup edge outweigh Atlanta’s hotter form, and both teams are on equal rest. Atlanta’s five-game streak and strong road record limit the margin, but the Knicks are the more likely winner at home by about five points.",
      "reasoning_zh": "尼克的防守與每百回合對位優勢，足以壓過老鷹較熱的手感，且雙方休息天數相同。老鷹五連勝與客場戰績會縮小分差，但主場尼克仍較有機會以約五分勝出。",
      "odds": 1.47,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1171,12 +1025,12 @@
      "reasoning": "New York's stronger net rating, home court, and per-100 matchup edge (+5.4) outweigh Atlanta's five-game win streak, especially with the Hawks missing CJ McCollum's 26 minutes per game of secondary creation. However, Atlanta's excellent road form (7-3) and New York's Josh Hart absence keep the projected margin narrow, so this is a moderate-confidence Knicks win.",
      "reasoning_zh": "尼克隊淨勝分較佳（+6.0 對 +3.0）且擁有主場優勢，對位模組顯示每百回合淨勝 5.4 分，加上老鷹缺少 CJ McCollum（場均 26 分鐘）的第二得分點，尼克可望獲勝。不過老鷹客場戰績出色（7-3）且正處五連勝，尼克又少了 Josh Hart，預期分差不大，屬中等信心的尼克小勝。",
      "odds": 1.47,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "0/7"
   },
   {
    "game_id": "2026-11-29_DEN@TOR",
@@ -1227,8 +1081,8 @@
      "reasoning": "Denver has the stronger recent and road form, with equal rest and a major availability advantage. Toronto's home court and similar season point differential keep the matchup competitive, but Denver is more likely to execute late.",
      "reasoning_zh": "丹佛近期狀態與客場表現較佳，雙方休息天數相同，而且金塊在可用戰力方面占有明顯優勢。多倫多擁有主場優勢，且本季得失分差與丹佛相近，因此比賽仍可能膠著，但金塊在決勝階段更有機會勝出。",
      "odds": 1.7,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Claude",
@@ -1242,8 +1096,8 @@
      "reasoning": "Toronto is without RJ Barrett and Kawhi Leonard, while Denver is fully healthy and strong on the road behind Jokic and Murray. The season point differentials are even, but the injury gap and recent form favor Denver by a moderate margin, roughly in line with the market.",
      "reasoning_zh": "暴龍缺少RJ Barrett與Kawhi Leonard，金塊則陣容完整，且在Jokic與Murray帶領下客場表現強勢。兩隊本季淨勝分相近，但傷兵差距與近期狀態讓金塊佔有中等優勢，與盤口判斷大致相符。",
      "odds": 1.7,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1257,8 +1111,8 @@
      "reasoning": "Denver is fully healthy and boasts a strong 6-2 road record, while Toronto is struggling at home (3-7) and missing key contributors in RJ Barrett and Kawhi Leonard. With Nikola Jokic and Jamal Murray in excellent form, the Nuggets have a clear talent and availability advantage to secure the road victory.",
      "reasoning_zh": "金塊目前全員健康且客場戰績高達6勝2敗，反觀暴龍主場表現低迷（3勝7敗）且缺少了巴瑞特（RJ Barrett）與雷納德（Kawhi Leonard）兩名主力。在約基奇（Nikola Jokic）和莫瑞（Jamal Murray）狀態火熱的情況下，金塊在陣容深度與天賦上佔據明顯優勢，有望在客場拿下勝利。",
      "odds": 1.7,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -1272,8 +1126,8 @@
      "reasoning": "Denver's health, road form, and star advantage give them a clear edge. Toronto's missing forwards and poor home record make an upset unlikely, though home court and recent win keep confidence moderate.",
      "reasoning_zh": "金塊健康狀況佳、客場戰績強勢，且 Jokic 與 Murray 的星級優勢明顯。暴龍缺少 Barrett 與 Leonard，加上主場戰績不佳，爆冷機會較低，但主場優勢與近期勝利使信心維持中等。",
      "odds": 1.7,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1287,8 +1141,8 @@
      "reasoning": "Denver carries a significant health advantage while Toronto is missing two key rotation pieces. The Nuggets' strong 6-2 road record and 7-3 mark over the last ten games outpace the Raptors' 3-7 home and recent splits, giving Denver the clear edge.",
      "reasoning_zh": "丹佛沒有傷兵，反觀多倫多缺少巴瑞特與雷納德兩名關鍵輪替；金塊客場6勝2敗且近10戰7勝，明顯優於暴龍主場3勝7敗與近10戰3勝的低迷表現，整體佔優。",
      "odds": 1.7,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1302,8 +1156,8 @@
      "reasoning": "Denver has the better record, recent form, and road results, while Toronto is without Barrett and Leonard. Rest is even and the per-100 gap is small, so the Nuggets are the clearer side without a blowout edge.",
      "reasoning_zh": "金塊在戰績、近況與客場成績都較佳，暴龍又缺少巴雷特與李奧納德。雙方休息相同、百回合效率差距不大，因此金塊優勢明確，但不至於一面倒。",
      "odds": 1.7,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1317,8 +1171,8 @@
      "reasoning": "Denver enters fully healthy with elite road form (6-2) and Jokic/Murray playing well, while Toronto is missing 60 minutes per game from Barrett and Kawhi on top of a weak 3-7 home record. The injury-adjusted matchup points to a comfortable Nuggets road win around 9 points.",
      "reasoning_zh": "金塊以完整陣容出戰，客場戰績6勝2敗、近10場7勝3敗，Jokic與Murray狀態火熱；反觀暴龍主場僅3勝7敗，又少了Barrett與Kawhi合計每場60分鐘的輪值戰力。在傷兵差距明顯的情況下，預期金塊以約9分之差在客場取勝。",
      "odds": 1.7,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [
@@ -1332,11 +1186,157 @@
      "edge": null,
      "confidence": "med",
      "why": "共識分差 -6.0 vs 盤口 +2.5（差 3.5 分）",
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
-   "hits": null
+   "hits": "0/7"
+  },
+  {
+   "game_id": "2026-11-29_NOP@POR",
+   "game_date": "2026-11-29",
+   "status": "final",
+   "commence_time": "2026-11-29T23:00:00Z",
+   "tw": "11/29(日) 16:00",
+   "home": "POR",
+   "away": "NOP",
+   "home_zh": "拓荒者",
+   "away_zh": "鵜鶘",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "New Orleans Pelicans",
+   "home_en": "Trail Blazers",
+   "away_en": "Pelicans",
+   "home_score": 112,
+   "away_score": 109,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-11-29T22:35:03Z",
+    "ml_home": 1.17,
+    "ml_away": 5.43,
+    "spread_line": -12.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.9
+   },
+   "consensus": {
+    "home_win_prob": 0.837,
+    "pred_margin": 12.6,
+    "pred_total": 225.4,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "POR",
+    "fav_zh": "拓荒者",
+    "fav_en": "Trail Blazers",
+    "fav_prob": 0.837
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.84,
+     "pred_margin": 14.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "Portland owns the stronger season profile, recent form, home record, and last-10 efficiency matchup. New Orleans' depleted lineup and 2-6 road record make POR the clear pick, though Portland's absences add some uncertainty.",
+     "reasoning_zh": "波特蘭在本季整體表現、近期狀態、主場戰績與近10場攻守效率對位上都明顯占優。紐奧良陣容殘缺且客場僅2勝6敗，因此看好拓荒者取勝，但波特蘭自身的傷兵仍帶來一些不確定性。",
+     "odds": 1.17,
+     "result": "WON",
+     "pnl": 17.0
+    },
+    {
+     "name": "Claude",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.8,
+     "pred_margin": 12.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Portland is much stronger on both ends and New Orleans is without its two best creators in Zion and Murray. That outweighs Portland losing Lillard, especially with Morant back. The margin may land slightly under the -12.5 line because of Portland's absences and Morant's possible minutes limit.",
+     "reasoning_zh": "拓荒者攻守兩端都明顯較強，鵜鶘又少了錫安與莫瑞兩大主要持球核心，影響大於拓荒者缺少里拉德，何況莫蘭特已經復出。不過考量拓荒者自身傷兵，以及莫蘭特可能受到上場時間限制，分差可能略低於讓分盤的12.5分。",
+     "odds": 1.17,
+     "result": "WON",
+     "pnl": 17.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.85,
+     "pred_margin": 15.0,
+     "pred_total": 227.0,
+     "confidence": "high",
+     "reasoning": "Portland is in excellent form and gets a massive boost with Ja Morant returning to the lineup, even with Damian Lillard sidelined. Meanwhile, New Orleans is severely depleted without Zion Williamson and Dejounte Murray, and their defense has been porous all season. The Trail Blazers' significant statistical advantages on both ends of the floor should lead to a comfortable home victory.",
+     "reasoning_zh": "拓荒者近況極佳，加上莫蘭特（Ja Morant）傷癒歸隊，即使里拉德（Damian Lillard）缺陣仍如虎添翼。反觀鵜鶘受到嚴重傷兵困擾，缺少威廉森（Zion Williamson）與莫瑞（Dejounte Murray）兩大主力，且本季防守端漏洞百出。拓荒者在攻守兩端皆佔據絕對優勢，預期能在主場輕鬆取勝。",
+     "odds": 1.17,
+     "result": "WON",
+     "pnl": 17.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.86,
+     "pred_margin": 12.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "Portland's home form, rest, and much stronger recent net rating give them a clear edge, especially with New Orleans missing its top two scorers/creators. The Pelicans' poor road defense should allow Portland to score efficiently.",
+     "reasoning_zh": "波特蘭主場表現強勢且近期淨效率遠優於紐奧良，加上鵜鶘缺少 Zion Williamson 與 Dejounte Murray 兩大主力，進攻與組織都受影響。鵜鶘客場防守不佳，預計拓荒者能有效得分並拿下勝利。",
+     "odds": 1.17,
+     "result": "WON",
+     "pnl": 17.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.85,
+     "pred_margin": 12.0,
+     "pred_total": 226.0,
+     "confidence": "high",
+     "reasoning": "Portland's lineup-adjusted efficiency, home dominance, and New Orleans' severe injury absences and defensive collapse over the last 10 games create a lopsided matchup favoring the Trail Blazers.",
+     "reasoning_zh": "拓荒者近10場攻防效率遠優於鵜鶘，加上主場戰績強勢，而鵜鶘不僅客場戰績低迷，更因Zion Williamson與Dejounte Murray缺陣導致進攻與防守體系嚴重受損，雙方戰力差距懸殊。",
+     "odds": 1.17,
+     "result": "WON",
+     "pnl": 17.0
+    },
+    {
+     "name": "Grok",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.81,
+     "pred_margin": 12.0,
+     "pred_total": 226.0,
+     "confidence": "high",
+     "reasoning": "Portland’s efficiency gap, home court, and recent form outweigh shared absences. New Orleans is 2-6 on the road with a -7.5 differential and is without Zion Williamson and Dejounte Murray, while Portland’s defense should limit a depleted Pelicans offense. A double-digit home win near the market spread is the objective read, with some uncertainty from Lillard and Sharpe being out and Morant just returning.",
+     "reasoning_zh": "拓荒者的攻防效率、主場與近期狀態明顯優於鵜鶘，雙方雖都有主力缺陣，但鵜鶘客場僅2勝6敗、淨勝分-7.5，又缺少Zion Williamson與Dejounte Murray。波特蘭防守應能壓制殘陣進攻，客觀預期主場雙位數獲勝、接近盤口；不確定性來自里拉德與Sharpe缺陣，以及Morant剛復出。",
+     "odds": 1.17,
+     "result": "WON",
+     "pnl": 17.0
+    },
+    {
+     "name": "GLM",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.85,
+     "pred_margin": 11.0,
+     "pred_total": 225.0,
+     "confidence": "high",
+     "reasoning": "Portland's superior two-way form and home edge, combined with New Orleans missing Zion Williamson and Dejounte Murray (roughly 64 combined minutes per game), creates a clear advantage even without Lillard, as Ja Morant returns and role players like Avdija and Camara fill the scoring gap. The matchup module shows a +18.6 per-100 net edge for POR, supporting a comfortable double-digit home win around 118-107.",
+     "reasoning_zh": "拓荒者近況出色（13勝6敗、3連勝、淨勝分+7.2），且鵜鶘缺少 Zion Williamson 與 Dejounte Murray 兩大主力（合計每場約64分鐘），即使里拉德缺陣，莫蘭特傷癒回歸加上 Avdija、Camara 等板凳戰力補上火力，拓荒者仍佔明顯優勢。對位模組顯示拓荒者每百回合淨勝+18.6，預期主場約以118比107輕鬆過關。",
+     "odds": 1.17,
+     "result": "WON",
+     "pnl": 17.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
   },
   {
    "game_id": "2026-11-29_PHX@UTA",
@@ -1387,8 +1387,8 @@
      "reasoning": "Phoenix owns the better overall and recent form, and Utah's major absences deepen an already unfavorable efficiency matchup. Home court offers limited reassurance because the Jazz are 1-10 at home and have lost four straight.",
      "reasoning_zh": "鳳凰城在整體與近期狀態上都較佳，而猶他多名主力缺陣，讓原本就不利的攻防效率對位更加惡化。爵士主場僅1勝10敗且正值4連敗，因此主場優勢的支撐有限。",
      "odds": 1.54,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Claude",
@@ -1402,8 +1402,8 @@
      "reasoning": "Utah is badly depleted without Markkanen and Jaren Jackson Jr. and has been dreadful at home, while Phoenix holds a clear net-rating edge with rest even. Phoenix should win by roughly 6-8 points, slightly more than the market implies.",
      "reasoning_zh": "爵士缺少馬卡寧與小傑克森，主場戰績僅1勝10敗，太陽在淨效率上明顯佔優且雙方休息天數相同。預期太陽約贏6至8分，略高於盤口預期。",
      "odds": 1.54,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1417,8 +1417,8 @@
      "reasoning": "The Jazz are severely depleted without their top frontcourt duo, Lauri Markkanen and Jaren Jackson Jr., which will cripple both their scoring and defense. Phoenix comes in relatively healthy and boasts a significantly better net rating, making them heavy favorites against a Utah team that is just 1-10 at home.",
      "reasoning_zh": "爵士隊在缺少主力前場雙核（馬卡南和傑克森）的情況下戰力大損，攻防兩端都將面臨嚴峻考驗。太陽隊陣容相對健康，且淨效率值明顯優於對手，面對主場戰績僅1勝10敗的爵士，太陽有極高的勝算。",
      "odds": 1.54,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -1432,8 +1432,8 @@
      "reasoning": "Phoenix's healthier rotation and Utah's depleted frontcourt plus poor home record point to a road win, though Utah's home pace keeps the total moderate.",
      "reasoning_zh": "鳳凰城太陽陣容較健康，猶他爵士缺少 Markkanen、Jackson Jr. 等主力且主場戰績僅 1 勝 10 敗，量化模組也偏向太陽，因此預測太陽客場取勝。",
      "odds": 1.54,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1447,8 +1447,8 @@
      "reasoning": "Utah is severely depleted with three key rotation players out including their best scorer Markkanen, while Phoenix is nearly at full strength. The Jazz have the West's worst record, a brutal home record (1-10), and are on a four-game losing streak. Phoenix holds meaningful edges in every quantitative module and should comfortably cover even on the road.",
      "reasoning_zh": "爵士嚴缺陣，包括頭號得分手Markkanen在內三名球員缺陣，而太陽幾乎完整。爵士戰績西區墊底、主場僅1勝10負，且吞下四連敗。太陽在各項量化模組皆佔優，客場應能輕鬆取勝。",
      "odds": 1.54,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1462,8 +1462,8 @@
      "reasoning": "Utah’s home record (1-10), four-game skid, and absence of Markkanen, Jackson Jr., and Mykhailiuk are a much larger hit than Phoenix missing Mark Williams. Efficiency and last-10 form also favor the Suns, with an even rest edge, so Phoenix is the clearer side by a mid-single-digit margin rather than a toss-up.",
      "reasoning_zh": "爵士主場僅1勝10敗、連敗4場，又缺馬凱南、傑克森二世與米哈伊柳克，傷兵影響遠大於太陽缺威廉斯。攻防效率與近10場狀態同樣偏向太陽，雙方休息天數相同，因此客隊以中個位數分差取勝的機率較高，並非五五波。",
      "odds": 1.54,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1477,8 +1477,8 @@
      "reasoning": "All quantitative modules favor Phoenix: Utah is missing roughly 77 minutes per game of rotation (Markkanen, Jackson Jr., Mykhailiuk) and sits at 1-10 at home on a four-game skid, while Phoenix is near full strength with a superior recent profile (6-4 last 10, -1.3 net vs -7.8). Phoenix's modest .500 record and two-game skid keep this from being a high-confidence lock, but the talent and availability gap points clearly to a road win around 115-108.",
      "reasoning_zh": "所有量化模組皆傾向太陽隊：爵士缺少約每場77分鐘的輪替戰力（馬卡南、傑克森、米哈伊柳克），主場僅1勝10敗且處於4連敗，而太陽隊傷兵影響極小、近10場6勝4敗且淨勝分明顯較佳。太陽隊勝率僅五成且近期2連敗，因此信心為中等，但戰力與可用性差距明顯指向客場獲勝，預估約115比108。",
      "odds": 1.54,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [
@@ -1492,11 +1492,11 @@
      "edge": null,
      "confidence": "med",
      "why": "共識分差 -8.2 vs 盤口 +4.5（差 3.7 分）",
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
-   "hits": null
+   "hits": "0/7"
   },
   {
    "game_id": "2026-11-29_LAL@MEM",
