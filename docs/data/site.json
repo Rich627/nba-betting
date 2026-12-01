@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:36:33-07:00",
+ "generated_at": "2026-11-30T19:00:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -314,8 +314,8 @@
    "away_name": "Washington Wizards",
    "home_en": "Hornets",
    "away_en": "Wizards",
-   "home_score": 32,
-   "away_score": 26,
+   "home_score": 95,
+   "away_score": 86,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-01T00:00:09Z",
@@ -474,8 +474,8 @@
    "away_name": "Denver Nuggets",
    "home_en": "Pistons",
    "away_en": "Nuggets",
-   "home_score": 25,
-   "away_score": 26,
+   "home_score": 89,
+   "away_score": 80,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-01T00:00:09Z",
@@ -609,7 +609,7 @@
   {
    "game_id": "2026-11-30_OKC@BKN",
    "game_date": "2026-11-30",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-01T00:30:00Z",
    "tw": "11/30(一) 17:30",
    "home": "BKN",
@@ -620,8 +620,8 @@
    "away_name": "Oklahoma City Thunder",
    "home_en": "Nets",
    "away_en": "Thunder",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 68,
+   "away_score": 59,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-01T00:35:03Z",
@@ -755,7 +755,7 @@
   {
    "game_id": "2026-11-30_LAL@HOU",
    "game_date": "2026-11-30",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-01T00:30:00Z",
    "tw": "11/30(一) 17:30",
    "home": "HOU",
@@ -766,8 +766,8 @@
    "away_name": "Los Angeles Lakers",
    "home_en": "Rockets",
    "away_en": "Lakers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 51,
+   "away_score": 54,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-01T00:35:03Z",
@@ -901,7 +901,7 @@
   {
    "game_id": "2026-11-30_BOS@DAL",
    "game_date": "2026-11-30",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-01T01:00:00Z",
    "tw": "11/30(一) 18:00",
    "home": "DAL",
@@ -912,8 +912,8 @@
    "away_name": "Boston Celtics",
    "home_en": "Mavericks",
    "away_en": "Celtics",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 43,
+   "away_score": 45,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-01T00:35:03Z",
@@ -1061,7 +1061,7 @@
   {
    "game_id": "2026-11-30_SAS@MIL",
    "game_date": "2026-11-30",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-01T01:00:00Z",
    "tw": "11/30(一) 18:00",
    "home": "MIL",
@@ -1072,8 +1072,8 @@
    "away_name": "San Antonio Spurs",
    "home_en": "Bucks",
    "away_en": "Spurs",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 68,
+   "away_score": 54,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-01T00:35:03Z",
