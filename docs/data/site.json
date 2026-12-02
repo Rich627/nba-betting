@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:37:05-07:00",
+ "generated_at": "2026-12-01T23:45:41-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -15,52 +15,52 @@
  "summary": {
   "n_predicted_games": 192,
   "n_recs": 40,
-  "recs_won": 17,
-  "recs_graded": 39,
-  "recs_pnl": -567.0
+  "recs_won": 18,
+  "recs_graded": 40,
+  "recs_pnl": -476.0
  },
  "wallet": [
   {
    "model": "Gemini",
-   "bets": 184,
-   "wins": 126,
-   "pnl": -150.0
+   "bets": 192,
+   "wins": 130,
+   "pnl": -279.0
   },
   {
    "model": "Claude",
-   "bets": 182,
-   "wins": 124,
-   "pnl": -457.0
+   "bets": 190,
+   "wins": 128,
+   "pnl": -586.0
   },
   {
    "model": "GPT",
-   "bets": 184,
-   "wins": 124,
-   "pnl": -566.0
-  },
-  {
-   "model": "DeepSeek",
-   "bets": 184,
-   "wins": 123,
-   "pnl": -607.0
+   "bets": 192,
+   "wins": 128,
+   "pnl": -695.0
   },
   {
    "model": "Grok",
-   "bets": 184,
-   "wins": 121,
-   "pnl": -852.0
+   "bets": 192,
+   "wins": 126,
+   "pnl": -731.0
+  },
+  {
+   "model": "DeepSeek",
+   "bets": 192,
+   "wins": 126,
+   "pnl": -893.0
   },
   {
    "model": "Kimi",
-   "bets": 183,
-   "wins": 119,
-   "pnl": -901.0
+   "bets": 191,
+   "wins": 123,
+   "pnl": -937.0
   },
   {
    "model": "GLM",
-   "bets": 183,
-   "wins": 120,
-   "pnl": -1020.0
+   "bets": 191,
+   "wins": 124,
+   "pnl": -1149.0
   }
  ],
  "wallet_history": {
@@ -123,7 +123,7 @@
     -279.0,
     -369.0,
     -457.0,
-    -457.0
+    -586.0
    ],
    "DeepSeek": [
     61.0,
@@ -153,7 +153,7 @@
     -249.0,
     -339.0,
     -607.0,
-    -607.0
+    -893.0
    ],
    "GLM": [
     46.0,
@@ -183,7 +183,7 @@
     -662.0,
     -752.0,
     -1020.0,
-    -1020.0
+    -1149.0
    ],
    "GPT": [
     61.0,
@@ -213,7 +213,7 @@
     -388.0,
     -478.0,
     -566.0,
-    -566.0
+    -695.0
    ],
    "Gemini": [
     61.0,
@@ -243,7 +243,7 @@
     28.0,
     -62.0,
     -150.0,
-    -150.0
+    -279.0
    ],
    "Grok": [
     61.0,
@@ -273,7 +273,7 @@
     -494.0,
     -584.0,
     -852.0,
-    -852.0
+    -731.0
    ],
    "Kimi": [
     61.0,
@@ -303,595 +303,11 @@
     -794.0,
     -808.0,
     -901.0,
-    -901.0
+    -937.0
    ]
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026-12-01_TOR@HOU",
-   "game_date": "2026-12-01",
-   "status": "live",
-   "commence_time": "2026-12-02T01:30:00Z",
-   "tw": "12/1(二) 18:30",
-   "home": "HOU",
-   "away": "TOR",
-   "home_zh": "火箭",
-   "away_zh": "暴龍",
-   "home_name": "Houston Rockets",
-   "away_name": "Toronto Raptors",
-   "home_en": "Rockets",
-   "away_en": "Raptors",
-   "home_score": 97,
-   "away_score": 96,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-02T00:35:03Z",
-    "ml_home": 1.45,
-    "ml_away": 2.8,
-    "spread_line": -5.5,
-    "spread_home_odds": 1.87,
-    "spread_away_odds": 1.94
-   },
-   "consensus": {
-    "home_win_prob": 0.701,
-    "pred_margin": 7.9,
-    "pred_total": 223.9,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "HOU",
-    "fav_zh": "火箭",
-    "fav_en": "Rockets",
-    "fav_prob": 0.701
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "HOU",
-     "pick_zh": "火箭",
-     "pick_en": "Rockets",
-     "home_win_prob": 0.7,
-     "pred_margin": 8.0,
-     "pred_total": 226.0,
-     "confidence": "med",
-     "reasoning": "Houston's strong home record, superior recent efficiency, and Toronto's heavier injury burden outweigh the Raptors' rest advantage. The Rockets are the more likely winner, though the back-to-back keeps confidence below high.",
-     "reasoning_zh": "休士頓擁有出色的主場戰績、較佳的近期攻守效率，加上多倫多傷兵影響更大，足以抵銷暴龍的休息優勢。火箭較可能獲勝，但背靠背出賽使信心未達高等級。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "HOU",
-     "pick_zh": "火箭",
-     "pick_en": "Rockets",
-     "home_win_prob": 0.68,
-     "pred_margin": 8.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "Houston's elite home form and large efficiency edge outweigh the back-to-back fatigue and VanVleet's absence. Toronto is thin without Barrett and Leonard, though Barnes' hot form keeps it competitive. Expect a Rockets win by roughly the market spread.",
-     "reasoning_zh": "火箭主場戰績11勝1敗、效率優勢明顯，足以抵銷背靠背疲勞與范弗利特缺陣的影響。暴龍少了巴瑞特與雷納德，陣容單薄，但巴恩斯手感火燙，比賽仍有一定競爭性。預期火箭獲勝，分差約與盤口讓分相當。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "HOU",
-     "pick_zh": "火箭",
-     "pick_en": "Rockets",
-     "home_win_prob": 0.68,
-     "pred_margin": 8.0,
-     "pred_total": 222.0,
-     "confidence": "high",
-     "reasoning": "Despite playing on a back-to-back, the Rockets boast an elite 11-1 home record and a significant +9.3 point differential. The Raptors are missing crucial offensive pieces in RJ Barrett and Kawhi Leonard, which will make it difficult for them to keep pace with Houston's highly efficient offense. Expect Houston's depth and home-court advantage to overcome any fatigue.",
-     "reasoning_zh": "儘管火箭處於「背靠背」出賽的劣勢，但他們本季在主場擁有 11 勝 1 敗的統治級戰績，且場均勝分差高達 +9.3。暴龍方面缺少了 RJ Barrett 與 Kawhi Leonard 兩名關鍵得分手，這將使他們難以跟上火箭近期高效的進攻節奏。預期火箭能憑藉陣容深度與主場優勢克服體能考驗，順利收下勝利。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "HOU",
-     "pick_zh": "火箭",
-     "pick_en": "Rockets",
-     "home_win_prob": 0.72,
-     "pred_margin": 8.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "Houston's elite home form and superior net rating give them a clear edge, while Toronto is missing Barrett and Leonard. The Rockets are on a back-to-back, but the lineup/pace matchup and injury impact still favor Houston.",
-     "reasoning_zh": "休士頓主場 11 勝 1 敗、淨勝分 +9.3 明顯優於暴龍的 +1.8，且暴龍缺少 Barrett 與 Leonard。火箭雖背靠背出賽，但陣容節奏對位與傷兵影響仍偏向火箭。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "HOU",
-     "pick_zh": "火箭",
-     "pick_en": "Rockets",
-     "home_win_prob": 0.76,
-     "pred_margin": 8.0,
-     "pred_total": 224.0,
-     "confidence": "high",
-     "reasoning": "Houston's elite home form, substantial per-possession advantage, and Toronto's severe injury toll outweigh the Rockets' back-to-back fatigue. The Raptors' missing rotation minutes and inferior defense on the road make an upset unlikely against a top-tier Western Conference team.",
-     "reasoning_zh": "火箭主場戰績強勢（11勝1負）且每百回合淨勝對手達 +10.4，加上暴龍傷兵滿營（缺陣約67分鐘輪替），即便火箭是背靠背出賽，暴龍在客場仍難以撼動西區第二的強隊。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "HOU",
-     "pick_zh": "火箭",
-     "pick_en": "Rockets",
-     "home_win_prob": 0.67,
-     "pred_margin": 7.0,
-     "pred_total": 223.0,
-     "confidence": "med",
-     "reasoning": "Houston's record, home dominance, and large net-rating edge outweigh a back-to-back and VanVleet's absence. Toronto is slightly fresher and Barnes is hot, but losing Barrett and Leonard removes too much creation against a top Western seed, so a Rockets win by about seven is the objective read rather than a blowout.",
-     "reasoning_zh": "火箭的戰績、主場優勢與淨效率差距明顯大於暴龍，足以抵銷背靠背與范弗利特缺陣。暴龍休息稍多且巴恩斯手感火熱，但巴雷特與李奧納缺席削弱進攻組織，面對西區前段球隊難以翻盤，客觀預期火箭小勝約七分而非大勝。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "HOU",
-     "pick_zh": "火箭",
-     "pick_en": "Rockets",
-     "home_win_prob": 0.7,
-     "pred_margin": 8.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "All three quantitative modules favor Houston, whose 11-1 home record and last-10 net rating edge (+10.4/100) outweigh back-to-back fatigue, especially with Toronto missing ~60 mpg from Barrett and Leonard. Toronto's two-day rest and Barnes' 41-point outburst keep the margin respectable, but Houston's depth (Sengun, Amen Thompson) and home dominance should decide it.",
-     "reasoning_zh": "三項量化模組皆偏向火箭：主場11勝1敗的宰制力與近十場淨效率優勢（每百回合+10.4）足以蓋過背靠背的體能隱憂，尤其暴龍缺少Barrett與Leonard合計約60分鐘的戰力。暴龍多休一天且Barnes剛轟下41分，能讓比數不至於崩盤，但火箭的深度（Sengun、Amen Thompson）與主場優勢應能穩定取勝。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
-   "game_id": "2026-12-01_LAC@PHX",
-   "game_date": "2026-12-01",
-   "status": "live",
-   "commence_time": "2026-12-02T02:00:00Z",
-   "tw": "12/1(二) 19:00",
-   "home": "PHX",
-   "away": "LAC",
-   "home_zh": "太陽",
-   "away_zh": "快艇",
-   "home_name": "Phoenix Suns",
-   "away_name": "Los Angeles Clippers",
-   "home_en": "Suns",
-   "away_en": "Clippers",
-   "home_score": 55,
-   "away_score": 65,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-02T02:00:08Z",
-    "ml_home": 1.41,
-    "ml_away": 3.02,
-    "spread_line": -6.5,
-    "spread_home_odds": 1.87,
-    "spread_away_odds": 1.95
-   },
-   "consensus": {
-    "home_win_prob": 0.726,
-    "pred_margin": 7.6,
-    "pred_total": 221.9,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "PHX",
-    "fav_zh": "太陽",
-    "fav_en": "Suns",
-    "fav_prob": 0.726
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "PHX",
-     "pick_zh": "太陽",
-     "pick_en": "Suns",
-     "home_win_prob": 0.74,
-     "pred_margin": 8.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "Phoenix owns the stronger recent two-way profile and faces a Clippers team that is winless on the road with a -6.9 season point differential. The Suns' own three-game skid limits confidence, but the matchup and home-court indicators favor PHX.",
-     "reasoning_zh": "鳳凰城近期的攻守效率明顯較佳，且面對本季客場 0 勝 10 敗、平均得失分差為 -6.9 的快艇。太陽目前也吞下 3 連敗，因此信心不宜過高，但對戰條件與主場優勢仍偏向 PHX。",
-     "odds": 1.4,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "PHX",
-     "pick_zh": "太陽",
-     "pick_en": "Suns",
-     "home_win_prob": 0.7,
-     "pred_margin": 8.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "Phoenix holds a clear efficiency edge over the last 10 games, and the Clippers have been winless on the road while missing Beal and depth pieces. Phoenix's three-game skid and modest home record keep this from being a lock, but the Suns should win by a mid-single-digit margin.",
-     "reasoning_zh": "太陽近十場效率明顯佔優，快艇本季客場未嘗勝績，且缺少比爾與多名輪替球員。太陽雖然三連敗、主場戰績也普通，勝負並非十拿九穩，但預期仍能以五到九分左右的差距拿下比賽。",
-     "odds": 1.4,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "PHX",
-     "pick_zh": "太陽",
-     "pick_en": "Suns",
-     "home_win_prob": 0.74,
-     "pred_margin": 8.0,
-     "pred_total": 220.0,
-     "confidence": "high",
-     "reasoning": "The Clippers are struggling immensely, going winless on the road (0-10) and riding a seven-game losing streak. Phoenix boasts a superior net rating and offensive efficiency, and with LAC missing Bradley Beal, the Suns are well-positioned to snap their own three-game skid at home.",
-     "reasoning_zh": "快艇本季客場一勝難求（0勝10敗），且目前正處於七連敗的低潮。太陽在淨效率值與進攻表現上佔有明顯優勢，加上快艇缺少了 Bradley Beal 削弱了進攻火力，太陽非常有機會在主場終止自己的三連敗。",
-     "odds": 1.4,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "PHX",
-     "pick_zh": "太陽",
-     "pick_en": "Suns",
-     "home_win_prob": 0.72,
-     "pred_margin": 8.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "Phoenix has a clear lineup and pace advantage at home against a Clippers team that is winless on the road and missing key players, though Phoenix's three-game losing streak adds some risk.",
-     "reasoning_zh": "太陽在主場對上客場0勝10敗且缺少比爾的快艇，陣容與節奏數據明顯佔優，但太陽近期三連敗略添變數。",
-     "odds": 1.4,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "PHX",
-     "pick_zh": "太陽",
-     "pick_en": "Suns",
-     "home_win_prob": 0.72,
-     "pred_margin": 6.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "The Suns hold a massive +12.2 net rating advantage per 100 possessions over the last 10 games, while the Clippers are winless on the road and missing rotation minutes. Phoenix's superior offensive efficiency and home court should overcome their recent 3-game skid.",
-     "reasoning_zh": "太陽隊近10場每100回合淨效率值領先+12.2，且快艇客場0勝10負並有輪替傷兵；儘管太陽近期3連敗，主場進攻效率與對位優勢仍足以壓制快艇。",
-     "odds": 1.4,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "PHX",
-     "pick_zh": "太陽",
-     "pick_en": "Suns",
-     "home_win_prob": 0.71,
-     "pred_margin": 7.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "Phoenix is the clearer side: equal rest, a large last-10 efficiency edge, and a Clippers team that is 0-10 on the road with a seven-game skid and more absences. The Suns' own three-game slide and .500 home mark keep this from a high-confidence blowout call, so a modest home win around the market spread is the data-backed lean.",
-     "reasoning_zh": "數據明顯偏向太陽：雙方休息相同，近10場效率淨值太陽領先約12.2分／百回合，快艇客場0勝10敗、連敗7場，且缺陣輪換時間更多（含Beal）。太陽主場僅5勝5敗且連敗3場，因此不宜過度看好大勝，較合理的是小幅主場取勝。",
-     "odds": 1.4,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "PHX",
-     "pick_zh": "太陽",
-     "pick_en": "Suns",
-     "home_win_prob": 0.75,
-     "pred_margin": 8.0,
-     "pred_total": 222.0,
-     "confidence": "high",
-     "reasoning": "Phoenix holds clear edges across every module: a +12.2 per-100 matchup advantage, better recent form (6-4 vs 2-8), and facing a Clippers team that is winless (0-10) on the road with a 7-game losing streak and heavier injury losses (Beal out). The Suns' own 3-game slide keeps this from being a blowout lock, but the data supports a comfortable home win around 8 points.",
-     "reasoning_zh": "太陽隊在各項數據模組均占優：每百回合淨勝分差距達 +12.2、近十場戰績較佳（6勝4敗對2勝8敗），且快艇本季客場 0勝10敗、正處於七連敗，傷兵狀況也更嚴重（比爾缺陣）。太陽本身的三連敗讓比賽不至於一面倒，但數據支持太陽以約 8 分之差在主場獲勝。",
-     "odds": 1.4,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
-   "game_id": "2026-12-01_UTA@GSW",
-   "game_date": "2026-12-01",
-   "status": "live",
-   "commence_time": "2026-12-02T03:00:00Z",
-   "tw": "12/1(二) 20:00",
-   "home": "GSW",
-   "away": "UTA",
-   "home_zh": "勇士",
-   "away_zh": "爵士",
-   "home_name": "Golden State Warriors",
-   "away_name": "Utah Jazz",
-   "home_en": "Warriors",
-   "away_en": "Jazz",
-   "home_score": 32,
-   "away_score": 17,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-02T02:35:04Z",
-    "ml_home": 1.54,
-    "ml_away": 2.6,
-    "spread_line": -4.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.91
-   },
-   "consensus": {
-    "home_win_prob": 0.651,
-    "pred_margin": 5.9,
-    "pred_total": 218.4,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "GSW",
-    "fav_zh": "勇士",
-    "fav_en": "Warriors",
-    "fav_prob": 0.651
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "GSW",
-     "pick_zh": "勇士",
-     "pick_en": "Warriors",
-     "home_win_prob": 0.65,
-     "pred_margin": 5.0,
-     "pred_total": 217.0,
-     "confidence": "med",
-     "reasoning": "Golden State's dominant home record and Utah's heavier listed injury-minute burden outweigh the Warriors' own major absences. Curry's absence and Utah's recent player-ability edge keep the matchup competitive, but GSW has the stronger overall profile at home.",
-     "reasoning_zh": "金州勇士出色的主場戰績，加上猶他爵士缺陣球員的賽季上場時間負擔較重，足以抵銷勇士本身的重要傷兵影響。柯瑞缺陣且爵士近期可用球員能力略占優勢，讓比賽仍可能膠著，但勇士在主場的整體條件較佳。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "GSW",
-     "pick_zh": "勇士",
-     "pick_en": "Warriors",
-     "home_win_prob": 0.63,
-     "pred_margin": 6.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "Golden State's dominant home record and Utah's heavy injury losses outweigh the Warriors' own missing stars. Keyonte George's form and the Cam Thomas signing add some variance. The market's -4.5 line looks about right, and I lean GSW by around 6.",
-     "reasoning_zh": "勇士主場戰績亮眼，加上爵士缺少馬卡寧與小傑克森等主力，這些優勢足以抵銷勇士自身多名球星缺陣的影響。喬治近況火熱，加上簽下卡姆·湯瑪斯，為比賽增添一些變數。市場開出的-4.5讓分大致合理，我傾向勇士贏約6分。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "GSW",
-     "pick_zh": "勇士",
-     "pick_en": "Warriors",
-     "home_win_prob": 0.68,
-     "pred_margin": 8.0,
-     "pred_total": 218.0,
-     "confidence": "high",
-     "reasoning": "Despite missing Stephen Curry, the Warriors have been dominant at home with a 9-1 record. The Jazz are struggling significantly at 4-17 and will be without their top frontcourt duo of Lauri Markkanen and Jaren Jackson Jr., making it difficult for them to compete against Golden State's home-court advantage.",
-     "reasoning_zh": "儘管少了史蒂芬·柯瑞，勇士隊在主場依然保有 9 勝 1 敗的統治級戰績。爵士隊目前以 4 勝 17 敗陷入低迷，且少了主力前場搭檔馬卡南（Lauri Markkanen）與傑克森（Jaren Jackson Jr.），在客場很難與勇士抗衡。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "GSW",
-     "pick_zh": "勇士",
-     "pick_en": "Warriors",
-     "home_win_prob": 0.62,
-     "pred_margin": 5.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "Golden State's home dominance and Utah's larger minute losses outweigh Utah's slight edge in available-player metrics. Expect a moderately paced game with the Warriors pulling away late.",
-     "reasoning_zh": "勇士主場優勢和爵士較多的缺陣時間影響，壓過爵士在可用球員指標上的微幅優勢。預期比賽節奏中等，勇士在末段拉開差距。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "GSW",
-     "pick_zh": "勇士",
-     "pick_en": "Warriors",
-     "home_win_prob": 0.68,
-     "pred_margin": 5.0,
-     "pred_total": 217.0,
-     "confidence": "high",
-     "reasoning": "Golden State's dominant home record and significantly healthier roster outweigh Stephen Curry's absence against a depleted Utah team that struggles on the road.",
-     "reasoning_zh": "儘管斯蒂芬·柯瑞缺陣，金州勇士憑藉強勢的主場戰績與明顯更健康的陣容，面對陣容嚴重缺損且客場表現低迷的猶他爵士仍佔據優勢。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "GSW",
-     "pick_zh": "勇士",
-     "pick_en": "Warriors",
-     "home_win_prob": 0.62,
-     "pred_margin": 5.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "Golden State’s 9-1 home mark and Utah’s 4-17 record with a -7.1 differential outweigh a modest available-talent edge for the Jazz. Both clubs are shorthanded and the efficiency gap is small, so this projects as a home win by about five rather than a blowout.",
-     "reasoning_zh": "勇士主場9勝1敗，爵士整體4勝17敗、淨勝分差-7.1，主場優勢足以壓過爵士可用球員能力值略優的訊號。雙方主力都大量缺陣、近期效率差距不大，因此預期金州小勝約五分，而非大勝。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "GSW",
-     "pick_zh": "勇士",
-     "pick_en": "Warriors",
-     "home_win_prob": 0.68,
-     "pred_margin": 7.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "Golden State's dominant 9-1 home form — achieved mostly without Curry — combined with Utah's far heavier injury burden (77 missing minutes vs 26) and poor road record (2-7) points to a home win. Utah's recent upset of Phoenix and GSW's thin backcourt keep this from being a high-confidence blowout, but the matchup net (+1.0 per 100) and injury edge still favor the Warriors by roughly 7.",
-     "reasoning_zh": "勇士主場9勝1敗、尋求主場10連勝，且這波主場戰績多半是在柯瑞缺陣下打出，主場統治力明顯；爵士傷兵狀況嚴重得多（缺陣約77分鐘對比勇士26分鐘），客場僅2勝7敗。雖然爵士剛擊敗太陽、勇士後場人手吃緊，但對位淨值與傷兵優勢仍指向勇士以約7分之差取勝。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
-   "game_id": "2026-12-01_MIN@POR",
-   "game_date": "2026-12-01",
-   "status": "scheduled",
-   "commence_time": "2026-12-02T04:00:00Z",
-   "tw": "12/1(二) 21:00",
-   "home": "POR",
-   "away": "MIN",
-   "home_zh": "拓荒者",
-   "away_zh": "灰狼",
-   "home_name": "Portland Trail Blazers",
-   "away_name": "Minnesota Timberwolves",
-   "home_en": "Trail Blazers",
-   "away_en": "Timberwolves",
-   "home_score": null,
-   "away_score": null,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-02T03:35:03Z",
-    "ml_home": 1.57,
-    "ml_away": 2.5,
-    "spread_line": -4.0,
-    "spread_home_odds": 1.87,
-    "spread_away_odds": 1.95
-   },
-   "consensus": {
-    "home_win_prob": 0.546,
-    "pred_margin": 2.1,
-    "pred_total": 218.7,
-    "agreement": 0.71,
-    "n_models": 7,
-    "fav": "POR",
-    "fav_zh": "拓荒者",
-    "fav_en": "Trail Blazers",
-    "fav_prob": 0.546
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.59,
-     "pred_margin": 3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "Portland's home-court advantage and Minnesota's more damaging backcourt absences give the Trail Blazers a narrow edge. Minnesota's better overall point differential and recent defensive profile prevent this from being a high-confidence pick.",
-     "reasoning_zh": "波特蘭的主場優勢，加上明尼蘇達後場主力缺陣的影響較大，讓拓荒者取得些微優勢。不過灰狼整體得失分差較佳，近期防守效率也更出色，因此這不是高信心預測。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.56,
-     "pred_margin": 4.0,
-     "pred_total": 222.0,
-     "confidence": "low",
-     "reasoning": "Minnesota's season numbers and recent defense are better, but losing Edwards and Ball strips most of its creation. Portland gets Morant back, has Avdija available and plays at home. The injury edge plus home court gives Portland a modest edge, though Minnesota's defense keeps this close.",
-     "reasoning_zh": "灰狼本季數據與近期防守較佳，但缺少Edwards與Ball，進攻創造力大減。拓荒者Morant回歸、Avdija可出賽，且坐擁主場。傷病優勢加上主場讓拓荒者小幅佔優，但灰狼的防守會讓比賽保持接近。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.64,
-     "pred_margin": 6.0,
-     "pred_total": 216.0,
-     "confidence": "med",
-     "reasoning": "With Minnesota missing their two primary offensive engines in Anthony Edwards and LaMelo Ball, their scoring output will likely drop significantly against a solid Portland team. The Trail Blazers, bolstered by the recent return of Ja Morant, have enough firepower and momentum on their four-game winning streak to secure a home victory.",
-     "reasoning_zh": "灰狼缺少了兩大進攻核心 Anthony Edwards 和 LaMelo Ball，這將大幅削弱他們的得分能力。拓荒者方面，雖然少了 Damian Lillard，但 Ja Morant 的強勢回歸為球隊注入了一劑強心針，加上他們目前處於四連勝的絕佳狀態，預期能在主場拿下勝利。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.56,
-     "pred_margin": 3.0,
-     "pred_total": 219.0,
-     "confidence": "low",
-     "reasoning": "Portland's home court, momentum, and available Morant/Avdija give them a narrow edge over a Minnesota team missing Edwards and Ball. Minnesota's defense and net rating should keep the game close, but Portland is slightly more likely to win.",
-     "reasoning_zh": "波特蘭的主場優勢、近況火熱，以及 Morant/Avdija 的可用戰力，讓球隊對缺少 Edwards 與 Ball 的明尼蘇達稍佔上風。灰狼的防守與淨效率能咬住比分，但拓荒者略為更有機會取勝。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "MIN",
-     "pick_zh": "灰狼",
-     "pick_en": "Timberwolves",
-     "home_win_prob": 0.45,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "Despite Portland’s four-game winning streak and home-court advantage, the per-100 efficiency matchup and availability-weighted player ability data slightly favor Minnesota, whose elite defense projects to limit Portland more than the market suggests. The absence of Anthony Edwards is partially offset by strong recent play from Ayo Dosunmu and Jaden McDaniels, keeping the Timberwolves viable on the road.",
-     "reasoning_zh": "儘管波特蘭擁有四連勝與主場優勢，但每百回合效率對位與可用球員能力數據仍略微偏向明尼蘇達；灰狼頂級的防守效率預計能對拓荒者造成比盤面更大的限制。安東尼·愛德華茲的缺陣部分被阿約·多蘇穆與傑登·麥克丹尼爾斯的近期表現抵消，使灰狼在客場仍具競爭力。",
-     "odds": 2.5,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "MIN",
-     "pick_zh": "灰狼",
-     "pick_en": "Timberwolves",
-     "home_win_prob": 0.45,
-     "pred_margin": -2.0,
-     "pred_total": 218.0,
-     "confidence": "low",
-     "reasoning": "Season point differential and the lineup matchup favor Minnesota, and availability-weighted remaining talent is essentially even after both clubs lose primary creators. Portland's home court and winning streak make this a toss-up, but they are not enough to flip the efficiency edge, so the lean is a narrow Wolves win with low confidence.",
-     "reasoning_zh": "球季分差與對位效率偏向明尼蘇達，雙方主力創造者缺陣後，剩餘陣容能力幾乎持平。波特蘭的主場與連勝讓本場接近五五波，但不足以扭轉效率優勢，因此小幅看好灰狼，信心偏低。",
-     "odds": 2.5,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.57,
-     "pred_margin": 4.0,
-     "pred_total": 214.0,
-     "confidence": "med",
-     "reasoning": "With both rosters depleted at the guard spots, the availability-weighted talent is essentially even, but Portland gets the decisive edges: home court (6-2, five straight home wins), a four-game win streak, Morant's strong return, and Avdija cleared to play, while Minnesota must create offense on the road without Edwards and Ball. I project a close, slightly lower-scoring game with Portland winning by about four.",
-     "reasoning_zh": "兩隊主力後衛皆高掛免戰牌（灰狼少了 Edwards 與 LaMelo Ball，拓荒者少了 Lillard），可用陣容戰力幾乎打平，但拓荒者握有關鍵優勢：主場戰績 6 勝 2 敗、尋求主場 6 連勝、近期 4 連勝，加上 Morant 傷癒迴歸首戰就繳出 24 分 10 助攻、得分王 Avdija 確定出賽；灰狼則須在客場缺少兩大後衛的情況下組織進攻。預期是一場比分接近、總分略低的比賽，小幅看好拓荒者贏約 4 分。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
   {
    "game_id": "2026-12-02_MEM@DET",
    "game_date": "2026-12-02",
@@ -1157,9 +573,659 @@
    "models": [],
    "recs": [],
    "hits": null
+  },
+  {
+   "game_id": "2026-12-03_WAS@MIA",
+   "game_date": "2026-12-03",
+   "status": "scheduled",
+   "commence_time": "2026-12-04T00:30:00Z",
+   "tw": "12/3(四) 17:30",
+   "home": "MIA",
+   "away": "WAS",
+   "home_zh": "熱火",
+   "away_zh": "巫師",
+   "home_name": "Miami Heat",
+   "away_name": "Washington Wizards",
+   "home_en": "Heat",
+   "away_en": "Wizards",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-03_CLE@CHI",
+   "game_date": "2026-12-03",
+   "status": "scheduled",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "tw": "12/3(四) 18:00",
+   "home": "CHI",
+   "away": "CLE",
+   "home_zh": "公牛",
+   "away_zh": "騎士",
+   "home_name": "Chicago Bulls",
+   "away_name": "Cleveland Cavaliers",
+   "home_en": "Bulls",
+   "away_en": "Cavaliers",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-03_UTA@POR",
+   "game_date": "2026-12-03",
+   "status": "scheduled",
+   "commence_time": "2026-12-04T03:00:00Z",
+   "tw": "12/3(四) 20:00",
+   "home": "POR",
+   "away": "UTA",
+   "home_zh": "拓荒者",
+   "away_zh": "爵士",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Utah Jazz",
+   "home_en": "Trail Blazers",
+   "away_en": "Jazz",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-01_MIN@POR",
+   "game_date": "2026-12-01",
+   "status": "final",
+   "commence_time": "2026-12-02T04:00:00Z",
+   "tw": "12/1(二) 21:00",
+   "home": "POR",
+   "away": "MIN",
+   "home_zh": "拓荒者",
+   "away_zh": "灰狼",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Minnesota Timberwolves",
+   "home_en": "Trail Blazers",
+   "away_en": "Timberwolves",
+   "home_score": 104,
+   "away_score": 113,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-02T03:35:03Z",
+    "ml_home": 1.57,
+    "ml_away": 2.5,
+    "spread_line": -4.0,
+    "spread_home_odds": 1.87,
+    "spread_away_odds": 1.95
+   },
+   "consensus": {
+    "home_win_prob": 0.546,
+    "pred_margin": 2.1,
+    "pred_total": 218.7,
+    "agreement": 0.71,
+    "n_models": 7,
+    "fav": "POR",
+    "fav_zh": "拓荒者",
+    "fav_en": "Trail Blazers",
+    "fav_prob": 0.546
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.59,
+     "pred_margin": 3.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Portland's home-court advantage and Minnesota's more damaging backcourt absences give the Trail Blazers a narrow edge. Minnesota's better overall point differential and recent defensive profile prevent this from being a high-confidence pick.",
+     "reasoning_zh": "波特蘭的主場優勢，加上明尼蘇達後場主力缺陣的影響較大，讓拓荒者取得些微優勢。不過灰狼整體得失分差較佳，近期防守效率也更出色，因此這不是高信心預測。",
+     "odds": 1.57,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Claude",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.56,
+     "pred_margin": 4.0,
+     "pred_total": 222.0,
+     "confidence": "low",
+     "reasoning": "Minnesota's season numbers and recent defense are better, but losing Edwards and Ball strips most of its creation. Portland gets Morant back, has Avdija available and plays at home. The injury edge plus home court gives Portland a modest edge, though Minnesota's defense keeps this close.",
+     "reasoning_zh": "灰狼本季數據與近期防守較佳，但缺少Edwards與Ball，進攻創造力大減。拓荒者Morant回歸、Avdija可出賽，且坐擁主場。傷病優勢加上主場讓拓荒者小幅佔優，但灰狼的防守會讓比賽保持接近。",
+     "odds": 1.57,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.64,
+     "pred_margin": 6.0,
+     "pred_total": 216.0,
+     "confidence": "med",
+     "reasoning": "With Minnesota missing their two primary offensive engines in Anthony Edwards and LaMelo Ball, their scoring output will likely drop significantly against a solid Portland team. The Trail Blazers, bolstered by the recent return of Ja Morant, have enough firepower and momentum on their four-game winning streak to secure a home victory.",
+     "reasoning_zh": "灰狼缺少了兩大進攻核心 Anthony Edwards 和 LaMelo Ball，這將大幅削弱他們的得分能力。拓荒者方面，雖然少了 Damian Lillard，但 Ja Morant 的強勢回歸為球隊注入了一劑強心針，加上他們目前處於四連勝的絕佳狀態，預期能在主場拿下勝利。",
+     "odds": 1.57,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.56,
+     "pred_margin": 3.0,
+     "pred_total": 219.0,
+     "confidence": "low",
+     "reasoning": "Portland's home court, momentum, and available Morant/Avdija give them a narrow edge over a Minnesota team missing Edwards and Ball. Minnesota's defense and net rating should keep the game close, but Portland is slightly more likely to win.",
+     "reasoning_zh": "波特蘭的主場優勢、近況火熱，以及 Morant/Avdija 的可用戰力，讓球隊對缺少 Edwards 與 Ball 的明尼蘇達稍佔上風。灰狼的防守與淨效率能咬住比分，但拓荒者略為更有機會取勝。",
+     "odds": 1.57,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.45,
+     "pred_margin": -3.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Despite Portland’s four-game winning streak and home-court advantage, the per-100 efficiency matchup and availability-weighted player ability data slightly favor Minnesota, whose elite defense projects to limit Portland more than the market suggests. The absence of Anthony Edwards is partially offset by strong recent play from Ayo Dosunmu and Jaden McDaniels, keeping the Timberwolves viable on the road.",
+     "reasoning_zh": "儘管波特蘭擁有四連勝與主場優勢，但每百回合效率對位與可用球員能力數據仍略微偏向明尼蘇達；灰狼頂級的防守效率預計能對拓荒者造成比盤面更大的限制。安東尼·愛德華茲的缺陣部分被阿約·多蘇穆與傑登·麥克丹尼爾斯的近期表現抵消，使灰狼在客場仍具競爭力。",
+     "odds": 2.5,
+     "result": "WON",
+     "pnl": 150.0
+    },
+    {
+     "name": "Grok",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.45,
+     "pred_margin": -2.0,
+     "pred_total": 218.0,
+     "confidence": "low",
+     "reasoning": "Season point differential and the lineup matchup favor Minnesota, and availability-weighted remaining talent is essentially even after both clubs lose primary creators. Portland's home court and winning streak make this a toss-up, but they are not enough to flip the efficiency edge, so the lean is a narrow Wolves win with low confidence.",
+     "reasoning_zh": "球季分差與對位效率偏向明尼蘇達，雙方主力創造者缺陣後，剩餘陣容能力幾乎持平。波特蘭的主場與連勝讓本場接近五五波，但不足以扭轉效率優勢，因此小幅看好灰狼，信心偏低。",
+     "odds": 2.5,
+     "result": "WON",
+     "pnl": 150.0
+    },
+    {
+     "name": "GLM",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.57,
+     "pred_margin": 4.0,
+     "pred_total": 214.0,
+     "confidence": "med",
+     "reasoning": "With both rosters depleted at the guard spots, the availability-weighted talent is essentially even, but Portland gets the decisive edges: home court (6-2, five straight home wins), a four-game win streak, Morant's strong return, and Avdija cleared to play, while Minnesota must create offense on the road without Edwards and Ball. I project a close, slightly lower-scoring game with Portland winning by about four.",
+     "reasoning_zh": "兩隊主力後衛皆高掛免戰牌（灰狼少了 Edwards 與 LaMelo Ball，拓荒者少了 Lillard），可用陣容戰力幾乎打平，但拓荒者握有關鍵優勢：主場戰績 6 勝 2 敗、尋求主場 6 連勝、近期 4 連勝，加上 Morant 傷癒迴歸首戰就繳出 24 分 10 助攻、得分王 Avdija 確定出賽；灰狼則須在客場缺少兩大後衛的情況下組織進攻。預期是一場比分接近、總分略低的比賽，小幅看好拓荒者贏約 4 分。",
+     "odds": 1.57,
+     "result": "LOST",
+     "pnl": -100.0
+    }
+   ],
+   "recs": [],
+   "hits": "2/7"
+  },
+  {
+   "game_id": "2026-12-01_UTA@GSW",
+   "game_date": "2026-12-01",
+   "status": "final",
+   "commence_time": "2026-12-02T03:00:00Z",
+   "tw": "12/1(二) 20:00",
+   "home": "GSW",
+   "away": "UTA",
+   "home_zh": "勇士",
+   "away_zh": "爵士",
+   "home_name": "Golden State Warriors",
+   "away_name": "Utah Jazz",
+   "home_en": "Warriors",
+   "away_en": "Jazz",
+   "home_score": 110,
+   "away_score": 114,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-02T02:35:04Z",
+    "ml_home": 1.54,
+    "ml_away": 2.6,
+    "spread_line": -4.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.91
+   },
+   "consensus": {
+    "home_win_prob": 0.651,
+    "pred_margin": 5.9,
+    "pred_total": 218.4,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "GSW",
+    "fav_zh": "勇士",
+    "fav_en": "Warriors",
+    "fav_prob": 0.651
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.65,
+     "pred_margin": 5.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "Golden State's dominant home record and Utah's heavier listed injury-minute burden outweigh the Warriors' own major absences. Curry's absence and Utah's recent player-ability edge keep the matchup competitive, but GSW has the stronger overall profile at home.",
+     "reasoning_zh": "金州勇士出色的主場戰績，加上猶他爵士缺陣球員的賽季上場時間負擔較重，足以抵銷勇士本身的重要傷兵影響。柯瑞缺陣且爵士近期可用球員能力略占優勢，讓比賽仍可能膠著，但勇士在主場的整體條件較佳。",
+     "odds": 1.54,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Claude",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.63,
+     "pred_margin": 6.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "Golden State's dominant home record and Utah's heavy injury losses outweigh the Warriors' own missing stars. Keyonte George's form and the Cam Thomas signing add some variance. The market's -4.5 line looks about right, and I lean GSW by around 6.",
+     "reasoning_zh": "勇士主場戰績亮眼，加上爵士缺少馬卡寧與小傑克森等主力，這些優勢足以抵銷勇士自身多名球星缺陣的影響。喬治近況火熱，加上簽下卡姆·湯瑪斯，為比賽增添一些變數。市場開出的-4.5讓分大致合理，我傾向勇士贏約6分。",
+     "odds": 1.54,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.68,
+     "pred_margin": 8.0,
+     "pred_total": 218.0,
+     "confidence": "high",
+     "reasoning": "Despite missing Stephen Curry, the Warriors have been dominant at home with a 9-1 record. The Jazz are struggling significantly at 4-17 and will be without their top frontcourt duo of Lauri Markkanen and Jaren Jackson Jr., making it difficult for them to compete against Golden State's home-court advantage.",
+     "reasoning_zh": "儘管少了史蒂芬·柯瑞，勇士隊在主場依然保有 9 勝 1 敗的統治級戰績。爵士隊目前以 4 勝 17 敗陷入低迷，且少了主力前場搭檔馬卡南（Lauri Markkanen）與傑克森（Jaren Jackson Jr.），在客場很難與勇士抗衡。",
+     "odds": 1.54,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.62,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Golden State's home dominance and Utah's larger minute losses outweigh Utah's slight edge in available-player metrics. Expect a moderately paced game with the Warriors pulling away late.",
+     "reasoning_zh": "勇士主場優勢和爵士較多的缺陣時間影響，壓過爵士在可用球員指標上的微幅優勢。預期比賽節奏中等，勇士在末段拉開差距。",
+     "odds": 1.54,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.68,
+     "pred_margin": 5.0,
+     "pred_total": 217.0,
+     "confidence": "high",
+     "reasoning": "Golden State's dominant home record and significantly healthier roster outweigh Stephen Curry's absence against a depleted Utah team that struggles on the road.",
+     "reasoning_zh": "儘管斯蒂芬·柯瑞缺陣，金州勇士憑藉強勢的主場戰績與明顯更健康的陣容，面對陣容嚴重缺損且客場表現低迷的猶他爵士仍佔據優勢。",
+     "odds": 1.54,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Grok",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.62,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Golden State’s 9-1 home mark and Utah’s 4-17 record with a -7.1 differential outweigh a modest available-talent edge for the Jazz. Both clubs are shorthanded and the efficiency gap is small, so this projects as a home win by about five rather than a blowout.",
+     "reasoning_zh": "勇士主場9勝1敗，爵士整體4勝17敗、淨勝分差-7.1，主場優勢足以壓過爵士可用球員能力值略優的訊號。雙方主力都大量缺陣、近期效率差距不大，因此預期金州小勝約五分，而非大勝。",
+     "odds": 1.54,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "GLM",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.68,
+     "pred_margin": 7.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Golden State's dominant 9-1 home form — achieved mostly without Curry — combined with Utah's far heavier injury burden (77 missing minutes vs 26) and poor road record (2-7) points to a home win. Utah's recent upset of Phoenix and GSW's thin backcourt keep this from being a high-confidence blowout, but the matchup net (+1.0 per 100) and injury edge still favor the Warriors by roughly 7.",
+     "reasoning_zh": "勇士主場9勝1敗、尋求主場10連勝，且這波主場戰績多半是在柯瑞缺陣下打出，主場統治力明顯；爵士傷兵狀況嚴重得多（缺陣約77分鐘對比勇士26分鐘），客場僅2勝7敗。雖然爵士剛擊敗太陽、勇士後場人手吃緊，但對位淨值與傷兵優勢仍指向勇士以約7分之差取勝。",
+     "odds": 1.54,
+     "result": "LOST",
+     "pnl": -100.0
+    }
+   ],
+   "recs": [],
+   "hits": "0/7"
+  },
+  {
+   "game_id": "2026-12-01_LAC@PHX",
+   "game_date": "2026-12-01",
+   "status": "final",
+   "commence_time": "2026-12-02T02:00:00Z",
+   "tw": "12/1(二) 19:00",
+   "home": "PHX",
+   "away": "LAC",
+   "home_zh": "太陽",
+   "away_zh": "快艇",
+   "home_name": "Phoenix Suns",
+   "away_name": "Los Angeles Clippers",
+   "home_en": "Suns",
+   "away_en": "Clippers",
+   "home_score": 94,
+   "away_score": 104,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-02T02:00:08Z",
+    "ml_home": 1.41,
+    "ml_away": 3.02,
+    "spread_line": -6.5,
+    "spread_home_odds": 1.87,
+    "spread_away_odds": 1.95
+   },
+   "consensus": {
+    "home_win_prob": 0.726,
+    "pred_margin": 7.6,
+    "pred_total": 221.9,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "PHX",
+    "fav_zh": "太陽",
+    "fav_en": "Suns",
+    "fav_prob": 0.726
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.74,
+     "pred_margin": 8.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Phoenix owns the stronger recent two-way profile and faces a Clippers team that is winless on the road with a -6.9 season point differential. The Suns' own three-game skid limits confidence, but the matchup and home-court indicators favor PHX.",
+     "reasoning_zh": "鳳凰城近期的攻守效率明顯較佳，且面對本季客場 0 勝 10 敗、平均得失分差為 -6.9 的快艇。太陽目前也吞下 3 連敗，因此信心不宜過高，但對戰條件與主場優勢仍偏向 PHX。",
+     "odds": 1.4,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Claude",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.7,
+     "pred_margin": 8.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Phoenix holds a clear efficiency edge over the last 10 games, and the Clippers have been winless on the road while missing Beal and depth pieces. Phoenix's three-game skid and modest home record keep this from being a lock, but the Suns should win by a mid-single-digit margin.",
+     "reasoning_zh": "太陽近十場效率明顯佔優，快艇本季客場未嘗勝績，且缺少比爾與多名輪替球員。太陽雖然三連敗、主場戰績也普通，勝負並非十拿九穩，但預期仍能以五到九分左右的差距拿下比賽。",
+     "odds": 1.4,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.74,
+     "pred_margin": 8.0,
+     "pred_total": 220.0,
+     "confidence": "high",
+     "reasoning": "The Clippers are struggling immensely, going winless on the road (0-10) and riding a seven-game losing streak. Phoenix boasts a superior net rating and offensive efficiency, and with LAC missing Bradley Beal, the Suns are well-positioned to snap their own three-game skid at home.",
+     "reasoning_zh": "快艇本季客場一勝難求（0勝10敗），且目前正處於七連敗的低潮。太陽在淨效率值與進攻表現上佔有明顯優勢，加上快艇缺少了 Bradley Beal 削弱了進攻火力，太陽非常有機會在主場終止自己的三連敗。",
+     "odds": 1.4,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.72,
+     "pred_margin": 8.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Phoenix has a clear lineup and pace advantage at home against a Clippers team that is winless on the road and missing key players, though Phoenix's three-game losing streak adds some risk.",
+     "reasoning_zh": "太陽在主場對上客場0勝10敗且缺少比爾的快艇，陣容與節奏數據明顯佔優，但太陽近期三連敗略添變數。",
+     "odds": 1.4,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.72,
+     "pred_margin": 6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "The Suns hold a massive +12.2 net rating advantage per 100 possessions over the last 10 games, while the Clippers are winless on the road and missing rotation minutes. Phoenix's superior offensive efficiency and home court should overcome their recent 3-game skid.",
+     "reasoning_zh": "太陽隊近10場每100回合淨效率值領先+12.2，且快艇客場0勝10負並有輪替傷兵；儘管太陽近期3連敗，主場進攻效率與對位優勢仍足以壓制快艇。",
+     "odds": 1.4,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Grok",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.71,
+     "pred_margin": 7.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Phoenix is the clearer side: equal rest, a large last-10 efficiency edge, and a Clippers team that is 0-10 on the road with a seven-game skid and more absences. The Suns' own three-game slide and .500 home mark keep this from a high-confidence blowout call, so a modest home win around the market spread is the data-backed lean.",
+     "reasoning_zh": "數據明顯偏向太陽：雙方休息相同，近10場效率淨值太陽領先約12.2分／百回合，快艇客場0勝10敗、連敗7場，且缺陣輪換時間更多（含Beal）。太陽主場僅5勝5敗且連敗3場，因此不宜過度看好大勝，較合理的是小幅主場取勝。",
+     "odds": 1.4,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "GLM",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.75,
+     "pred_margin": 8.0,
+     "pred_total": 222.0,
+     "confidence": "high",
+     "reasoning": "Phoenix holds clear edges across every module: a +12.2 per-100 matchup advantage, better recent form (6-4 vs 2-8), and facing a Clippers team that is winless (0-10) on the road with a 7-game losing streak and heavier injury losses (Beal out). The Suns' own 3-game slide keeps this from being a blowout lock, but the data supports a comfortable home win around 8 points.",
+     "reasoning_zh": "太陽隊在各項數據模組均占優：每百回合淨勝分差距達 +12.2、近十場戰績較佳（6勝4敗對2勝8敗），且快艇本季客場 0勝10敗、正處於七連敗，傷兵狀況也更嚴重（比爾缺陣）。太陽本身的三連敗讓比賽不至於一面倒，但數據支持太陽以約 8 分之差在主場獲勝。",
+     "odds": 1.4,
+     "result": "LOST",
+     "pnl": -100.0
+    }
+   ],
+   "recs": [],
+   "hits": "0/7"
+  },
+  {
+   "game_id": "2026-12-01_TOR@HOU",
+   "game_date": "2026-12-01",
+   "status": "final",
+   "commence_time": "2026-12-02T01:30:00Z",
+   "tw": "12/1(二) 18:30",
+   "home": "HOU",
+   "away": "TOR",
+   "home_zh": "火箭",
+   "away_zh": "暴龍",
+   "home_name": "Houston Rockets",
+   "away_name": "Toronto Raptors",
+   "home_en": "Rockets",
+   "away_en": "Raptors",
+   "home_score": 119,
+   "away_score": 114,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-02T00:35:03Z",
+    "ml_home": 1.45,
+    "ml_away": 2.8,
+    "spread_line": -5.5,
+    "spread_home_odds": 1.87,
+    "spread_away_odds": 1.94
+   },
+   "consensus": {
+    "home_win_prob": 0.701,
+    "pred_margin": 7.9,
+    "pred_total": 223.9,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "HOU",
+    "fav_zh": "火箭",
+    "fav_en": "Rockets",
+    "fav_prob": 0.701
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.7,
+     "pred_margin": 8.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Houston's strong home record, superior recent efficiency, and Toronto's heavier injury burden outweigh the Raptors' rest advantage. The Rockets are the more likely winner, though the back-to-back keeps confidence below high.",
+     "reasoning_zh": "休士頓擁有出色的主場戰績、較佳的近期攻守效率，加上多倫多傷兵影響更大，足以抵銷暴龍的休息優勢。火箭較可能獲勝，但背靠背出賽使信心未達高等級。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    },
+    {
+     "name": "Claude",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.68,
+     "pred_margin": 8.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Houston's elite home form and large efficiency edge outweigh the back-to-back fatigue and VanVleet's absence. Toronto is thin without Barrett and Leonard, though Barnes' hot form keeps it competitive. Expect a Rockets win by roughly the market spread.",
+     "reasoning_zh": "火箭主場戰績11勝1敗、效率優勢明顯，足以抵銷背靠背疲勞與范弗利特缺陣的影響。暴龍少了巴瑞特與雷納德，陣容單薄，但巴恩斯手感火燙，比賽仍有一定競爭性。預期火箭獲勝，分差約與盤口讓分相當。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.68,
+     "pred_margin": 8.0,
+     "pred_total": 222.0,
+     "confidence": "high",
+     "reasoning": "Despite playing on a back-to-back, the Rockets boast an elite 11-1 home record and a significant +9.3 point differential. The Raptors are missing crucial offensive pieces in RJ Barrett and Kawhi Leonard, which will make it difficult for them to keep pace with Houston's highly efficient offense. Expect Houston's depth and home-court advantage to overcome any fatigue.",
+     "reasoning_zh": "儘管火箭處於「背靠背」出賽的劣勢，但他們本季在主場擁有 11 勝 1 敗的統治級戰績，且場均勝分差高達 +9.3。暴龍方面缺少了 RJ Barrett 與 Kawhi Leonard 兩名關鍵得分手，這將使他們難以跟上火箭近期高效的進攻節奏。預期火箭能憑藉陣容深度與主場優勢克服體能考驗，順利收下勝利。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.72,
+     "pred_margin": 8.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Houston's elite home form and superior net rating give them a clear edge, while Toronto is missing Barrett and Leonard. The Rockets are on a back-to-back, but the lineup/pace matchup and injury impact still favor Houston.",
+     "reasoning_zh": "休士頓主場 11 勝 1 敗、淨勝分 +9.3 明顯優於暴龍的 +1.8，且暴龍缺少 Barrett 與 Leonard。火箭雖背靠背出賽，但陣容節奏對位與傷兵影響仍偏向火箭。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.76,
+     "pred_margin": 8.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "Houston's elite home form, substantial per-possession advantage, and Toronto's severe injury toll outweigh the Rockets' back-to-back fatigue. The Raptors' missing rotation minutes and inferior defense on the road make an upset unlikely against a top-tier Western Conference team.",
+     "reasoning_zh": "火箭主場戰績強勢（11勝1負）且每百回合淨勝對手達 +10.4，加上暴龍傷兵滿營（缺陣約67分鐘輪替），即便火箭是背靠背出賽，暴龍在客場仍難以撼動西區第二的強隊。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    },
+    {
+     "name": "Grok",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.67,
+     "pred_margin": 7.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "Houston's record, home dominance, and large net-rating edge outweigh a back-to-back and VanVleet's absence. Toronto is slightly fresher and Barnes is hot, but losing Barrett and Leonard removes too much creation against a top Western seed, so a Rockets win by about seven is the objective read rather than a blowout.",
+     "reasoning_zh": "火箭的戰績、主場優勢與淨效率差距明顯大於暴龍，足以抵銷背靠背與范弗利特缺陣。暴龍休息稍多且巴恩斯手感火熱，但巴雷特與李奧納缺席削弱進攻組織，面對西區前段球隊難以翻盤，客觀預期火箭小勝約七分而非大勝。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    },
+    {
+     "name": "GLM",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.7,
+     "pred_margin": 8.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "All three quantitative modules favor Houston, whose 11-1 home record and last-10 net rating edge (+10.4/100) outweigh back-to-back fatigue, especially with Toronto missing ~60 mpg from Barrett and Leonard. Toronto's two-day rest and Barnes' 41-point outburst keep the margin respectable, but Houston's depth (Sengun, Amen Thompson) and home dominance should decide it.",
+     "reasoning_zh": "三項量化模組皆偏向火箭：主場11勝1敗的宰制力與近十場淨效率優勢（每百回合+10.4）足以蓋過背靠背的體能隱憂，尤其暴龍缺少Barrett與Leonard合計約60分鐘的戰力。暴龍多休一天且Barnes剛轟下41分，能讓比數不至於崩盤，但火箭的深度（Sengun、Amen Thompson）與主場優勢應能穩定取勝。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-01_NYK@CHI",
    "game_date": "2026-12-01",
@@ -1209,8 +1275,8 @@
      "reasoning": "New York's stronger defense, positive point differential, and 5-3 road record outweigh Chicago's extra rest and three-game winning streak. Chicago's heavier injury burden further favors the Knicks, though New York's recent two-game skid limits confidence.",
      "reasoning_zh": "紐約較出色的防守、正值的得失分差，以及5勝3敗的客場戰績，足以壓過芝加哥多一天休息與三連勝的優勢。公牛的傷兵損失更為嚴重，因此尼克較占上風，但紐約近期二連敗使信心度有所降低。",
      "odds": 1.31,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Claude",
@@ -1224,8 +1290,8 @@
      "reasoning": "New York has a far better point differential and a better last-10 net rating, while Chicago is missing two key rotation players in Wilson and Powell. Hart's absence and Chicago's 3-game streak and rest edge narrow the gap somewhat, but the Knicks remain clear favorites, roughly in line with the market.",
      "reasoning_zh": "尼克的得失分差明顯優於公牛，近十場淨效率也更好；公牛則缺少Wilson與Powell兩名主力輪換球員。Hart缺陣，加上公牛三連勝且休息較充足，會稍微縮小差距，但尼克仍是明顯的熱門，與盤口判斷大致相符。",
      "odds": 1.31,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1239,8 +1305,8 @@
      "reasoning": "The Knicks hold a significant advantage in net rating and overall player ability, led by Karl-Anthony Towns and Jalen Brunson. The Bulls are missing key contributors in Caleb Wilson and Norman Powell, which will severely impact their depth and scoring. Despite Chicago's recent winning streak, New York's superior defense should control the pace and secure a comfortable road victory.",
      "reasoning_zh": "尼克在淨勝分和整體球員能力上佔有顯著優勢，由唐斯（Karl-Anthony Towns）和布朗森（Jalen Brunson）領軍。公牛缺少了威爾森（Caleb Wilson）和鮑威爾（Norman Powell）等關鍵球員，這將嚴重影響他們的陣容深度與得分能力。儘管公牛近期取得連勝，但尼克出色的防守預計能控制比賽節奏，並在客場輕鬆取勝。",
      "odds": 1.31,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -1254,8 +1320,8 @@
      "reasoning": "New York's stronger net rating and Chicago's key absences outweigh Chicago's home court and recent win streak, projecting a Knicks win by about 8 points.",
      "reasoning_zh": "紐約淨效率較佳，且公牛缺少 Wilson 與 Powell 等主力，抵消公牛主場與近期連勝氣勢；預估尼克約贏 8 分。",
      "odds": 1.31,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1269,8 +1335,8 @@
      "reasoning": "All quantitative modules favor the Knicks, highlighting a significant per-possession matchup advantage and Chicago's poor home record against New York's solid road play, even as the Bulls enter on a three-game win streak with an extra day of rest.",
      "reasoning_zh": "所有量化模型皆看好尼克，顯示出顯著的每百回合對位優勢，加上公牛主場戰績不佳對比尼克穩定的客場表現，儘管公牛近期三連勝且多一天休息。",
      "odds": 1.31,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1284,8 +1350,8 @@
      "reasoning": "New York’s efficiency edge and tougher defense outweigh Chicago’s home court, three-day rest, and three-game win streak. Chicago is also without two high-minute players, so the Knicks are the more likely winner by a mid-single-digit margin.",
      "reasoning_zh": "尼克的效率與防守優勢，足以壓過公牛的主場、多一天休息與三連勝。公牛又缺兩名高分鐘球員，因此較可能由尼克以中個位數分差取勝。",
      "odds": 1.31,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1299,12 +1365,12 @@
      "reasoning": "New York's clearly superior season profile (+4.5 vs -5.8 point differential), strong road form, and unanimous module signals outweigh Chicago's three-game win streak and rest edge. Chicago's injuries (Wilson, Powell, ~61 combined mpg) cut deeper than New York's, though the Knicks' recent blowout loss to Atlanta and the Bulls' home momentum keep this from being a high-confidence call.",
      "reasoning_zh": "尼克整體球季戰績明顯優於公牛（得失分差 +4.5 對 -5.8）、客場戰績佳（5-3，尋求客場四連勝），且三項量化模組一致偏向尼克，壓過公牛的三連勝與多一天休息優勢。公牛傷兵（Wilson、Powell 合計約 61 分鐘）影響大於尼克，但尼克剛遭老鷹大比分擊敗、公牛主場氣勢正盛，因此信心程度為中等。",
      "odds": 1.31,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "0/7"
   },
   {
    "game_id": "2026-12-01_ATL@MIA",
@@ -1355,8 +1421,8 @@
      "reasoning": "Miami's healthier rotation and home court provide the clearest edges, while its recent efficiency profile narrowly favors the Heat. Atlanta's stronger season differential and excellent road form limit confidence and make a close game likely.",
      "reasoning_zh": "邁阿密較完整的輪替陣容與主場優勢是最明顯的利多，近期攻防效率對位也略占上風。不過，亞特蘭大全季得失分差較佳，客場表現也很出色，因此信心僅屬中等，預期比賽會相當接近。",
      "odds": 1.67,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 67.0
     },
     {
      "name": "Claude",
@@ -1370,8 +1436,8 @@
      "reasoning": "Miami's home court, red-hot form and Atlanta's depleted rotation without McCollum and Landale tilt this toward the Heat. Atlanta's stronger season point differential and elite defense keep the game close, so Miami is a modest favorite.",
      "reasoning_zh": "熱火坐擁主場優勢、近況火燙，老鷹又缺少McCollum與Landale導致輪替人手不足，整體情勢偏向熱火。不過老鷹本季淨勝分較佳、防守強悍，比賽應該會咬得很緊，熱火僅小幅看好。",
      "odds": 1.67,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 67.0
     },
     {
      "name": "Gemini",
@@ -1385,8 +1451,8 @@
      "reasoning": "Miami is fully healthy with Giannis Antetokounmpo available, while Atlanta is missing a key backcourt piece in CJ McCollum. Although the Hawks are on a six-game winning streak, the Heat have won 9 of their last 10 and boast a strong home-court advantage. Miami's edge in available rotation minutes and star power should help them secure the win.",
      "reasoning_zh": "邁阿密熱火目前陣容健康，阿德托昆博（Giannis Antetokounmpo）可出賽，而亞特蘭大老鷹則缺少了後場主力麥凱倫（CJ McCollum）。儘管老鷹正處於六連勝，但熱火在過去10場比賽中贏了9場，且擁有主場優勢。熱火在可用輪替時間和球星戰力上的優勢，應能幫助他們拿下勝利。",
      "odds": 1.67,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 67.0
     },
     {
      "name": "DeepSeek",
@@ -1400,8 +1466,8 @@
      "reasoning": "Miami is favored by the injury/rest model and home court, with Atlanta missing key rotation players including McCollum and Landale. The player-ability gap is essentially neutral, but Miami's health and 9-1 last-10 form tip the game. Projecting a moderate Heat win around 117-112.",
      "reasoning_zh": "邁阿密因傷兵/休息模型與主場優勢較被看好，亞特蘭大缺少 CJ McCollum、Jock Landale 等關鍵輪替。球員能力差距接近持平，但熱火健康狀況與近10戰9勝1敗略佔上風，預測熱火約以117比112取勝。",
      "odds": 1.67,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 67.0
     },
     {
      "name": "Kimi",
@@ -1415,8 +1481,8 @@
      "reasoning": "Despite Atlanta's six-game winning streak and superior point differential, the Hawks are severely shorthanded with over 50 rotation minutes missing, including CJ McCollum. Miami's fully available roster, led by Giannis Antetokounmpo, combined with strong recent home form gives the Heat a narrow edge in a tightly contested game.",
      "reasoning_zh": "儘管亞特蘭大老鷹近期六連勝且淨勝分更佳，但球隊缺少包含CJ麥凱倫在內超過50分鐘的輪替戰力；邁阿密熱火陣容完整，加上安戴托昆波領軍與近期強勢的主場表現，讓熱火在這場激戰中佔有小幅優勢。",
      "odds": 1.67,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 67.0
     },
     {
      "name": "Grok",
@@ -1430,8 +1496,8 @@
      "reasoning": "Miami is a modest home favorite because Atlanta is missing about 53 rotation minutes, led by CJ McCollum, while the Heat are fully available and both sides have two days of rest. Atlanta's superior net rating, 8-3 road record, and six-game win streak keep the matchup close rather than a blowout.",
      "reasoning_zh": "熱火以主場小幅看好，關鍵是老鷹缺少約53分鐘輪替，其中CJ McCollum場均26分鐘確定缺陣，熱火則無人缺席，且雙方都有兩天休息。老鷹淨效率較佳、客場8勝3敗又六連勝，因此比賽應會膠著，而非一面倒。",
      "odds": 1.67,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 67.0
     },
     {
      "name": "GLM",
@@ -1445,12 +1511,12 @@
      "reasoning": "Miami gets the edge from a significant availability gap: Atlanta is down five players including 26 mpg scorer CJ McCollum, while the Heat are fully healthy with Giannis coming off a 36-point game. However, Atlanta's better record, +4.1 point differential, six-game win streak, and strong road defense (106.6 DRTG last 10) keep this close, so a moderate home win (~60%) around 118-112 is the objective call.",
      "reasoning_zh": "熱火佔優的關鍵在於傷兵差距：老鷹缺陣五名球員，包括場均上場26分鐘的得分主力 CJ McCollum，而熱火陣容健康，且 Giannis 上一場剛砍下36分。不過老鷹戰績較佳、淨勝分 +4.1、六連勝且客場防守出色（近10場 DRTG 106.6），比數會相當接近，因此客觀預測熱火以約118比112在主場小勝（勝率約60%）。",
      "odds": 1.67,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 67.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "7/7"
   },
   {
    "game_id": "2026-12-01_IND@CLE",
@@ -1501,8 +1567,8 @@
      "reasoning": "Cleveland's home-court edge is outweighed slightly by the absences of Harden and Mobley and Haliburton's return for a better-rested Indiana team. Haliburton's long layoff adds uncertainty, so Indiana is only a narrow pick.",
      "reasoning_zh": "克里夫蘭的主場優勢，略微不敵哈登與莫布里缺陣的影響，加上哈利伯頓回歸且印第安納多休息一天。由於哈利伯頓久未出賽仍有狀態疑慮，因此僅小幅看好溜馬。",
      "odds": 2.02,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 102.0
     },
     {
      "name": "Claude",
@@ -1516,8 +1582,8 @@
      "reasoning": "Cleveland loses its second and third most impactful players while Indiana gets its star Haliburton back. That likely outweighs Cleveland's home edge and better baseline efficiency, though Haliburton may be on limited minutes. This is a near coin-flip with a slight lean to Indiana.",
      "reasoning_zh": "騎士缺少哈登與莫布里兩大主力，溜馬則迎回當家球星哈利伯頓。這應足以抵銷騎士的主場優勢與較佳的基本效率，不過哈利伯頓復出可能受到上場時間限制。整體接近五五波，略看好溜馬。",
      "odds": 2.02,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 102.0
     },
     {
      "name": "Gemini",
@@ -1531,8 +1597,8 @@
      "reasoning": "The Pacers receive a massive boost with the return of Tyrese Haliburton, while the Cavaliers are severely depleted without James Harden and Evan Mobley. Although Indiana has struggled on the road, Cleveland's missing production and current three-game skid give the healthier Pacers a distinct edge.",
      "reasoning_zh": "溜馬迎來少主 Tyrese Haliburton 的傷癒復出，戰力大幅提升；反觀騎士則有 James Harden 和 Evan Mobley 兩名絕對主力缺陣，攻防兩端皆受重創。儘管溜馬客場戰績不佳，但考量到騎士近期的三連敗低潮與嚴重的傷兵問題，陣容相對完整的溜馬更有機會在客場踢館成功。",
      "odds": 2.02,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 102.0
     },
     {
      "name": "DeepSeek",
@@ -1546,8 +1612,8 @@
      "reasoning": "Cleveland is at home but missing two high-impact starters in Harden and Mobley, while Indiana gets Haliburton back and is fresher; the injury/rest and player-ability modules favor Indiana enough to overcome Cleveland's home edge in a close game.",
      "reasoning_zh": "騎士雖有主場優勢，但缺少 Harden 與 Mobley 兩名主力，溜馬則迎回 Haliburton 且休息較充足；傷病/休息與球員能力模型偏向溜馬，足以在膠著戰中勝出。",
      "odds": 2.02,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 102.0
     },
     {
      "name": "Kimi",
@@ -1561,8 +1627,8 @@
      "reasoning": "Cleveland is severely shorthanded without Harden and Mobley, while Indiana gets Tyrese Haliburton back from a 16-game absence with superior rest. The high-confidence injury and rest model favors the Pacers enough to overcome Cleveland's home-court edge. I expect a close, high-scoring game that Indiana wins narrowly.",
      "reasoning_zh": "騎士缺少哈登與莫布利兩大核心，戰力嚴重受損，而溜馬迎回缺席16場的泰瑞斯·哈利伯頓，且休息天數佔優。高信心的傷病與休息模型支持溜馬，足以抵銷騎士的主場優勢。我預期這將是一場接近的高比分對決，由溜馬險勝。",
      "odds": 2.02,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 102.0
     },
     {
      "name": "Grok",
@@ -1576,8 +1642,8 @@
      "reasoning": "Cleveland's home edge and better record are outweighed by the simultaneous absences of Harden and Mobley, while Indiana gets Haliburton back. The matchup is close and Haliburton's rust is unknown, so this is a low-confidence road lean.",
      "reasoning_zh": "騎士雖有主場優勢與較佳戰績，但哈登與莫布里同時缺陣影響太大，溜馬則迎回哈利伯頓。比賽仍接近，且哈利伯頓復出後的狀態不明，因此僅以低信心小幅看好客隊。",
      "odds": 2.02,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 102.0
     },
     {
      "name": "GLM",
@@ -1591,8 +1657,8 @@
      "reasoning": "Cleveland's home form (7-4) keeps this close, but the Cavaliers are missing two starters totaling 66 minutes per game (Harden, Mobley) while Indiana gets Haliburton back and is slightly better rested, which flips the edge to the Pacers despite their poor record. Haliburton's potential rust after 16 games out and CLE's home-court strength keep the win probability near a coin flip, modestly favoring IND.",
      "reasoning_zh": "騎士主場戰績不俗（7勝4敗）讓比賽保持膠著，但騎士同時缺少兩名合計每場上場66分鐘的主力（哈登、莫布里），而溜馬迎回哈利伯頓且休息天數略多，這讓天平倒向溜馬。不過哈利伯頓傷癒復出首戰可能生鏽、加上騎士主場優勢，勝率接近五五波，略微傾向溜馬。",
      "odds": 2.02,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 102.0
     }
    ],
    "recs": [
@@ -1606,11 +1672,11 @@
      "edge": null,
      "confidence": "med",
      "why": "共識分差 -2.5 vs 盤口 -1.5（差 4.0 分）",
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 91.0
     }
    ],
-   "hits": null
+   "hits": "7/7"
   },
   {
    "game_id": "2026-12-01_MEM@PHI",
@@ -1661,8 +1727,8 @@
      "reasoning": "Memphis' road performance and recent efficiency make this close, but its extensive injury list gives Philadelphia a narrow edge at home. PHI's extra rest and lower total rotation-minute loss should matter late in a competitive game.",
      "reasoning_zh": "曼菲斯的客場表現與近期攻防效率讓比賽相當接近，但其傷兵名單更為嚴重，使費城在主場略占優勢。七六人多休息一天，且損失的輪替上場時間較少，預期會在比賽末段成為關鍵。",
      "odds": 1.57,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 57.0
     },
     {
      "name": "Claude",
@@ -1676,8 +1742,8 @@
      "reasoning": "Memphis has been the better team by point differential and recent net rating, but it is missing far more rotation minutes, including Boozer, Grant and Edey. Philadelphia also has home court and an extra rest day, which gives it a modest edge despite Brown's absence.",
      "reasoning_zh": "灰熊的得失分差與近期淨效率都較佳，但缺陣的輪替時間遠多於對手，包括Boozer、Grant與Edey。76人坐擁主場且多休一天，雖然Jaylen Brown缺陣，仍保有些微優勢。",
      "odds": 1.57,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 57.0
     },
     {
      "name": "Gemini",
@@ -1691,8 +1757,8 @@
      "reasoning": "Although Memphis boasts an outstanding 10-1 road record and a superior net rating, their extensive injury list—missing over 100 minutes of rotation players—will severely test their depth. Philadelphia benefits from home-court advantage, an extra day of rest, and should capitalize on the Grizzlies' depleted frontcourt to secure a narrow victory.",
      "reasoning_zh": "儘管灰熊擁有出色的 10 勝 1 敗客場戰績與較佳的淨勝分，但他們嚴重的傷兵潮（缺少超過 100 分鐘的輪替球員）將嚴峻考驗球隊深度。76 人享有主場優勢與多一天的休息時間，預計能把握灰熊前場戰力短缺的機會，在主場驚險拿下勝利。",
      "odds": 1.57,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 57.0
     },
     {
      "name": "DeepSeek",
@@ -1706,8 +1772,8 @@
      "reasoning": "Memphis' superior net rating, elite road form, and lineup/pace edge outweigh Philadelphia's home court and injury/rest advantage, but the 76ers' injury edge keeps this close.",
      "reasoning_zh": "曼菲斯擁有較佳的淨勝分（+8.4 對 +1.2）、客場 10 勝 1 敗，且陣容/節奏對位數據偏向灰熊；費城雖有主場與傷兵休息優勢，但不足以抵銷灰熊的整體表現。",
      "odds": 2.48,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1721,8 +1787,8 @@
      "reasoning": "Memphis has been the superior team by efficiency metrics, boasting a top-tier road record and a +8.4 point differential that dwarfs Philadelphia's +1.2, while the Sixers' strong record has been built on close-game luck that is unlikely to hold against the Grizzlies' balanced attack.",
      "reasoning_zh": "灰熊隊的效率數據明顯優於七六人，擁有聯盟頂級的客場戰績與+8.4的淨勝分，遠勝費城的+1.2；七六人亮麗的戰績多靠關鍵球運氣支撐，面對灰熊均衡的攻防難以延續。",
      "odds": 2.48,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1736,8 +1802,8 @@
      "reasoning": "Confidence-weighted signals only slightly favor Philadelphia: the injury and rest edge is large and high-confidence, while remaining talent is a wash. Memphis’s superior scoring margin, defense, and 10-1 road mark keep this close, but they are not enough to fully erase the home-court and absence gap, so the 76ers are a narrow winner in a moderate-total game.",
      "reasoning_zh": "依信心加權後僅小幅偏向費城：傷兵與休息優勢大且信心高，雙方剩餘戰力幾乎打平。灰熊淨勝分、防守與客場10勝1敗仍明顯較佳，使比賽接近，但還不足以完全抵銷主場與缺陣差距，因此預測七六人小勝、總分中等。",
      "odds": 1.57,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 57.0
     },
     {
      "name": "GLM",
@@ -1751,12 +1817,12 @@
      "reasoning": "Memphis owns the better recent form (+9.4 net per 100, 10-1 road), but they are missing roughly 111 minutes of rotation including Boozer and their entire backup center depth, while Philadelphia — with more rest and at home — is only down 61 minutes and still fields LeBron, Embiid and Edgecombe. The availability, rest and home-court edges slightly outweigh Memphis's form advantage, tilting this to a modest 76ers win.",
      "reasoning_zh": "灰熊近期狀態較佳（近十場每百回合淨勝分高出9.4、客場10勝1敗），但灰熊傷兵缺席約111分鐘輪值戰力，包括Boozer與多名長人；反觀七六人僅缺61分鐘戰力，且多休一天、坐擁主場優勢，仍有LeBron、Embiid與Edgecombe壓陣。可用戰力、休息與主場優勢略微壓過灰熊的狀態優勢，傾向七六人小勝。",
      "odds": 1.57,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 57.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "5/7"
   },
   {
    "game_id": "2026-11-30_NOP@SAC",
