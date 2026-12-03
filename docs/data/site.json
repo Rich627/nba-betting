@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:00:05-07:00",
+ "generated_at": "2026-12-03T08:00:05-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -333,10 +333,10 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-03T03:05:02Z",
-    "ml_home": 1.2,
-    "ml_away": 4.68,
+    "n_books": 9,
+    "fetched_at": "2026-12-03T15:00:04Z",
+    "ml_home": 1.22,
+    "ml_away": 4.6,
     "spread_line": -10.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -362,7 +362,15 @@
    "away_en": "Cavaliers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-03T15:00:04Z",
+    "ml_home": 2.38,
+    "ml_away": 1.62,
+    "spread_line": 3.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -384,7 +392,15 @@
    "away_en": "Jazz",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-03T15:00:04Z",
+    "ml_home": 1.25,
+    "ml_away": 4.2,
+    "spread_line": -10.5,
+    "spread_home_odds": 1.92,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -408,10 +424,10 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-03T03:05:02Z",
-    "ml_home": 2.01,
-    "ml_away": 1.83,
-    "spread_line": 2.0,
+    "fetched_at": "2026-12-03T15:00:04Z",
+    "ml_home": 2.05,
+    "ml_away": 1.8,
+    "spread_line": 1.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -438,9 +454,9 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-03T03:05:02Z",
-    "ml_home": 3.7,
-    "ml_away": 1.29,
+    "fetched_at": "2026-12-03T15:00:04Z",
+    "ml_home": 3.6,
+    "ml_away": 1.3,
     "spread_line": 9.5,
     "spread_home_odds": 1.87,
     "spread_away_odds": 1.95
