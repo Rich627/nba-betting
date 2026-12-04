@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:38:10-07:00",
+ "generated_at": "2026-12-03T19:00:04-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -327,7 +327,7 @@
   {
    "game_id": "2026-12-03_WAS@MIA",
    "game_date": "2026-12-03",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-04T00:30:00Z",
    "tw": "12/3(四) 17:30",
    "home": "MIA",
@@ -338,8 +338,8 @@
    "away_name": "Washington Wizards",
    "home_en": "Heat",
    "away_en": "Wizards",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 57,
+   "away_score": 71,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-04T00:35:03Z",
@@ -458,7 +458,7 @@
   {
    "game_id": "2026-12-03_CLE@CHI",
    "game_date": "2026-12-03",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-04T01:00:00Z",
    "tw": "12/3(四) 18:00",
    "home": "CHI",
@@ -469,8 +469,8 @@
    "away_name": "Cleveland Cavaliers",
    "home_en": "Bulls",
    "away_en": "Cavaliers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 52,
+   "away_score": 48,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-04T00:35:03Z",
@@ -784,6 +784,36 @@
     "ml_home": 3.7,
     "ml_away": 1.29,
     "spread_line": 8.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-05_BOS@DET",
+   "game_date": "2026-12-05",
+   "status": "scheduled",
+   "commence_time": "2026-12-06T00:40:00Z",
+   "tw": "12/5(六) 17:40",
+   "home": "DET",
+   "away": "BOS",
+   "home_zh": "活塞",
+   "away_zh": "塞爾提克",
+   "home_name": "Detroit Pistons",
+   "away_name": "Boston Celtics",
+   "home_en": "Pistons",
+   "away_en": "Celtics",
+   "home_score": null,
+   "away_score": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-04T00:35:03Z",
+    "ml_home": 2.24,
+    "ml_away": 1.68,
+    "spread_line": 2.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
