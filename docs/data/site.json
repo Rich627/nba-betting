@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:01:08-07:00",
+ "generated_at": "2026-12-04T19:00:09-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -335,7 +335,7 @@
   {
    "game_id": "2026-12-04_PHI@ATL",
    "game_date": "2026-12-04",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-05T00:00:00Z",
    "tw": "12/4(五) 17:00",
    "home": "ATL",
@@ -346,8 +346,8 @@
    "away_name": "Philadelphia 76ers",
    "home_en": "Hawks",
    "away_en": "76ers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 77,
+   "away_score": 82,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-05T00:00:06Z",
