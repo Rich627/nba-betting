@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:01:47-07:00",
+ "generated_at": "2026-12-05T19:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -343,7 +343,7 @@
   {
    "game_id": "2026-12-05_BOS@DET",
    "game_date": "2026-12-05",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-06T00:30:00Z",
    "tw": "12/5(六) 17:30",
    "home": "DET",
@@ -354,8 +354,8 @@
    "away_name": "Boston Celtics",
    "home_en": "Pistons",
    "away_en": "Celtics",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 59,
+   "away_score": 55,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-06T00:00:06Z",
