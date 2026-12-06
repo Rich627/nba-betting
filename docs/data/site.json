@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:00:08-07:00",
+ "generated_at": "2026-12-06T11:00:38-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,7 +13,7 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 210,
+  "n_predicted_games": 211,
   "n_recs": 41,
   "recs_won": 19,
   "recs_graded": 41,
@@ -358,15 +358,116 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T15:00:06Z",
+    "fetched_at": "2026-12-06T18:00:08Z",
     "ml_home": 1.23,
-    "ml_away": 4.38,
-    "spread_line": -10.0,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.9
+    "ml_away": 4.4,
+    "spread_line": -9.5,
+    "spread_home_odds": 1.88,
+    "spread_away_odds": 1.94
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.802,
+    "pred_margin": 10.0,
+    "pred_total": 227.0,
+    "agreement": 1.0,
+    "n_models": 6,
+    "fav": "HOU",
+    "fav_zh": "火箭",
+    "fav_en": "Rockets",
+    "fav_prob": 0.802
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.82,
+     "pred_margin": 10.0,
+     "pred_total": 228.0,
+     "confidence": "high",
+     "reasoning": "Houston's dominant home record, superior recent offensive efficiency, and stronger player profile create a clear advantage. Phoenix has a modest injury-status edge, but its 4-5 road record and negative season scoring differential make an upset unlikely.",
+     "reasoning_zh": "休士頓憑藉強勢的主場戰績、較優異的近期進攻效率與更完整的球員能力，具備明顯優勢。鳳凰城在傷病狀況上略占便宜，但客場僅4勝5敗且本季得失分差為負，爆冷機率不高。",
+     "odds": 1.23,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.77,
+     "pred_margin": 9.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "Houston's elite home record, 5-game win streak and large efficiency edge make them a clear favorite. Phoenix is a .500-ish team missing its starting center. Eason's possible absence trims the margin slightly, so a high-single-digit Rockets win is the most likely result.",
+     "reasoning_zh": "火箭主場戰績12勝1敗，目前五連勝，攻守效率也明顯佔優，是明確的熱門。太陽戰績約五成，又缺少先發中鋒。伊森可能缺陣，會稍微壓縮分差，因此最可能的結果是火箭贏七到九分。",
+     "odds": 1.23,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.82,
+     "pred_margin": 10.0,
+     "pred_total": 226.0,
+     "confidence": "high",
+     "reasoning": "Houston is significantly better on both ends, especially at home where they are 12-1, and the lineup/pace matchup strongly favors them. Phoenix's negative net rating and key absences make an upset unlikely.",
+     "reasoning_zh": "火箭在主場戰績極佳（12勝1敗），且陣容與節奏對位數據大幅領先太陽。太陽淨效率為負且缺少關鍵球員，爆冷機會不高。",
+     "odds": 1.23,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.82,
+     "pred_margin": 11.0,
+     "pred_total": 227.0,
+     "confidence": "high",
+     "reasoning": "Houston's dominant home form, top-tier offense, and superior lineup metrics outweigh minor rest and injury concerns, projecting a comfortable double-digit win over a struggling Suns squad.",
+     "reasoning_zh": "火箭主場戰績強勢（12勝1負）且進攻效率領先，加上陣容對位與球員能力數據均明顯優於太陽，儘管傷病與休息因素略有利於鳳凰城，仍看好休士頓以雙位數分差勝出。",
+     "odds": 1.23,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.75,
+     "pred_margin": 9.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "Houston is clearly the better team by record, net rating, home form, and the pace matchup, which projects about a nine-point edge. Phoenix's mediocre road record and negative differential do not support an upset, though Eason's questionable status slightly trims Houston's margin. A Rockets win by roughly high single digits to low double digits is the modal outcome.",
+     "reasoning_zh": "火箭在戰績、淨勝分、主場表現與節奏對位都明顯優於太陽，對位淨值約每百回合多9.2分。太陽客場4勝5敗且整季淨勝分為負，不足以支撐爆冷，僅伊森出賽成疑略為削弱休士頓優勢。最可能結果是火箭以高個位數至低兩位數分差取勝。",
+     "odds": 1.23,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.83,
+     "pred_margin": 11.0,
+     "pred_total": 227.0,
+     "confidence": "high",
+     "reasoning": "Houston's dominant home form (12-1), five-game win streak, and a +9.2 per-100 matchup edge over a below-.500 Phoenix team make the Rockets clear favorites. Phoenix's slight injury/rest advantages are far too small to offset Houston's two-way superiority, projecting a comfortable ~11-point home win.",
+     "reasoning_zh": "休士頓主場戰績12勝1敗、正處五連勝,且每百回合對位淨值高出鳳凰城9.2分,面對勝率不足五成的太陽,火箭明顯佔優。太陽僅在傷兵與休息天數上略佔便宜,不足以撼動火箭的攻防優勢,預期主場約贏11分。",
+     "odds": 1.23,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -388,9 +489,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T15:00:06Z",
-    "ml_home": 1.7,
-    "ml_away": 2.2,
+    "fetched_at": "2026-12-06T18:00:08Z",
+    "ml_home": 1.67,
+    "ml_away": 2.27,
     "spread_line": -3.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -418,12 +519,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T15:00:06Z",
+    "fetched_at": "2026-12-06T18:00:08Z",
     "ml_home": 1.87,
-    "ml_away": 1.95,
+    "ml_away": 1.94,
     "spread_line": -1.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
    },
    "consensus": null,
    "models": [],
@@ -448,10 +549,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T15:00:06Z",
-    "ml_home": 1.21,
+    "fetched_at": "2026-12-06T18:00:08Z",
+    "ml_home": 1.22,
     "ml_away": 4.6,
-    "spread_line": -10.0,
+    "spread_line": -10.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -478,10 +579,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T15:00:06Z",
-    "ml_home": 1.3,
-    "ml_away": 3.65,
-    "spread_line": -8.5,
+    "fetched_at": "2026-12-06T18:00:08Z",
+    "ml_home": 1.31,
+    "ml_away": 3.63,
+    "spread_line": -8.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -508,10 +609,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T15:00:06Z",
-    "ml_home": 1.88,
-    "ml_away": 1.95,
-    "spread_line": -1.0,
+    "fetched_at": "2026-12-06T18:00:08Z",
+    "ml_home": 1.83,
+    "ml_away": 2.0,
+    "spread_line": -1.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -538,11 +639,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T15:00:06Z",
+    "fetched_at": "2026-12-06T18:00:08Z",
     "ml_home": 1.11,
-    "ml_away": 7.3,
+    "ml_away": 7.0,
     "spread_line": -14.0,
-    "spread_home_odds": 1.87,
+    "spread_home_odds": 1.9,
     "spread_away_odds": 1.95
    },
    "consensus": null,
