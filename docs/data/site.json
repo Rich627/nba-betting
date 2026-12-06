@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:00:06-07:00",
+ "generated_at": "2026-12-05T23:45:09-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 206,
-   "wins": 140,
-   "pnl": -459.0
+   "bets": 208,
+   "wins": 141,
+   "pnl": -510.0
   },
   {
    "model": "Gemini",
-   "bets": 207,
+   "bets": 208,
    "wins": 139,
-   "pnl": -532.0
+   "pnl": -632.0
   },
   {
    "model": "Grok",
-   "bets": 207,
-   "wins": 137,
-   "pnl": -627.0
+   "bets": 209,
+   "wins": 138,
+   "pnl": -678.0
   },
   {
    "model": "GPT",
-   "bets": 207,
-   "wins": 139,
-   "pnl": -669.0
+   "bets": 209,
+   "wins": 140,
+   "pnl": -720.0
   },
   {
    "model": "DeepSeek",
-   "bets": 207,
-   "wins": 137,
-   "pnl": -788.0
+   "bets": 208,
+   "wins": 138,
+   "pnl": -739.0
   },
   {
    "model": "Kimi",
-   "bets": 207,
-   "wins": 135,
-   "pnl": -810.0
+   "bets": 209,
+   "wins": 136,
+   "pnl": -861.0
   },
   {
    "model": "GLM",
-   "bets": 207,
-   "wins": 136,
-   "pnl": -1022.0
+   "bets": 208,
+   "wins": 137,
+   "pnl": -973.0
   }
  ],
  "wallet_history": {
@@ -131,7 +131,7 @@
     -684.0,
     -583.0,
     -459.0,
-    -459.0
+    -510.0
    ],
    "DeepSeek": [
     61.0,
@@ -165,7 +165,7 @@
     -991.0,
     -912.0,
     -788.0,
-    -788.0
+    -739.0
    ],
    "GLM": [
     46.0,
@@ -199,7 +199,7 @@
     -1247.0,
     -1146.0,
     -1022.0,
-    -1022.0
+    -973.0
    ],
    "GPT": [
     61.0,
@@ -233,7 +233,7 @@
     -801.0,
     -700.0,
     -669.0,
-    -669.0
+    -720.0
    ],
    "Gemini": [
     61.0,
@@ -267,7 +267,7 @@
     -377.0,
     -432.0,
     -532.0,
-    -532.0
+    -632.0
    ],
    "Grok": [
     61.0,
@@ -301,7 +301,7 @@
     -829.0,
     -751.0,
     -627.0,
-    -627.0
+    -678.0
    ],
    "Kimi": [
     61.0,
@@ -335,258 +335,11 @@
     -1035.0,
     -934.0,
     -810.0,
-    -810.0
+    -861.0
    ]
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026-12-05_BOS@DET",
-   "game_date": "2026-12-05",
-   "status": "live",
-   "commence_time": "2026-12-06T00:30:00Z",
-   "tw": "12/5(六) 17:30",
-   "home": "DET",
-   "away": "BOS",
-   "home_zh": "活塞",
-   "away_zh": "塞爾提克",
-   "home_name": "Detroit Pistons",
-   "away_name": "Boston Celtics",
-   "home_en": "Pistons",
-   "away_en": "Celtics",
-   "home_score": 59,
-   "away_score": 55,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-06T00:00:06Z",
-    "ml_home": 2.74,
-    "ml_away": 1.49,
-    "spread_line": 5.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.9
-   },
-   "consensus": {
-    "home_win_prob": 0.322,
-    "pred_margin": -6.5,
-    "pred_total": 212.8,
-    "agreement": 1.0,
-    "n_models": 6,
-    "fav": "BOS",
-    "fav_zh": "塞爾提克",
-    "fav_en": "Celtics",
-    "fav_prob": 0.678
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.28,
-     "pred_margin": -8.0,
-     "pred_total": 210.0,
-     "confidence": "med",
-     "reasoning": "Boston's healthier lineup and stronger season-long defense outweigh Detroit's home court and slightly better recent form. Cunningham's absence is especially damaging to Detroit's offensive creation, while Duren's absence further weakens its interior rotation.",
-     "reasoning_zh": "波士頓陣容較完整，且本季整體防守表現更佳，足以抵銷底特律的主場優勢與略優的近期狀態。康寧漢缺陣將明顯削弱活塞的進攻發動能力，杜倫缺席也會進一步影響其禁區輪替。",
-     "odds": 1.49,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.36,
-     "pred_margin": -6.0,
-     "pred_total": 214.0,
-     "confidence": "med",
-     "reasoning": "Detroit without Cunningham loses its primary creator, and Duren's absence thins the frontcourt. Boston is fully healthy with the stronger point differential and defensive rating. Detroit's depth and home floor keep it competitive, so Boston is favored by roughly 5-6 points, in line with the market.",
-     "reasoning_zh": "活塞缺少康寧漢這位主要持球核心，杜倫缺陣也讓禁區變薄；塞爾提克陣容完整，淨勝分與防守效率都較佳。活塞的板凳深度與主場優勢讓比賽仍有競爭性，預估塞爾提克約贏5到6分，與市場盤口一致。",
-     "odds": 1.49,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.3,
-     "pred_margin": -6.0,
-     "pred_total": 214.0,
-     "confidence": "med",
-     "reasoning": "Boston is favored due to Detroit's key absences, especially Cade Cunningham, and a stronger defensive profile. Detroit's home court and recent form keep the game competitive, but Boston's talent and depth should win by a moderate margin.",
-     "reasoning_zh": "波士頓因底特律缺少 Cade Cunningham 等主力，加上防守表現較佳而佔優。底特律雖有主場與近期二連勝支撐，但波士頓陣容深度與健康狀況較好，應可中等幅度取勝。",
-     "odds": 1.49,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.32,
-     "pred_margin": -7.0,
-     "pred_total": 215.0,
-     "confidence": "med",
-     "reasoning": "The high-confidence injury module heavily favors Boston because Detroit is without Cade Cunningham, Jalen Duren and others, removing 64 minutes of core production against a fully healthy Celtics squad; combined with Boston's superior defensive rating and point differential, the objective data points to an away win despite Detroit's slightly better record and home court.",
-     "reasoning_zh": "高信心度的傷兵模組大幅傾向塞爾提克，因活塞缺少凱德·康寧漢、傑倫·杜倫等核心輪替共64分鐘，而綠衫軍陣容完整；搭配波士頓更優的防守效率與場均淨勝分，客觀數據預示塞爾提克將在客場取勝，儘管活塞戰績與主場略佔優勢。",
-     "odds": 1.49,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.35,
-     "pred_margin": -6.0,
-     "pred_total": 214.0,
-     "confidence": "med",
-     "reasoning": "Boston is the healthier side with the better net rating and defense, while Detroit is without Cunningham and Duren (about 54 minutes of core production). Home court and a slight availability-weighted talent edge for Detroit's remaining players are not enough to offset that. Most likely is a mid-single-digit Celtics win, with uncertainty from Boston's 4-6 last ten.",
-     "reasoning_zh": "塞爾提克陣容齊全，淨勝分與防守都優於活塞；活塞缺少康寧漢與杜倫，核心輪值約少54分鐘。主場優勢與活塞現有球員的些微能力邊緣，不足以彌補這個缺口。最可能是塞爾提克以中個位數分差取勝，但不確定性來自綠衫軍近十場4勝6敗。",
-     "odds": 1.49,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.32,
-     "pred_margin": -6.0,
-     "pred_total": 210.0,
-     "confidence": "med",
-     "reasoning": "Boston arrives fully healthy with equal rest and a better season net rating, while Detroit is without its franchise creator Cade Cunningham and starting center Jalen Duren — a ~64-minute rotation loss that outweighs Detroit's home-court advantage. Detroit's depth and home form should keep the game close, but Boston's balanced attack is the clear pick.",
-     "reasoning_zh": "塞爾提克全隊健康、休息天數相同且季內淨勝分較佳（+8.0 對 +5.9），而活塞缺少主力創造者康寧漢（Cade Cunningham）與先發中鋒杜倫（Jalen Duren），約64分鐘的輪值缺口足以抵銷活塞的主場優勢。活塞的板凳深度與主場戰績能讓比賽保持接近，但塞爾提克的均衡攻勢仍是明確選擇。",
-     "odds": 1.49,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
-   "game_id": "2026-12-05_MEM@POR",
-   "game_date": "2026-12-05",
-   "status": "scheduled",
-   "commence_time": "2026-12-06T03:00:00Z",
-   "tw": "12/5(六) 20:00",
-   "home": "POR",
-   "away": "MEM",
-   "home_zh": "拓荒者",
-   "away_zh": "灰熊",
-   "home_name": "Portland Trail Blazers",
-   "away_name": "Memphis Grizzlies",
-   "home_en": "Trail Blazers",
-   "away_en": "Grizzlies",
-   "home_score": null,
-   "away_score": null,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-06T00:00:06Z",
-    "ml_home": 1.6,
-    "ml_away": 2.42,
-    "spread_line": -4.0,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.91
-   },
-   "consensus": {
-    "home_win_prob": 0.582,
-    "pred_margin": 4.0,
-    "pred_total": 223.2,
-    "agreement": 1.0,
-    "n_models": 5,
-    "fav": "POR",
-    "fav_zh": "拓荒者",
-    "fav_en": "Trail Blazers",
-    "fav_prob": 0.582
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.57,
-     "pred_margin": 3.0,
-     "pred_total": 223.0,
-     "confidence": "low",
-     "reasoning": "Portland's home performance and relative injury impact give it a narrow edge despite the absences of Damian Lillard and Jrue Holiday. Memphis' strong road record, extra rest, and slightly better point differential make this a low-confidence home pick.",
-     "reasoning_zh": "儘管達米安・里拉德與朱・哈勒戴缺陣，波特蘭的主場表現與相對較輕的傷病影響仍帶來些微優勢。曼菲斯客場戰績出色、多休一天，且賽季得失分差略佳，因此這是信心偏低的主隊預測。",
-     "odds": 1.6,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.58,
-     "pred_margin": 4.0,
-     "pred_total": 224.0,
-     "confidence": "low",
-     "reasoning": "Both teams are heavily short-handed. Portland's remaining core of Avdija, Henderson and Clingan rates better than Memphis's depleted forward group, and Portland has home court. Memphis's strong road record and slightly better recent net rating keep this close, so this is a modest lean to POR.",
-     "reasoning_zh": "兩隊皆傷兵滿營。拓荒者剩下的核心Avdija、Henderson與Clingan，評價優於灰熊陣容殘缺的前鋒群，且拓荒者握有主場優勢。不過灰熊客場戰績亮眼（10勝3敗），近期淨效率也略佳，比賽應該會很接近，因此僅小幅看好拓荒者。",
-     "odds": 1.6,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.62,
-     "pred_margin": 5.0,
-     "pred_total": 223.0,
-     "confidence": "med",
-     "reasoning": "Both teams are dealing with significant injuries to key rotation players, but Portland has shown resilience with Avdija and Henderson stepping up. Memphis has struggled recently, dropping three straight games, and their depleted frontcourt will have a hard time containing Portland's momentum at home.",
-     "reasoning_zh": "兩隊都面臨主力輪替球員的嚴重傷病問題，但拓荒者在阿夫迪亞和韓德森的挺身而出下展現了韌性。灰熊近期陷入低潮吞下三連敗，且鋒線戰力受損，預計很難在客場抵擋拓荒者的氣勢。",
-     "odds": 1.6,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.56,
-     "pred_margin": 3.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "Portland holds narrow quantitative edges in injury-adjusted player ability and home defense, while Memphis enters on a three-game losing streak with heavier rotation minutes lost to injury. The Trail Blazers are projected to win a close contest, though the Grizzlies' extra rest and elite road record limit the margin.",
-     "reasoning_zh": "波特蘭在傷病調整後的球員能力與主場防守效率上佔有微弱優勢，而曼菲斯帶著三連敗與更嚴重的輪替時間損失進入比賽。預計拓荒者將險勝，但灰熊的休息優勢與出色的客場戰績會讓比分相當接近。",
-     "odds": 1.6,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "POR",
-     "pick_zh": "拓荒者",
-     "pick_en": "Trail Blazers",
-     "home_win_prob": 0.58,
-     "pred_margin": 5.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "Portland gets a modest edge from home court, a smaller minute loss, and stronger available-player form after beating Utah, but Memphis’s elite road record and similar net rating prevent a strong lean. Expect a tight, slightly lower-scoring game with the Blazers holding on.",
-     "reasoning_zh": "波特蘭靠主場、較少的輪替分鐘損失，以及擊敗爵士後仍在的可用戰力取得小幅優勢；但灰熊客場戰績出色、淨效率相近，不宜過度看好主隊。預期這是一場分數略低、比分接近的比賽，拓荒者小勝。",
-     "odds": 1.6,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
   {
    "game_id": "2026-12-06_PHX@HOU",
    "game_date": "2026-12-06",
@@ -796,9 +549,344 @@
    "models": [],
    "recs": [],
    "hits": null
+  },
+  {
+   "game_id": "2026-12-07_MIA@IND",
+   "game_date": "2026-12-07",
+   "status": "scheduled",
+   "commence_time": "2026-12-08T00:00:00Z",
+   "tw": "12/7(一) 17:00",
+   "home": "IND",
+   "away": "MIA",
+   "home_zh": "溜馬",
+   "away_zh": "熱火",
+   "home_name": "Indiana Pacers",
+   "away_name": "Miami Heat",
+   "home_en": "Pacers",
+   "away_en": "Heat",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-07_CHA@TOR",
+   "game_date": "2026-12-07",
+   "status": "scheduled",
+   "commence_time": "2026-12-08T00:30:00Z",
+   "tw": "12/7(一) 17:30",
+   "home": "TOR",
+   "away": "CHA",
+   "home_zh": "暴龍",
+   "away_zh": "黃蜂",
+   "home_name": "Toronto Raptors",
+   "away_name": "Charlotte Hornets",
+   "home_en": "Raptors",
+   "away_en": "Hornets",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-07_BKN@CHI",
+   "game_date": "2026-12-07",
+   "status": "scheduled",
+   "commence_time": "2026-12-08T01:00:00Z",
+   "tw": "12/7(一) 18:00",
+   "home": "CHI",
+   "away": "BKN",
+   "home_zh": "公牛",
+   "away_zh": "籃網",
+   "home_name": "Chicago Bulls",
+   "away_name": "Brooklyn Nets",
+   "home_en": "Bulls",
+   "away_en": "Nets",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-07_GSW@NOP",
+   "game_date": "2026-12-07",
+   "status": "scheduled",
+   "commence_time": "2026-12-08T01:00:00Z",
+   "tw": "12/7(一) 18:00",
+   "home": "NOP",
+   "away": "GSW",
+   "home_zh": "鵜鶘",
+   "away_zh": "勇士",
+   "home_name": "New Orleans Pelicans",
+   "away_name": "Golden State Warriors",
+   "home_en": "Pelicans",
+   "away_en": "Warriors",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-05_MEM@POR",
+   "game_date": "2026-12-05",
+   "status": "final",
+   "commence_time": "2026-12-06T03:00:00Z",
+   "tw": "12/5(六) 20:00",
+   "home": "POR",
+   "away": "MEM",
+   "home_zh": "拓荒者",
+   "away_zh": "灰熊",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Memphis Grizzlies",
+   "home_en": "Trail Blazers",
+   "away_en": "Grizzlies",
+   "home_score": 88,
+   "away_score": 102,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-06T00:00:06Z",
+    "ml_home": 1.6,
+    "ml_away": 2.42,
+    "spread_line": -4.0,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.91
+   },
+   "consensus": {
+    "home_win_prob": 0.582,
+    "pred_margin": 4.0,
+    "pred_total": 223.2,
+    "agreement": 1.0,
+    "n_models": 5,
+    "fav": "POR",
+    "fav_zh": "拓荒者",
+    "fav_en": "Trail Blazers",
+    "fav_prob": 0.582
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.57,
+     "pred_margin": 3.0,
+     "pred_total": 223.0,
+     "confidence": "low",
+     "reasoning": "Portland's home performance and relative injury impact give it a narrow edge despite the absences of Damian Lillard and Jrue Holiday. Memphis' strong road record, extra rest, and slightly better point differential make this a low-confidence home pick.",
+     "reasoning_zh": "儘管達米安・里拉德與朱・哈勒戴缺陣，波特蘭的主場表現與相對較輕的傷病影響仍帶來些微優勢。曼菲斯客場戰績出色、多休一天，且賽季得失分差略佳，因此這是信心偏低的主隊預測。",
+     "odds": 1.6,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Claude",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.58,
+     "pred_margin": 4.0,
+     "pred_total": 224.0,
+     "confidence": "low",
+     "reasoning": "Both teams are heavily short-handed. Portland's remaining core of Avdija, Henderson and Clingan rates better than Memphis's depleted forward group, and Portland has home court. Memphis's strong road record and slightly better recent net rating keep this close, so this is a modest lean to POR.",
+     "reasoning_zh": "兩隊皆傷兵滿營。拓荒者剩下的核心Avdija、Henderson與Clingan，評價優於灰熊陣容殘缺的前鋒群，且拓荒者握有主場優勢。不過灰熊客場戰績亮眼（10勝3敗），近期淨效率也略佳，比賽應該會很接近，因此僅小幅看好拓荒者。",
+     "odds": 1.6,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.62,
+     "pred_margin": 5.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "Both teams are dealing with significant injuries to key rotation players, but Portland has shown resilience with Avdija and Henderson stepping up. Memphis has struggled recently, dropping three straight games, and their depleted frontcourt will have a hard time containing Portland's momentum at home.",
+     "reasoning_zh": "兩隊都面臨主力輪替球員的嚴重傷病問題，但拓荒者在阿夫迪亞和韓德森的挺身而出下展現了韌性。灰熊近期陷入低潮吞下三連敗，且鋒線戰力受損，預計很難在客場抵擋拓荒者的氣勢。",
+     "odds": 1.6,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.56,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Portland holds narrow quantitative edges in injury-adjusted player ability and home defense, while Memphis enters on a three-game losing streak with heavier rotation minutes lost to injury. The Trail Blazers are projected to win a close contest, though the Grizzlies' extra rest and elite road record limit the margin.",
+     "reasoning_zh": "波特蘭在傷病調整後的球員能力與主場防守效率上佔有微弱優勢，而曼菲斯帶著三連敗與更嚴重的輪替時間損失進入比賽。預計拓荒者將險勝，但灰熊的休息優勢與出色的客場戰績會讓比分相當接近。",
+     "odds": 1.6,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Grok",
+     "pick": "POR",
+     "pick_zh": "拓荒者",
+     "pick_en": "Trail Blazers",
+     "home_win_prob": 0.58,
+     "pred_margin": 5.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Portland gets a modest edge from home court, a smaller minute loss, and stronger available-player form after beating Utah, but Memphis’s elite road record and similar net rating prevent a strong lean. Expect a tight, slightly lower-scoring game with the Blazers holding on.",
+     "reasoning_zh": "波特蘭靠主場、較少的輪替分鐘損失，以及擊敗爵士後仍在的可用戰力取得小幅優勢；但灰熊客場戰績出色、淨效率相近，不宜過度看好主隊。預期這是一場分數略低、比分接近的比賽，拓荒者小勝。",
+     "odds": 1.6,
+     "result": "LOST",
+     "pnl": -100.0
+    }
+   ],
+   "recs": [],
+   "hits": "0/5"
+  },
+  {
+   "game_id": "2026-12-05_BOS@DET",
+   "game_date": "2026-12-05",
+   "status": "final",
+   "commence_time": "2026-12-06T00:30:00Z",
+   "tw": "12/5(六) 17:30",
+   "home": "DET",
+   "away": "BOS",
+   "home_zh": "活塞",
+   "away_zh": "塞爾提克",
+   "home_name": "Detroit Pistons",
+   "away_name": "Boston Celtics",
+   "home_en": "Pistons",
+   "away_en": "Celtics",
+   "home_score": 103,
+   "away_score": 117,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-06T00:00:06Z",
+    "ml_home": 2.74,
+    "ml_away": 1.49,
+    "spread_line": 5.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.9
+   },
+   "consensus": {
+    "home_win_prob": 0.322,
+    "pred_margin": -6.5,
+    "pred_total": 212.8,
+    "agreement": 1.0,
+    "n_models": 6,
+    "fav": "BOS",
+    "fav_zh": "塞爾提克",
+    "fav_en": "Celtics",
+    "fav_prob": 0.678
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.28,
+     "pred_margin": -8.0,
+     "pred_total": 210.0,
+     "confidence": "med",
+     "reasoning": "Boston's healthier lineup and stronger season-long defense outweigh Detroit's home court and slightly better recent form. Cunningham's absence is especially damaging to Detroit's offensive creation, while Duren's absence further weakens its interior rotation.",
+     "reasoning_zh": "波士頓陣容較完整，且本季整體防守表現更佳，足以抵銷底特律的主場優勢與略優的近期狀態。康寧漢缺陣將明顯削弱活塞的進攻發動能力，杜倫缺席也會進一步影響其禁區輪替。",
+     "odds": 1.49,
+     "result": "WON",
+     "pnl": 49.0
+    },
+    {
+     "name": "Claude",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.36,
+     "pred_margin": -6.0,
+     "pred_total": 214.0,
+     "confidence": "med",
+     "reasoning": "Detroit without Cunningham loses its primary creator, and Duren's absence thins the frontcourt. Boston is fully healthy with the stronger point differential and defensive rating. Detroit's depth and home floor keep it competitive, so Boston is favored by roughly 5-6 points, in line with the market.",
+     "reasoning_zh": "活塞缺少康寧漢這位主要持球核心，杜倫缺陣也讓禁區變薄；塞爾提克陣容完整，淨勝分與防守效率都較佳。活塞的板凳深度與主場優勢讓比賽仍有競爭性，預估塞爾提克約贏5到6分，與市場盤口一致。",
+     "odds": 1.49,
+     "result": "WON",
+     "pnl": 49.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.3,
+     "pred_margin": -6.0,
+     "pred_total": 214.0,
+     "confidence": "med",
+     "reasoning": "Boston is favored due to Detroit's key absences, especially Cade Cunningham, and a stronger defensive profile. Detroit's home court and recent form keep the game competitive, but Boston's talent and depth should win by a moderate margin.",
+     "reasoning_zh": "波士頓因底特律缺少 Cade Cunningham 等主力，加上防守表現較佳而佔優。底特律雖有主場與近期二連勝支撐，但波士頓陣容深度與健康狀況較好，應可中等幅度取勝。",
+     "odds": 1.49,
+     "result": "WON",
+     "pnl": 49.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.32,
+     "pred_margin": -7.0,
+     "pred_total": 215.0,
+     "confidence": "med",
+     "reasoning": "The high-confidence injury module heavily favors Boston because Detroit is without Cade Cunningham, Jalen Duren and others, removing 64 minutes of core production against a fully healthy Celtics squad; combined with Boston's superior defensive rating and point differential, the objective data points to an away win despite Detroit's slightly better record and home court.",
+     "reasoning_zh": "高信心度的傷兵模組大幅傾向塞爾提克，因活塞缺少凱德·康寧漢、傑倫·杜倫等核心輪替共64分鐘，而綠衫軍陣容完整；搭配波士頓更優的防守效率與場均淨勝分，客觀數據預示塞爾提克將在客場取勝，儘管活塞戰績與主場略佔優勢。",
+     "odds": 1.49,
+     "result": "WON",
+     "pnl": 49.0
+    },
+    {
+     "name": "Grok",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.35,
+     "pred_margin": -6.0,
+     "pred_total": 214.0,
+     "confidence": "med",
+     "reasoning": "Boston is the healthier side with the better net rating and defense, while Detroit is without Cunningham and Duren (about 54 minutes of core production). Home court and a slight availability-weighted talent edge for Detroit's remaining players are not enough to offset that. Most likely is a mid-single-digit Celtics win, with uncertainty from Boston's 4-6 last ten.",
+     "reasoning_zh": "塞爾提克陣容齊全，淨勝分與防守都優於活塞；活塞缺少康寧漢與杜倫，核心輪值約少54分鐘。主場優勢與活塞現有球員的些微能力邊緣，不足以彌補這個缺口。最可能是塞爾提克以中個位數分差取勝，但不確定性來自綠衫軍近十場4勝6敗。",
+     "odds": 1.49,
+     "result": "WON",
+     "pnl": 49.0
+    },
+    {
+     "name": "GLM",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.32,
+     "pred_margin": -6.0,
+     "pred_total": 210.0,
+     "confidence": "med",
+     "reasoning": "Boston arrives fully healthy with equal rest and a better season net rating, while Detroit is without its franchise creator Cade Cunningham and starting center Jalen Duren — a ~64-minute rotation loss that outweighs Detroit's home-court advantage. Detroit's depth and home form should keep the game close, but Boston's balanced attack is the clear pick.",
+     "reasoning_zh": "塞爾提克全隊健康、休息天數相同且季內淨勝分較佳（+8.0 對 +5.9），而活塞缺少主力創造者康寧漢（Cade Cunningham）與先發中鋒杜倫（Jalen Duren），約64分鐘的輪值缺口足以抵銷活塞的主場優勢。活塞的板凳深度與主場戰績能讓比賽保持接近，但塞爾提克的均衡攻勢仍是明確選擇。",
+     "odds": 1.49,
+     "result": "WON",
+     "pnl": 49.0
+    }
+   ],
+   "recs": [],
+   "hits": "6/6"
+  },
   {
    "game_id": "2026-12-04_SAS@DAL",
    "game_date": "2026-12-04",
