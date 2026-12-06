@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:05:29-07:00",
+ "generated_at": "2026-12-06T15:01:48-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,8 +13,8 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 214,
-  "n_recs": 43,
+  "n_predicted_games": 216,
+  "n_recs": 44,
   "recs_won": 19,
   "recs_graded": 41,
   "recs_pnl": -386.0
@@ -343,7 +343,7 @@
   {
    "game_id": "2026-12-06_PHX@HOU",
    "game_date": "2026-12-06",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-06T20:30:00Z",
    "tw": "12/6(日) 13:30",
    "home": "HOU",
@@ -354,8 +354,8 @@
    "away_name": "Phoenix Suns",
    "home_en": "Rockets",
    "away_en": "Suns",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 75,
+   "away_score": 53,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-06T20:05:03Z",
@@ -504,12 +504,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T20:05:03Z",
-    "ml_home": 1.68,
-    "ml_away": 2.25,
-    "spread_line": -3.0,
+    "fetched_at": "2026-12-06T22:00:12Z",
+    "ml_home": 1.74,
+    "ml_away": 2.15,
+    "spread_line": -2.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.9
    },
    "consensus": {
     "home_win_prob": 0.44,
@@ -649,12 +649,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T20:05:03Z",
-    "ml_home": 1.92,
-    "ml_away": 1.93,
+    "fetched_at": "2026-12-06T22:00:12Z",
+    "ml_home": 1.89,
+    "ml_away": 1.94,
     "spread_line": -1.0,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.88
    },
    "consensus": {
     "home_win_prob": 0.442,
@@ -794,12 +794,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T20:05:03Z",
-    "ml_home": 1.22,
-    "ml_away": 4.6,
-    "spread_line": -10.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-06T22:00:12Z",
+    "ml_home": 1.27,
+    "ml_away": 4.0,
+    "spread_line": -9.0,
+    "spread_home_odds": 1.9,
+    "spread_away_odds": 1.95
    },
    "consensus": {
     "home_win_prob": 0.777,
@@ -925,15 +925,116 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T20:05:03Z",
-    "ml_home": 1.31,
-    "ml_away": 3.6,
-    "spread_line": -8.0,
+    "fetched_at": "2026-12-06T22:00:12Z",
+    "ml_home": 1.33,
+    "ml_away": 3.45,
+    "spread_line": -7.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.7,
+    "pred_margin": 6.7,
+    "pred_total": 219.0,
+    "agreement": 1.0,
+    "n_models": 6,
+    "fav": "MIN",
+    "fav_zh": "灰狼",
+    "fav_en": "Timberwolves",
+    "fav_prob": 0.7
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.72,
+     "pred_margin": 7.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "MIN's superior defense, recent form, and home-court profile should overcome its substantial injury burden against a Clippers team that has struggled badly on the road. The missing MIN creators make a close-to-moderate margin more likely than a dominant win.",
+     "reasoning_zh": "灰狼憑藉較出色的防守、近期狀態與主場表現，應能克服嚴重傷病，擊敗客場戰績低迷的快艇。不過灰狼缺少主要進攻發動者，因此較可能以小幅至中等差距取勝，而非大勝。",
+     "odds": 1.33,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.7,
+     "pred_margin": 7.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Minnesota's season-long and recent efficiency gap over a struggling Clippers team that is 1-10 on the road strongly favors the Wolves. Losing Edwards and Ball meaningfully narrows the margin, and McDaniels' illness adds more risk. The pick is MIN by about 7, roughly in line with the market.",
+     "reasoning_zh": "灰狼本季與近期的攻防效率都明顯優於狀態低迷的快艇，快艇客場戰績僅1勝10敗，整體情勢對灰狼相當有利。不過灰狼缺少愛德華茲與鮑爾，分差勢必縮小，麥克丹尼爾斯因病出賽成疑也增添變數。預測灰狼贏約7分，與盤口大致相符。",
+     "odds": 1.33,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.68,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Minnesota's overall home strength and better net rating outweigh their injury losses, though the absence of Edwards/Ball keeps the margin closer than the market suggests.",
+     "reasoning_zh": "明尼蘇達的主場優勢與淨效率仍優於快艇，但 Edwards/Ball 缺陣讓差距比盤口更接近。",
+     "odds": 1.33,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.74,
+     "pred_margin": 7.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "Minnesota's elite defensive efficiency and massive per-100 net rating edge (+15.5) against a Clippers team with the conference's worst road record outweigh the Timberwolves' heavy injury minute losses. Even without Anthony Edwards, Minnesota's home system and superior remaining talent provide a decisive advantage.",
+     "reasoning_zh": "灰狼即便在Anthony Edwards缺陣且輪替時間大幅流失的情況下，其頂尖的防守效率與對上快艇高達+15.5的每百回合淨評分優勢，加上主場體系穩定性，仍足以壓過客場僅1勝10敗的快艇。",
+     "odds": 1.33,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.64,
+     "pred_margin": 6.0,
+     "pred_total": 216.0,
+     "confidence": "med",
+     "reasoning": "Minnesota is still the pick at home because their season profile and defensive efficiency outweigh a poor Clippers road team, even after discounting for Edwards and Ball. Those absences, plus McDaniels questionable, shrink the expected margin and keep confidence moderate rather than high.",
+     "reasoning_zh": "明尼蘇達灰狼雖少了 Edwards 與 Ball，主場整體實力與防守效率仍優於客場戰績極差的快艇，因此仍看好主隊取勝。傷兵缺口加上 McDaniels 出賽成疑會縮小預期分差，信心僅為中等。",
+     "odds": 1.33,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "MIN",
+     "pick_zh": "灰狼",
+     "pick_en": "Timberwolves",
+     "home_win_prob": 0.72,
+     "pred_margin": 8.0,
+     "pred_total": 216.0,
+     "confidence": "med",
+     "reasoning": "Minnesota's massive form and efficiency edge (17-6, +9.7 differential, 8-2 L10, +15.5 net per 100) outweigh the significant absences of Edwards and Ball, since their recent 8-2 run and last-10 numbers appear to already reflect a shorthanded rotation, while the Clippers are 1-10 on the road with a -5.8 differential. The injuries trim the expected margin from double digits to around 7-8 points but do not flip the outcome at home.",
+     "reasoning_zh": "灰狼整體戰力與效率優勢（17勝6敗、淨勝分 +9.7、近10場8勝2敗、每百回合淨勝 +15.5）足以彌補 Edwards 與 LaMelo Ball 等約 89 分鐘的傷缺，因為其近況數據似乎已反映缺陣後的輪替；反觀快艇客場僅 1 勝 10 敗、淨勝分 -5.8。傷兵問題會把預期分差縮小到約 7-8 分，但不足以在灰狼主場翻盤。",
+     "odds": 1.33,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -955,16 +1056,116 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T20:05:03Z",
+    "fetched_at": "2026-12-06T22:00:12Z",
     "ml_home": 1.83,
-    "ml_away": 2.03,
+    "ml_away": 2.0,
     "spread_line": -1.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
-   "recs": [],
+   "consensus": {
+    "home_win_prob": 0.386,
+    "pred_margin": -6.4,
+    "pred_total": 226.4,
+    "agreement": 1.0,
+    "n_models": 5,
+    "fav": "LAL",
+    "fav_zh": "湖人",
+    "fav_en": "Lakers",
+    "fav_prob": 0.614
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.36,
+     "pred_margin": -6.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "LAL's stronger form and healthy rotation outweigh OKC's home-court advantage. Oklahoma City's major absences weaken both its scoring support and interior defense, giving the Lakers the more favorable matchup.",
+     "reasoning_zh": "湖人較佳的近況與完整輪替足以抵銷雷霆的主場優勢。奧克拉荷馬市多名主力缺陣，削弱得分支援與禁區防守，因此湖人的對戰條件更有利。",
+     "odds": 2.0,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.44,
+     "pred_margin": -5.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "All three quantitative modules favor the Lakers. LAL is healthier, has a stronger record and point differential, and comes in with better recent form. OKC's home court and Gilgeous-Alexander keep it close, but losing two key starters tilts this toward LAL despite the market leaning OKC.",
+     "reasoning_zh": "三項量化模組皆偏向湖人。湖人陣容較完整，戰績與得失分差都較佳，近期狀態也較好。雷霆有主場優勢與 Gilgeous-Alexander 坐鎮，比賽應會接近，但兩名主力先發缺陣，讓局勢偏向湖人，儘管盤口略看好雷霆。",
+     "odds": 2.0,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.38,
+     "pred_margin": -8.0,
+     "pred_total": 228.0,
+     "confidence": "high",
+     "reasoning": "With OKC missing crucial starters like Jalen Williams and Chet Holmgren, their depth and defensive anchor are severely compromised. The Lakers, led by Luka Doncic and boasting a stellar 17-5 record, have the firepower and health advantage to secure a comfortable road victory.",
+     "reasoning_zh": "雷霆缺少了 Jalen Williams 和 Chet Holmgren 兩名關鍵先發，陣容深度與防守核心受到嚴重打擊。湖人在 Luka Doncic 的帶領下打出 17勝5敗 的佳績，憑藉著明顯的健康優勢與強大的進攻火力，非常有機會在客場拿下勝利。",
+     "odds": 2.0,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.39,
+     "pred_margin": -6.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "The Lakers' stronger form, road record and much healthier rotation outweigh Oklahoma City's home court, especially with OKC missing major minutes. Projecting a lower-scoring Thunder attack, Los Angeles wins by about 6 points.",
+     "reasoning_zh": "湖人的近況、客場表現與陣容完整度優於雷霆，尤其雷霆缺少大量輪替時間，主場優勢難以彌補。預期雷霆火力下滑，湖人約以6分取勝。",
+     "odds": 2.0,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.36,
+     "pred_margin": -7.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "Despite OKC's home-court advantage, the Thunder are missing roughly 95 minutes per game of rotation (Jalen Williams, Holmgren, Jaylin Williams, Wallace), while the fully healthy Lakers arrive at 17-5 with a +5.8 differential and Doncic coming off a 45-point outing. Every quantitative module favors LAL, so I project a road win in a moderately paced game.",
+     "reasoning_zh": "儘管雷霆擁有主場優勢（主場6勝3敗），但他們每場缺陣約95分鐘的輪替戰力（Jalen Williams、Holmgren、Jaylin Williams、Wallace全數缺席），而湖人全員健康，戰績17勝5敗、淨勝分+5.8，Doncic上一場更轟下45分。三個量化模組皆偏向湖人，因此預測客隊在節奏中等的比賽中取勝。",
+     "odds": 2.0,
+     "result": null,
+     "pnl": null
+    }
+   ],
+   "recs": [
+    {
+     "market": "moneyline",
+     "pick": "away",
+     "label": "獨贏 湖人",
+     "label_en": "Lakers ML",
+     "odds": 2.0,
+     "line": null,
+     "edge": 0.078,
+     "confidence": "med",
+     "why": "模型 away 勝率 60%、市場 48% → 採 54% vs 賠率 2.00 → EV +8%",
+     "result": null,
+     "pnl": null
+    }
+   ],
    "hits": null
   },
   {
@@ -985,12 +1186,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-06T20:05:03Z",
+    "fetched_at": "2026-12-06T22:00:12Z",
     "ml_home": 1.11,
     "ml_away": 7.1,
-    "spread_line": -14.0,
-    "spread_home_odds": 1.87,
-    "spread_away_odds": 1.95
+    "spread_line": -14.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.88
    },
    "consensus": null,
    "models": [],
