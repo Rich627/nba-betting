@@ -25,6 +25,13 @@ Each run:
       (>= 8 expected rotation minutes) voids the game's recommendations, re-runs the models
       at fresh odds (2 credits, once per run) and queues one ⚠️ 傷兵異動 message.
       Exit status 10 means something was queued (the cron wrapper redeploys the site).
+  [blind] 2026-12-06 experiment: every time [5]/[7] runs the models for a game, the same
+      7 models also run, in parallel, on the same prompt WITHOUT market information
+      (models.predict.predict_all_blind). The answers go to blind_predictions only — they
+      never feed the consensus, recommendations, wallets, messages or the site — and are
+      settled in [4] for scripts/compare_blind.py. Doubles OpenRouter calls (~+$0.09 per
+      game, ~+$30/month). NBA_BLIND_RUN=0 turns it off. A blind failure is logged and
+      never affects the live run.
 
 Usage:
   python3 scripts/run_scheduler.py                    # normal sweep
@@ -34,12 +41,14 @@ Usage:
   python3 scripts/run_scheduler.py --digest           # tomorrow's schedule only
   python3 scripts/run_scheduler.py --recheck          # pre-tip injury re-check
   NBA_SKIP_ODDS=1 ...                                 # settlement-only (0 credits)
+  NBA_BLIND_RUN=0 ...                                 # no blind (no-market) experiment run
 """
 import argparse
 import datetime
 import os
 import sys
 import uuid
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -60,6 +69,12 @@ MARKET_ZH = {"moneyline": "獨贏", "spread": "讓分", "total": "大小"}
 STATUS_ZH = {"Out": "缺陣", "Doubtful": "可能缺陣", "Questionable": "出賽成疑", "Probable": "可能出賽",
              "Available": "可出賽", "Day-To-Day": "每日觀察", "not listed": "未列名單"}
 RECHECK_WINDOW_MIN = (3, 25)    # (earliest, latest) min before tip; 3 lets the next run catch a skipped one
+BLIND_TIMEOUT_S = 150           # max extra wait for the blind run after the live models return
+
+
+def blind_run_enabled():
+    """The blind (no-market) experiment, default ON; NBA_BLIND_RUN=0/false/off disables it."""
+    return os.environ.get("NBA_BLIND_RUN", "1").strip().lower() not in ("0", "false", "off", "no", "")
 
 
 def utcnow():
@@ -129,6 +144,12 @@ def settlement_pass(con, dry_run):
     rec = S.settle(con)
     if rec:
         print(" [settle] wallets:", {m: f"{w}/{b} {pnl:+.0f}" for m, (b, w, pnl) in rec.items()})
+    try:  # blind experiment: outcome only, never part of the message or the wallets
+        n_blind = S.settle_blind(con)
+        if n_blind:
+            print(f" [blind] settled {n_blind} blind prediction(s)")
+    except Exception as e:  # noqa: BLE001
+        print(f" [blind] settle FAILED (live unaffected): {type(e).__name__}: {str(e)[:120]}")
     newly_final = con.execute(
         "SELECT game_id, home_team, away_team, home_score, away_score, game_date FROM games "
         "WHERE status='final' AND settled_notified_at IS NULL AND home_score IS NOT NULL "
@@ -227,7 +248,19 @@ def predict_game(con, g, weights, skip_models, snap=None, save_kind="predict"):
         INJ.save_snapshot(con, gid, save_kind, snap)
     _run_modules(con, gid, snap)
     game = M.game_dict_from_db(gid, con, injury_snapshot=snap)
-    preds = M.to_home_perspective(M.predict_all(game), home)
+    blind_ex = blind_fut = None
+    if blind_run_enabled():
+        try:
+            blind_ex = ThreadPoolExecutor(max_workers=1)
+            blind_fut = blind_ex.submit(M.predict_all_blind, dict(game))
+        except Exception as e:  # noqa: BLE001
+            print(f"   [blind] {gid} not started (live unaffected): {type(e).__name__}: {str(e)[:120]}")
+    try:
+        preds = M.to_home_perspective(M.predict_all(game), home)
+    finally:
+        if blind_ex is not None:
+            _store_blind(con, gid, home, away, odds, blind_fut)
+            blind_ex.shutdown(wait=False)
     now = utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     n_ok = 0
     for model, p in preds.items():
@@ -273,6 +306,43 @@ def predict_game(con, g, weights, skip_models, snap=None, save_kind="predict"):
     if not recs:
         lines.append("✋ 無 +EV，這場不買")
     return "\n".join(lines)
+
+
+def _store_blind(con, gid, home, away, odds, fut, timeout=BLIND_TIMEOUT_S):
+    """Collect the blind run for one game and write it to blind_predictions ONLY.
+    Swallows every error: the blind experiment must never break or delay the live sweep
+    beyond `timeout`, and nothing here is read by the live consensus or messages."""
+    try:
+        if fut is None:
+            return 0
+        raw = fut.result(timeout=timeout)
+        preds = M.to_home_perspective(raw, home)
+        mp = E.market_home_prob(odds)
+        now = utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+        n = 0
+        for model, p in preds.items():
+            if not isinstance(p, dict) or "error" in p:
+                print(f"   [blind] {model}: {p.get('error') if isinstance(p, dict) else p}")
+                continue
+            con.execute(
+                """INSERT INTO blind_predictions(game_id,model,market,pick,win_prob,pred_margin,pred_total,
+                                                  confidence,reasoning,market_home_prob,created_at,home_won,settled_at)
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?,NULL,NULL)
+                   ON CONFLICT(game_id,model,market) DO UPDATE SET pick=excluded.pick, win_prob=excluded.win_prob,
+                     pred_margin=excluded.pred_margin, pred_total=excluded.pred_total, confidence=excluded.confidence,
+                     reasoning=excluded.reasoning, market_home_prob=excluded.market_home_prob,
+                     created_at=excluded.created_at, home_won=NULL, settled_at=NULL""",
+                (gid, model, "moneyline", home if p["home_win_prob"] >= 0.5 else away, p["home_win_prob"],
+                 (p.get("pred_home_score") or 0) - (p.get("pred_away_score") or 0),
+                 p.get("pred_total"), p.get("confidence"), p.get("reasoning"), mp, now),
+            )
+            n += 1
+        con.commit()
+        print(f"   [blind] {gid}: {n}/{len(preds)} blind predictions stored")
+        return n
+    except Exception as e:  # noqa: BLE001
+        print(f"   [blind] {gid} FAILED (live unaffected): {type(e).__name__}: {str(e)[:160]}")
+        return 0
 
 
 def notification_pass(con, hours_ahead, skip_models, dry_run, limit=None):
@@ -454,7 +524,8 @@ def main():
     skip_odds = os.environ.get("NBA_SKIP_ODDS") == "1"
     now = utcnow()
     print(f"NBA scheduler — {now:%Y-%m-%dT%H:%M:%SZ} (window {a.hours_ahead}h, "
-          f"models={'on' if ok_key else 'off'}, odds={'off' if skip_odds or not odds_key else 'on'})")
+          f"models={'on' if ok_key else 'off'}, odds={'off' if skip_odds or not odds_key else 'on'}, "
+          f"blind={'on' if ok_key and blind_run_enabled() else 'off'})")
     con = connect()
 
     # [1] schedule + results

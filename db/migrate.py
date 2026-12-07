@@ -2,7 +2,8 @@
 """ADDITIVE schema migration runner for nba-betting.
 
 Applies schema.sql (v1), db/schema_v2.sql (player/analysis layers) and
-db/schema_v3.sql (live-season scheduler), then ADDs any missing columns listed in
+db/schema_v3.sql (live-season scheduler; since 2026-12-06 also the blind_predictions
+experiment table), then ADDs any missing columns listed in
 ADD_COLUMNS. Never drops anything. Safe to run repeatedly (idempotent).
 
   python3 db/migrate.py

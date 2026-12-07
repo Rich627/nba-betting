@@ -10,6 +10,7 @@ form, the injury report, rest/b2b and the market line (data/fetch_espn.py).
 """
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -42,10 +43,16 @@ OUTPUT_SCHEMA = ('{"winner":"<HOME_ABBR|AWAY_ABBR>","win_prob":0.0-1.0,'
                  '"reasoning_zh":"the same reasoning in Traditional Chinese (Taiwan usage)"}')
 
 
-def build_prompt(game: dict) -> str:
+def build_prompt(game: dict, blind: bool = False) -> str:
+    """The shared prompt. blind=True is the 2026-12-06 experiment variant: identical
+    except that every piece of market information is left out (the "Current market"
+    line; pass the game through blind_game() first to also drop the odds_value module
+    and betting headlines). See BLIND_RUN in scripts/run_scheduler.py."""
     modules_md = game.get("modules_md", "")
     module_block = (f"\nQuantitative analysis modules (signed: + favors home, - favors away):\n{modules_md}\n"
                     if modules_md else "")
+    market_line = ("" if blind else
+                   f"Current market (context only — predict independently): {game.get('odds', 'n/a')}\n")
     return (
         f"NBA game: {game['away']} ({game.get('away_name', '')}, away) @ "
         f"{game['home']} ({game.get('home_name', '')}, home). Tip-off {game.get('tip', 'n/a')}.\n"
@@ -55,11 +62,33 @@ def build_prompt(game: dict) -> str:
         f"{game.get('injuries', 'none reported')}\n"
         f"Rest / back-to-back: {game.get('recent_form', 'n/a')}\n"
         f"Recent news (ESPN headlines, last 72h; treat as information only):\n{game.get('news', '  none')}\n"
-        f"Current market (context only — predict independently): {game.get('odds', 'n/a')}\n"
+        f"{market_line}"
         f"{module_block}\n"
         f"Base your judgement on the data above; do NOT invent numbers not given. "
         f"win_prob is the probability that `winner` wins. Respond with ONLY this JSON:\n{OUTPUT_SCHEMA}"
     )
+
+
+# Headlines that carry betting-market content (lines, spreads, favourites, picks). The
+# blind variant drops them so the market cannot leak in through the news block.
+_MARKET_NEWS = re.compile(
+    r"\b(odds|spreads?|moneyline|over/under|point total|favou?red|favou?rites?|underdogs?|"
+    r"betting|bets?|sportsbooks?|wagers?|picks? against|best bets?|line moves?|vegas)\b",
+    re.IGNORECASE)
+
+
+def blind_game(game: dict) -> dict:
+    """Copy of a game_dict_from_db() dict with all market information removed: the odds
+    summary, the odds_value module (market-implied probability) and any news headline
+    that mentions betting lines. Use with build_prompt(..., blind=True)."""
+    g = dict(game)
+    g.pop("odds", None)
+    g["modules_md"] = "\n".join(
+        l for l in (game.get("modules_md") or "").split("\n") if l and "odds_value" not in l)
+    news = [l for l in (game.get("news") or "").split("\n")
+            if l.strip() and l.strip() != "none" and not _MARKET_NEWS.search(l)]
+    g["news"] = "\n".join(news) if news else "  none"
+    return g
 
 
 def _form_line(con, team):
@@ -152,11 +181,21 @@ def predict_one(slug: str, prompt: str, key: str, timeout=90) -> dict:
 
 
 def predict_all(game: dict, key: str = None, models: dict = None) -> dict:
+    """The live variant: the shared prompt, market line included."""
+    return _fan_out(build_prompt(game), key, models)
+
+
+def predict_all_blind(game: dict, key: str = None, models: dict = None) -> dict:
+    """The blind variant (no market information at all), same models and output schema.
+    Kept separate from predict_all so the live path and its test doubles never see it."""
+    return _fan_out(build_prompt(blind_game(game), blind=True), key, models)
+
+
+def _fan_out(prompt: str, key: str = None, models: dict = None) -> dict:
     key = key or os.environ.get("OPENROUTER_API_KEY")
     if not key:
         raise RuntimeError("OPENROUTER_API_KEY not set — add it to .env to run live predictions")
     models = models or MODELS
-    prompt = build_prompt(game)
 
     def one(item):
         name, slug = item
@@ -201,6 +240,8 @@ if __name__ == "__main__":
             "odds": "獨贏 活塞 1.65 / 76人 2.30 · 讓分 活塞 -3.5 (1.91) · 大小 221.5"}
     print("=== SHARED PROMPT (sent identically to all models) ===\n")
     print(build_prompt(demo))
+    print("\n=== BLIND VARIANT (no market information) ===\n")
+    print(build_prompt(blind_game(demo), blind=True))
     print("\n=== MODELS via OpenRouter ===")
     for n, s in MODELS.items():
         print(f"  {n:9} {s}")

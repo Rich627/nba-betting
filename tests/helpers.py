@@ -1,7 +1,9 @@
 import contextlib
 import datetime
+import os
 import sqlite3
 import unittest
+from unittest.mock import patch
 
 from data.db import ensure_schema
 
@@ -10,6 +12,9 @@ class DatabaseTest(unittest.TestCase):
     def setUp(self):
         self.contexts = contextlib.ExitStack()
         self.addCleanup(self.contexts.close)
+        # The blind (no-market) experiment is off in tests unless a test turns it on and
+        # mocks models.predict.predict_all_blind: a real .env key must never be spent here.
+        self.contexts.enter_context(patch.dict(os.environ, {"NBA_BLIND_RUN": "0"}))
         self.con = sqlite3.connect(":memory:")
         self.con.row_factory = sqlite3.Row
         ensure_schema(self.con)

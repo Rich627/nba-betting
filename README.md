@@ -58,7 +58,8 @@ engine/    edge.py         consensus + EV; moneyline only on the models' side, p
                            = average of model consensus and vig-free market, EV +5%..+15%
                            (above = model error, whole game skipped), 66% agreement;
                            spread needs a 3-pt buffer (not on the moneyline side), total 6
-           settle.py       real-price grading, z-gated model weights, wallet history
+           settle.py       real-price grading, Brier-gated model weights, wallet history,
+                           blind-experiment outcomes
 scripts/   run_scheduler.py  the loop; cron-nba.sh wrapper; deploy_site.sh
 pipeline/  build_site_json.py -> docs/data/site.json
 docs/      static site (GitHub Pages, source = main /docs)
@@ -109,10 +110,19 @@ credits, a weekend ~12 (~250-300/month). OpenRouter: 7 calls per game, measured 
 per game on 2026-11-05 (opus-5.5 / gpt-5.6 reasoning tokens), ~12 games/day in season,
 so roughly $30/month.
 
+**Blind experiment (2026-12-06, default on): doubles the OpenRouter calls** (~$0.17/game,
+~$60/month). Every live model run also runs the same 7 models on the prompt minus all
+market information; results go to `blind_predictions` only (never the consensus, recs,
+wallets, messages or site). `python3 scripts/compare_blind.py` compares blind consensus,
+live consensus and the vig-free market by Brier. Turn it off with `NBA_BLIND_RUN=0`
+(e.g. `export NBA_BLIND_RUN=0` in the cron wrapper or `.env`) after 2-3 weeks.
+
 ## Known limitations
 
 - Spread/total recommendations have no probability behind them, only a buffer vs the
   consensus number; moneyline is the only market with a real EV.
-- Model weights stay uniform until a model's hit rate is significant (>=30 bets, z>=2).
+- Model weights stay uniform unless a model's per-game Brier differs significantly from the
+  cross-model mean (paired t, >=100 common settled games, |t|>=1.96); then 1-0.1t, capped
+  to [0.5, 1.5]. Wallet P&L and hit rate no longer set weights (2026-12-06).
 - Closing-line value (`recommendations.close_odds`) has a column but no capture job yet.
 - Analysis modules (player-level) only contribute when stats.nba.com is reachable.
