@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:40:36-07:00",
+ "generated_at": "2026-12-07T16:36:41-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -366,23 +366,23 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T22:31:30Z",
-    "ml_home": 1.74,
-    "ml_away": 2.15,
-    "spread_line": -2.5,
-    "spread_home_odds": 1.9,
-    "spread_away_odds": 1.93
+    "fetched_at": "2026-12-07T23:35:03Z",
+    "ml_home": 1.62,
+    "ml_away": 2.38,
+    "spread_line": -3.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.95
    },
    "consensus": {
-    "home_win_prob": 0.442,
-    "pred_margin": -2.8,
-    "pred_total": 228.8,
+    "home_win_prob": 0.452,
+    "pred_margin": -2.5,
+    "pred_total": 228.5,
     "agreement": 0.83,
     "n_models": 6,
     "fav": "MIA",
     "fav_zh": "熱火",
     "fav_en": "Heat",
-    "fav_prob": 0.558
+    "fav_prob": 0.548
    },
    "models": [
     {
@@ -392,11 +392,11 @@
      "pick_en": "Heat",
      "home_win_prob": 0.44,
      "pred_margin": -3.0,
-     "pred_total": 231.0,
+     "pred_total": 227.0,
      "confidence": "med",
-     "reasoning": "Miami's stronger recent form and substantial last-10 efficiency advantage narrowly outweigh Indiana's home court and rest edge. Giannis Antetokounmpo's doubtful status keeps the forecast close and confidence moderate.",
-     "reasoning_zh": "邁阿密近期戰績更佳，且近10場攻守效率對位明顯占優，足以小幅抵銷印第安納的主場與多一天休息優勢。Giannis Antetokounmpo 被列為出賽成疑，使熱火的優勢縮小，因此信心僅為中等。",
-     "odds": 2.15,
+     "reasoning": "Miami's superior recent efficiency, road record, and overall point differential support a narrow upset despite Giannis Antetokounmpo being out. Indiana's extra rest and home court keep the projection close.",
+     "reasoning_zh": "儘管 Giannis Antetokounmpo 缺陣，邁阿密近期效率、客場戰績與整體得失分差仍較出色，因此看好其小幅爆冷。印第安納多一天休息且擁有主場優勢，預計比賽會相當接近。",
+     "odds": 2.38,
      "result": null,
      "pnl": null
     },
@@ -405,13 +405,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.55,
+     "home_win_prob": 0.58,
      "pred_margin": 4.0,
-     "pred_total": 226.0,
+     "pred_total": 228.0,
      "confidence": "med",
-     "reasoning": "Although Miami has been in stellar form with a 9-1 record in their last 10 games, the doubtful status of Giannis Antetokounmpo is a massive blow to their lineup. Indiana is well-rested with five days off and will look to capitalize on the Heat's missing superstar to secure a home victory. The betting market heavily respects Giannis's absence, making the Pacers the favorites despite their inferior season record.",
-     "reasoning_zh": "儘管熱火近10場取得9勝1負的極佳狀態，但當家球星字母哥（Giannis Antetokounmpo）上陣成疑，對球隊攻防兩端都是巨大打擊。溜馬擁有5天的充分休息與主場優勢，勢必會把握熱火缺少核心的機會全力搶勝。博彩市場的讓分盤也反映了字母哥缺陣的嚴重性，因此看好溜馬能在主場勝出。",
-     "odds": 1.74,
+     "reasoning": "Although the Heat have been in excellent form, the absence of Giannis Antetokounmpo is a massive blow to their lineup. The Pacers are well-rested, playing at home, and the betting market strongly favors them to capitalize on Miami's missing superstar.",
+     "reasoning_zh": "儘管熱火近況極佳（近10場9勝1敗），但阿德托昆博（Giannis Antetokounmpo）的缺陣對球隊戰力造成巨大打擊。溜馬獲得充分休息且擁有主場優勢，加上博彩市場也看好他們能把握熱火缺少頭號球星的機會拿下勝利。",
+     "odds": 1.62,
      "result": null,
      "pnl": null
     },
@@ -450,13 +450,13 @@
      "pick": "MIA",
      "pick_zh": "熱火",
      "pick_en": "Heat",
-     "home_win_prob": 0.4,
-     "pred_margin": -5.0,
+     "home_win_prob": 0.43,
+     "pred_margin": -3.0,
      "pred_total": 231.0,
      "confidence": "med",
-     "reasoning": "Miami’s record, win streak, and last-10 offensive and defensive edge outweigh Indiana’s home court, especially with the Pacers only 3-6 at home and shorter on available rotation minutes. Both teams are well rested and Giannis is questionable, so the margin should be modest rather than a blowout.",
-     "reasoning_zh": "熱火戰績、連勝與近十場攻防效率明顯優於溜馬，而溜馬主場僅3勝6敗、可用輪替分鐘也較少，主場優勢不足以翻轉。雙方休息都充足，且字母哥出賽成疑，因此預期只是小分差客勝，而非大勝。",
-     "odds": 2.1,
+     "reasoning": "Miami's last-10 efficiency edge and 9-1 form outweigh Indiana's slight rest and home-court edge, especially with the Pacers just 3-6 at home. Giannis being out is a major loss, but Indiana is also down about 33 rotation minutes of low- or negative-impact players, and the availability-weighted talent score still leans slightly to Miami, so this is a narrow road win rather than a blowout.",
+     "reasoning_zh": "熱火近十場效率優勢與 9 勝 1 敗的狀態，足以壓過溜馬有限的休息與主場優勢，且溜馬主場僅 3 勝 6 敗。字母哥缺陣是重大損失，但溜馬同樣少了約 33 分鐘、影響偏低甚至為負的輪替，考量出賽後的天賦評分仍略偏熱火，因此這是一場小幅客場勝，而非大勝。",
+     "odds": 2.38,
      "result": null,
      "pnl": null
     },
@@ -469,9 +469,9 @@
      "pred_margin": -3.0,
      "pred_total": 227.0,
      "confidence": "low",
-     "reasoning": "All three quantitative modules favor Miami, driven by a stark form gap (9-1 L10, +6.2 net rating vs Indiana's 4-6 and -2.1) and a -8.3 per-100 matchup edge, while Indiana's 3-6 home record offers little home-court support. The main caveat is Giannis Antetokounmpo listed as doubtful (32 mpg, team-best z +2.22), which keeps this a close, low-confidence call against a market that leans Indiana.",
-     "reasoning_zh": "三項量化模組均偏向熱火：近10戰9勝1敗、每百回合淨勝分遠優於溜馬（對位差距約-8.3），且溜馬主場僅3勝6敗、季內淨勝分-2.7，主場優勢有限。最大變數是熱火的字母哥（Giannis Antetokounmpo）列為出賽成疑（場均32分鐘、全隊最強），因此這是一場差距很小的低信心預測，我小幅看好熱火客場取勝。",
-     "odds": 2.15,
+     "reasoning": "Miami's dominant recent form (9-1 L10, +8.3 net per-100 matchup edge) largely survives the Giannis loss because Indiana's own injuries are to below-average rotation players and availability-weighted talent is nearly even, while Indiana's 3-6 home record mutes its home edge. Expect a tight game with Miami narrowly ahead, though the Giannis absence keeps this close to a coin flip.",
+     "reasoning_zh": "熱火近況火熱（近10場9勝1敗、每百回合淨效率差+8.3），即使字母哥（Giannis Antetokounmpo）缺陣，溜馬傷停的傑克森與薛帕德皆為低於平均的替補球員、影響有限，且雙方可用戰力評分幾乎持平；加上溜馬主場僅3勝6敗、熱火客場6勝4敗，主場優勢被削弱。預期比數膠著，熱火小勝，但字母哥缺陣使勝負接近五五波。",
+     "odds": 2.38,
      "result": null,
      "pnl": null
     }
@@ -482,11 +482,11 @@
      "pick": "away",
      "label": "獨贏 熱火",
      "label_en": "Heat ML",
-     "odds": 2.15,
+     "odds": 2.38,
      "line": null,
-     "edge": 0.071,
+     "edge": 0.104,
      "confidence": "med",
-     "why": "模型 away 勝率 55%、市場 45% → 採 50% vs 賠率 2.15 → EV +7%",
+     "why": "模型 away 勝率 52%、市場 40% → 採 46% vs 賠率 2.38 → EV +10%",
      "result": null,
      "pnl": null
     }
@@ -511,10 +511,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T22:31:30Z",
-    "ml_home": 1.4,
-    "ml_away": 3.08,
-    "spread_line": -6.5,
+    "fetched_at": "2026-12-07T23:35:03Z",
+    "ml_home": 1.43,
+    "ml_away": 2.9,
+    "spread_line": -6.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -642,12 +642,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T22:31:30Z",
-    "ml_home": 1.68,
-    "ml_away": 2.28,
-    "spread_line": -3.0,
-    "spread_home_odds": 1.92,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-07T23:35:03Z",
+    "ml_home": 1.8,
+    "ml_away": 2.06,
+    "spread_line": -1.5,
+    "spread_home_odds": 1.88,
+    "spread_away_odds": 1.95
    },
    "consensus": {
     "home_win_prob": 0.58,
@@ -788,12 +788,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T22:31:30Z",
-    "ml_home": 2.3,
-    "ml_away": 1.67,
-    "spread_line": 3.5,
-    "spread_home_odds": 1.86,
-    "spread_away_odds": 1.95
+    "fetched_at": "2026-12-07T23:35:03Z",
+    "ml_home": 2.22,
+    "ml_away": 1.69,
+    "spread_line": 2.5,
+    "spread_home_odds": 1.94,
+    "spread_away_odds": 1.89
    },
    "consensus": {
     "home_win_prob": 0.428,
@@ -919,12 +919,12 @@
    "away_score": null,
    "odds": {
     "n_books": 8,
-    "fetched_at": "2026-12-07T22:31:30Z",
-    "ml_home": 2.4,
-    "ml_away": 1.59,
-    "spread_line": 3.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-07T23:35:03Z",
+    "ml_home": 2.5,
+    "ml_away": 1.56,
+    "spread_line": 4.5,
+    "spread_home_odds": 1.87,
+    "spread_away_odds": 1.95
    },
    "consensus": null,
    "models": [],
@@ -949,10 +949,10 @@
    "away_score": null,
    "odds": {
     "n_books": 8,
-    "fetched_at": "2026-12-07T22:31:30Z",
-    "ml_home": 3.45,
-    "ml_away": 1.33,
-    "spread_line": 7.5,
+    "fetched_at": "2026-12-07T23:35:03Z",
+    "ml_home": 3.75,
+    "ml_away": 1.28,
+    "spread_line": 8.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
