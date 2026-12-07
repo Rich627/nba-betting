@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T13:00:05-07:00",
+ "generated_at": "2026-12-07T15:09:45-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,8 +13,8 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 217,
-  "n_recs": 44,
+  "n_predicted_games": 221,
+  "n_recs": 45,
   "recs_won": 21,
   "recs_graded": 44,
   "recs_pnl": -298.0
@@ -366,16 +366,101 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T15:00:05Z",
-    "ml_home": 1.83,
-    "ml_away": 2.0,
-    "spread_line": -1.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.88
+    "fetched_at": "2026-12-07T22:00:05Z",
+    "ml_home": 1.77,
+    "ml_away": 2.1,
+    "spread_line": -2.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.93
    },
-   "consensus": null,
-   "models": [],
-   "recs": [],
+   "consensus": {
+    "home_win_prob": 0.395,
+    "pred_margin": -5.2,
+    "pred_total": 230.8,
+    "agreement": 1.0,
+    "n_models": 4,
+    "fav": "MIA",
+    "fav_zh": "熱火",
+    "fav_en": "Heat",
+    "fav_prob": 0.605
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "MIA",
+     "pick_zh": "熱火",
+     "pick_en": "Heat",
+     "home_win_prob": 0.38,
+     "pred_margin": -6.0,
+     "pred_total": 232.0,
+     "confidence": "med",
+     "reasoning": "Miami's superior recent offense, road record, and matchup indicators outweigh Indiana's home court and one-day rest edge. The pick remains medium confidence because Giannis Antetokounmpo is questionable and the market favors Indiana.",
+     "reasoning_zh": "邁阿密近期進攻表現、客場戰績與對位指標均較優，足以抵銷印第安納的主場及多休一天優勢。不過 Giannis Antetokounmpo 出賽成疑，且市場較看好溜馬，因此信心僅為中等。",
+     "odds": 2.1,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "MIA",
+     "pick_zh": "熱火",
+     "pick_en": "Heat",
+     "home_win_prob": 0.46,
+     "pred_margin": -4.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "Despite the market slightly favoring the Pacers at home, the Heat have been in dominant form, winning 9 of their last 10 games. Even with Giannis Antetokounmpo questionable, Miami's offensive efficiency and depth give them a clear edge over an Indiana team struggling with a negative point differential.",
+     "reasoning_zh": "儘管市場略微看好主場作戰的溜馬，但熱火近況極佳，過去10場比賽贏下9場。即使字母哥出戰成疑，邁阿密出色的進攻效率和陣容深度，仍讓他們在面對淨勝分為負的印第安納時佔據明顯優勢。",
+     "odds": 2.1,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "MIA",
+     "pick_zh": "熱火",
+     "pick_en": "Heat",
+     "home_win_prob": 0.34,
+     "pred_margin": -6.0,
+     "pred_total": 232.0,
+     "confidence": "med",
+     "reasoning": "Miami's elite last-10 form and significantly better efficiency metrics outweigh Indiana's home-court rest advantage, pointing to a Heat victory despite the market line. The Pacers' weaker home record and heavier injury losses further solidify Miami's objective edge.",
+     "reasoning_zh": "熱火近十場的頂尖狀態與明顯更優的效率數據，勝過溜馬的主場休息優勢，預示熱火能在盤口不利的客場取勝；溜馬主場戰績較差且傷兵損失更嚴重，進一步鞏固熱火的客觀優勢。",
+     "odds": 2.1,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "MIA",
+     "pick_zh": "熱火",
+     "pick_en": "Heat",
+     "home_win_prob": 0.4,
+     "pred_margin": -5.0,
+     "pred_total": 231.0,
+     "confidence": "med",
+     "reasoning": "Miami’s record, win streak, and last-10 offensive and defensive edge outweigh Indiana’s home court, especially with the Pacers only 3-6 at home and shorter on available rotation minutes. Both teams are well rested and Giannis is questionable, so the margin should be modest rather than a blowout.",
+     "reasoning_zh": "熱火戰績、連勝與近十場攻防效率明顯優於溜馬，而溜馬主場僅3勝6敗、可用輪替分鐘也較少，主場優勢不足以翻轉。雙方休息都充足，且字母哥出賽成疑，因此預期只是小分差客勝，而非大勝。",
+     "odds": 2.1,
+     "result": null,
+     "pnl": null
+    }
+   ],
+   "recs": [
+    {
+     "market": "moneyline",
+     "pick": "away",
+     "label": "獨贏 熱火",
+     "label_en": "Heat ML",
+     "odds": 2.1,
+     "line": null,
+     "edge": 0.115,
+     "confidence": "high",
+     "why": "模型 away 勝率 60%、市場 46% → 採 53% vs 賠率 2.10 → EV +12%",
+     "result": null,
+     "pnl": null
+    }
+   ],
    "hits": null
   },
   {
@@ -396,15 +481,41 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T15:00:05Z",
-    "ml_home": 1.42,
-    "ml_away": 3.0,
-    "spread_line": -6.0,
+    "fetched_at": "2026-12-07T22:00:05Z",
+    "ml_home": 1.4,
+    "ml_away": 3.1,
+    "spread_line": -6.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.66,
+    "pred_margin": 6.0,
+    "pred_total": 218.0,
+    "agreement": 1.0,
+    "n_models": 1,
+    "fav": "TOR",
+    "fav_zh": "暴龍",
+    "fav_en": "Raptors",
+    "fav_prob": 0.66
+   },
+   "models": [
+    {
+     "name": "DeepSeek",
+     "pick": "TOR",
+     "pick_zh": "暴龍",
+     "pick_en": "Raptors",
+     "home_win_prob": 0.66,
+     "pred_margin": 6.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "Toronto is favored at home because Charlotte has struggled badly on the road and offensively, while the Raptors hold lineup and player-ability edges. Injury concerns for Toronto prevent a larger margin.",
+     "reasoning_zh": "多倫多在主場佔優，因為夏洛特客場戰績極差且進攻效率低，暴龍在陣容節奏與球員能力上略勝一籌。但暴龍的傷病問題使勝分不會太大。",
+     "odds": 1.4,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -426,15 +537,41 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T15:00:05Z",
-    "ml_home": 1.62,
-    "ml_away": 2.38,
-    "spread_line": -3.5,
-    "spread_home_odds": 1.91,
+    "fetched_at": "2026-12-07T22:00:05Z",
+    "ml_home": 1.68,
+    "ml_away": 2.25,
+    "spread_line": -3.0,
+    "spread_home_odds": 1.92,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.57,
+    "pred_margin": 3.0,
+    "pred_total": 225.0,
+    "agreement": 1.0,
+    "n_models": 1,
+    "fav": "CHI",
+    "fav_zh": "公牛",
+    "fav_en": "Bulls",
+    "fav_prob": 0.57
+   },
+   "models": [
+    {
+     "name": "GLM",
+     "pick": "CHI",
+     "pick_zh": "公牛",
+     "pick_en": "Bulls",
+     "home_win_prob": 0.57,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Chicago's better recent form (6-4, +8.2 per-100 matchup edge) and home court outweigh Brooklyn's slight rest and lighter injury load, but the Bulls missing 61 mpg (Wilson, Powell) against a Nets team that plays better on the road (5-8) keeps this close, so I project a narrow CHI win around 3 points.",
+     "reasoning_zh": "公牛近期戰績較佳(近10場6勝4敗,每100回合對位淨勝+8.2)加上主場優勢,足以壓過籃網些微的休息與傷兵優勢;但公牛缺陣61分鐘(Wilson、Powell),而籃網客場戰績不差(5勝8敗),比數將十分接近,預估公牛小勝約3分。",
+     "odds": 1.68,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -456,15 +593,86 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T15:00:05Z",
-    "ml_home": 2.25,
-    "ml_away": 1.67,
-    "spread_line": 3.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-07T22:00:05Z",
+    "ml_home": 2.3,
+    "ml_away": 1.66,
+    "spread_line": 3.5,
+    "spread_home_odds": 1.87,
+    "spread_away_odds": 1.95
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.42,
+    "pred_margin": -4.0,
+    "pred_total": 227.0,
+    "agreement": 1.0,
+    "n_models": 4,
+    "fav": "GSW",
+    "fav_zh": "勇士",
+    "fav_en": "Warriors",
+    "fav_prob": 0.58
+   },
+   "models": [
+    {
+     "name": "Gemini",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.38,
+     "pred_margin": -6.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Stephen Curry is expected to return for the Warriors, which should immediately revitalize their offense and help snap their road skid. The Pelicans have struggled defensively all season, allowing over 120 points per game, making them vulnerable to a healthy Golden State lineup. Despite GSW's poor road record, their underlying metrics are much stronger than New Orleans'.",
+     "reasoning_zh": "柯瑞（Stephen Curry）預計將在此役迎來復出，這將大幅提升勇士的進攻火力並幫助他們終結客場連敗。鵜鶘本季防守表現糟糕，場均失分超過120分，面對陣容趨於完整的勇士將顯得十分脆弱。儘管勇士客場戰績不佳，但他們整體的攻防數據仍明顯優於紐奧良。",
+     "odds": 1.66,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.46,
+     "pred_margin": -2.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "Curry's return and New Orleans' porous defense give the Warriors a narrow edge in a tightly contested matchup, despite Golden State's ongoing six-game road losing streak.",
+     "reasoning_zh": "柯瑞歸隊加上鵜鶘薄弱的防守，讓勇士在這場勢均力敵的比賽中佔有微弱優勢，儘管勇士正經歷客場六連敗。",
+     "odds": 1.66,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.42,
+     "pred_margin": -4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Golden State's better record and point differential, plus Curry's expected return, outweigh New Orleans' home court and the Warriors' poor road mark. The edge is modest because Curry is still questionable, Butler and other rotation pieces are out, and Golden State has lost six straight on the road.",
+     "reasoning_zh": "勇士整體戰績與淨勝分明顯優於鵜鶘，加上柯瑞預計結束九場缺席後復出，應足以抵銷主場優勢與客場低迷。不過柯瑞仍屬出賽成疑，Butler等人續缺，且勇士客場六連敗，因此只以中等信心看好勇士小勝。",
+     "odds": 1.66,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.42,
+     "pred_margin": -4.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "GSW holds a meaningful overall rating edge (-0.9 vs -6.6 net diff) and Curry's expected return Monday should lift an offense that has struggled without him, while NOP's missing players are low-impact role guys. However, GSW's 2-8 road record and 6-game road skid, plus NOP's slight edges in the pace and player-ability modules, keep this close — a narrow GSW win around 3-4 points.",
+     "reasoning_zh": "勇士整體淨勝分明顯優於鵜鶘（-0.9 對 -6.6），且根據 ESPN 消息柯瑞預計在缺席九場後於週一復出，將提升勇士進攻火力；鵜鶘傷停的僅是影響有限的角色球員。不過勇士客場戰績 2 勝 8 敗、正處客場六連敗，加上鵜鶘在節奏與球員能力模組略佔優勢，比數將十分接近——預期勇士以約 3 至 4 分小勝。",
+     "odds": 1.66,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -486,12 +694,12 @@
    "away_score": null,
    "odds": {
     "n_books": 8,
-    "fetched_at": "2026-12-07T15:00:05Z",
+    "fetched_at": "2026-12-07T22:00:05Z",
     "ml_home": 2.4,
     "ml_away": 1.6,
     "spread_line": 3.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.88
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -516,12 +724,12 @@
    "away_score": null,
    "odds": {
     "n_books": 8,
-    "fetched_at": "2026-12-07T15:00:05Z",
-    "ml_home": 3.52,
-    "ml_away": 1.31,
+    "fetched_at": "2026-12-07T22:00:05Z",
+    "ml_home": 3.4,
+    "ml_away": 1.32,
     "spread_line": 7.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "spread_home_odds": 1.94,
+    "spread_away_odds": 1.88
    },
    "consensus": null,
    "models": [],
