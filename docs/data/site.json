@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:13:51-07:00",
+ "generated_at": "2026-12-07T19:00:05-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -359,7 +359,7 @@
   {
    "game_id": "2026-12-07_MIA@IND",
    "game_date": "2026-12-07",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-08T00:00:00Z",
    "tw": "12/7(一) 17:00",
    "home": "IND",
@@ -370,8 +370,8 @@
    "away_name": "Miami Heat",
    "home_en": "Pacers",
    "away_en": "Heat",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 113,
+   "away_score": 94,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-08T00:10:24Z",
@@ -504,7 +504,7 @@
   {
    "game_id": "2026-12-07_CHA@TOR",
    "game_date": "2026-12-07",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-08T00:30:00Z",
    "tw": "12/7(一) 17:30",
    "home": "TOR",
@@ -515,8 +515,8 @@
    "away_name": "Charlotte Hornets",
    "home_en": "Raptors",
    "away_en": "Hornets",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 61,
+   "away_score": 53,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-08T00:10:24Z",
@@ -650,7 +650,7 @@
   {
    "game_id": "2026-12-07_BKN@CHI",
    "game_date": "2026-12-07",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-08T01:00:00Z",
    "tw": "12/7(一) 18:00",
    "home": "CHI",
@@ -661,8 +661,8 @@
    "away_name": "Brooklyn Nets",
    "home_en": "Bulls",
    "away_en": "Nets",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 43,
+   "away_score": 63,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-08T00:10:24Z",
@@ -796,7 +796,7 @@
   {
    "game_id": "2026-12-07_GSW@NOP",
    "game_date": "2026-12-07",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-08T01:00:00Z",
    "tw": "12/7(一) 18:00",
    "home": "NOP",
@@ -807,8 +807,8 @@
    "away_name": "Golden State Warriors",
    "home_en": "Pelicans",
    "away_en": "Warriors",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 37,
+   "away_score": 39,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-08T00:10:24Z",
