@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:00:06-07:00",
+ "generated_at": "2026-12-07T17:05:41-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -374,11 +374,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T23:35:03Z",
+    "fetched_at": "2026-12-08T00:05:03Z",
     "ml_home": 1.62,
     "ml_away": 2.38,
     "spread_line": -3.5,
-    "spread_home_odds": 1.91,
+    "spread_home_odds": 1.87,
     "spread_away_odds": 1.95
    },
    "consensus": {
@@ -519,25 +519,40 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T23:35:03Z",
-    "ml_home": 1.43,
-    "ml_away": 2.9,
-    "spread_line": -6.0,
+    "fetched_at": "2026-12-08T00:05:03Z",
+    "ml_home": 1.45,
+    "ml_away": 2.85,
+    "spread_line": -5.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
    "consensus": {
-    "home_win_prob": 0.615,
-    "pred_margin": 5.5,
-    "pred_total": 213.5,
+    "home_win_prob": 0.619,
+    "pred_margin": 5.3,
+    "pred_total": 214.7,
     "agreement": 1.0,
-    "n_models": 6,
+    "n_models": 7,
     "fav": "TOR",
     "fav_zh": "暴龍",
     "fav_en": "Raptors",
-    "fav_prob": 0.615
+    "fav_prob": 0.619
    },
    "models": [
+    {
+     "name": "GPT",
+     "pick": "TOR",
+     "pick_zh": "暴龍",
+     "pick_en": "Raptors",
+     "home_win_prob": 0.67,
+     "pred_margin": 5.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "Toronto's home advantage, superior point differential, and favorable recent efficiency matchup outweigh its significant injury losses. Charlotte's poor road record and limited scoring make TOR the more likely winner, though the absences should keep the game competitive.",
+     "reasoning_zh": "多倫多的主場優勢、較佳得失分差，以及近期效率對戰優勢，足以抵銷嚴重的傷兵損失。夏洛特客場僅1勝8敗且進攻火力有限，因此暴龍較可能獲勝，但主力缺陣可能讓比賽維持接近。",
+     "odds": 1.45,
+     "result": null,
+     "pnl": null
+    },
     {
      "name": "Claude",
      "pick": "TOR",
@@ -558,13 +573,13 @@
      "pick": "TOR",
      "pick_zh": "暴龍",
      "pick_en": "Raptors",
-     "home_win_prob": 0.69,
-     "pred_margin": 8.0,
-     "pred_total": 214.0,
+     "home_win_prob": 0.65,
+     "pred_margin": 7.0,
+     "pred_total": 213.0,
      "confidence": "med",
-     "reasoning": "Despite Toronto missing Kawhi Leonard and likely RJ Barrett, Charlotte's abysmal 1-8 road record and poor offensive metrics make them hard to trust. The Raptors still hold a positive season point differential and possess enough remaining talent in Scottie Barnes and Immanuel Quickley to exploit the Hornets' porous defense, giving them the edge at home.",
-     "reasoning_zh": "儘管暴龍缺少雷納德（Kawhi Leonard）且巴瑞特（RJ Barrett）大概率缺陣，但黃蜂客場 1勝8敗 的慘淡戰績與極度低迷的進攻火力讓他們難以被看好。暴龍本季的淨勝分仍維持正值，且陣中還有巴恩斯（Scottie Barnes）與奎克利（Immanuel Quickley）等主力，足以撕裂黃蜂脆弱的防線，預期暴龍能在主場順利收下勝利。",
-     "odds": 1.4,
+     "reasoning": "Despite Toronto missing key wing players in RJ Barrett and Kawhi Leonard, Charlotte's abysmal 1-8 road record and league-worst offensive struggles make them hard to trust. The Raptors still hold a significant statistical edge in net rating and have capable playmakers in Scottie Barnes and Immanuel Quickley to secure the home victory.",
+     "reasoning_zh": "儘管暴龍缺少了 RJ Barrett 和 Kawhi Leonard 兩名關鍵側翼球員，但黃蜂慘澹的客場戰績（1勝8敗）以及貧弱的進攻火力讓他們難以被看好。暴龍在淨效率值上仍保有顯著優勢，且陣中還有 Scottie Barnes 與 Immanuel Quickley 等主力坐鎮，有望在主場拿下勝利。",
+     "odds": 1.45,
      "result": null,
      "pnl": null
     },
@@ -618,13 +633,13 @@
      "pick": "TOR",
      "pick_zh": "暴龍",
      "pick_en": "Raptors",
-     "home_win_prob": 0.55,
+     "home_win_prob": 0.56,
      "pred_margin": 4.0,
-     "pred_total": 208.0,
+     "pred_total": 214.0,
      "confidence": "low",
-     "reasoning": "Toronto's ~60 lost minutes from Kawhi Leonard and likely RJ Barrett erase most of their edge, but the remaining core (Barnes, Quickley), a +7.1 per-100 last-10 matchup advantage and home court still outclass a Charlotte team that is 1-8 on the road with a weak offense. Expect a narrow TOR win (~3 points), well below the market's -6.5 line.",
-     "reasoning_zh": "暴龍因 Kawhi Leonard 缺陣、RJ Barrett 大概率無法出賽，合計損失約 60 分鐘的主力戰力，優勢大幅縮水；但剩餘核心 Barnes 與 Quickley 仍在，加上近十場每百回合 +7.1 的對位優勢與主場之利，仍略勝客場 1 勝 8 敗、進攻效率偏弱的黃蜂。預期暴龍小勝約 3 分，遠低於市場開出的 -6.5 讓分。",
-     "odds": 1.4,
+     "reasoning": "Toronto stays a slim home favorite because Charlotte's road form (1-8) and -8.0 differential is worse than any shorthanded Toronto version, but losing ~69 minutes of Barrett/Leonard production trims the expected margin to roughly 3-4 points — well below the market's -5.5 line. The high-confidence injury signal (favoring CHA) and the moderate matchup/pace signal (favoring TOR) largely cancel, so this is a low-confidence lean to the Raptors, 109-105.",
+     "reasoning_zh": "暴龍雖然少了 Barrett 與 Kawhi（合計約 69 分鐘輪替戰力），優勢大減，但黃蜂客場 1 勝 8 敗、淨勝分 -8.0 更差，因此多倫多在主場仍是小幅看好；傷病因素把預估勝分從約 7 分壓縮到 3-4 分，明顯低於市場讓分的 5.5 分。高信度的傷病訊號（偏黃蜂）與中度的對位/節奏訊號（偏暴龍）大致抵銷，故以低信心度小看好暴龍，預估 109 比 105。",
+     "odds": 1.45,
      "result": null,
      "pnl": null
     }
@@ -650,9 +665,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T23:35:03Z",
+    "fetched_at": "2026-12-08T00:05:03Z",
     "ml_home": 1.8,
-    "ml_away": 2.06,
+    "ml_away": 2.07,
     "spread_line": -1.5,
     "spread_home_odds": 1.88,
     "spread_away_odds": 1.95
@@ -796,12 +811,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-07T23:35:03Z",
-    "ml_home": 2.22,
-    "ml_away": 1.69,
+    "fetched_at": "2026-12-08T00:05:03Z",
+    "ml_home": 2.2,
+    "ml_away": 1.71,
     "spread_line": 2.5,
-    "spread_home_odds": 1.94,
-    "spread_away_odds": 1.89
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.428,
@@ -926,13 +941,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-07T23:35:03Z",
-    "ml_home": 2.5,
+    "n_books": 9,
+    "fetched_at": "2026-12-08T00:05:03Z",
+    "ml_home": 2.55,
     "ml_away": 1.56,
     "spread_line": 4.5,
     "spread_home_odds": 1.87,
-    "spread_away_odds": 1.95
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -957,7 +972,7 @@
    "away_score": null,
    "odds": {
     "n_books": 8,
-    "fetched_at": "2026-12-07T23:35:03Z",
+    "fetched_at": "2026-12-08T00:05:03Z",
     "ml_home": 3.75,
     "ml_away": 1.28,
     "spread_line": 8.5,
