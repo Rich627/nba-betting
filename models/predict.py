@@ -171,12 +171,16 @@ def game_dict_from_db(game_id, con=None, injury_snapshot=None):
 # reserves the model's full max output; with 14 concurrent calls (live + blind) a
 # ~$16 balance returned HTTP 402 on 2026-12-07 even though credits remained.
 MAX_TOKENS = 6000
+# Reasoning-heavy cheap models need more room on the full game prompt (Kimi/GLM
+# returned empty or truncated JSON at 6000 on 2026-12-07); they are cheap, so the
+# larger reservation is small.
+MAX_TOKENS_BY_SLUG = {"moonshotai/kimi-k2.6": 24000, "z-ai/glm-5.3-prime": 24000}
 
 
 def predict_one(slug: str, prompt: str, key: str, timeout=90) -> dict:
     body = json.dumps({"model": slug, "messages": [
         {"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}],
-        "temperature": 0.4, "max_tokens": MAX_TOKENS,
+        "temperature": 0.4, "max_tokens": MAX_TOKENS_BY_SLUG.get(slug, MAX_TOKENS),
         "response_format": {"type": "json_object"}}).encode()
     req = urllib.request.Request(OPENROUTER_URL, data=body, headers={
         "Authorization": f"Bearer {key}", "Content-Type": "application/json",
