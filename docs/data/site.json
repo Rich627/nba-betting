@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:01:34-07:00",
+ "generated_at": "2026-12-08T19:00:04-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -367,7 +367,7 @@
   {
    "game_id": "2026-12-08_BOS@ATL",
    "game_date": "2026-12-08",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-09T00:00:00Z",
    "tw": "12/8(二) 17:00",
    "home": "ATL",
@@ -378,8 +378,8 @@
    "away_name": "Boston Celtics",
    "home_en": "Hawks",
    "away_en": "Celtics",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 83,
+   "away_score": 89,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-09T00:00:05Z",
