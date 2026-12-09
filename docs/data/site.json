@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:05:59-07:00",
+ "generated_at": "2026-12-08T23:45:08-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 216,
-   "wins": 147,
-   "pnl": -331.0
+   "bets": 218,
+   "wins": 149,
+   "pnl": -254.0
   },
   {
    "model": "Gemini",
-   "bets": 219,
-   "wins": 147,
-   "pnl": -478.0
+   "bets": 221,
+   "wins": 149,
+   "pnl": -401.0
   },
   {
    "model": "DeepSeek",
-   "bets": 219,
-   "wins": 146,
-   "pnl": -541.0
+   "bets": 221,
+   "wins": 148,
+   "pnl": -464.0
   },
   {
    "model": "Grok",
-   "bets": 219,
-   "wins": 145,
-   "pnl": -580.0
+   "bets": 221,
+   "wins": 147,
+   "pnl": -503.0
   },
   {
    "model": "GPT",
-   "bets": 220,
-   "wins": 147,
-   "pnl": -742.0
+   "bets": 222,
+   "wins": 149,
+   "pnl": -665.0
   },
   {
    "model": "Kimi",
-   "bets": 219,
-   "wins": 142,
-   "pnl": -978.0
+   "bets": 221,
+   "wins": 144,
+   "pnl": -901.0
   },
   {
    "model": "GLM",
-   "bets": 219,
-   "wins": 144,
-   "pnl": -981.0
+   "bets": 221,
+   "wins": 146,
+   "pnl": -904.0
   }
  ],
  "wallet_history": {
@@ -137,7 +137,7 @@
     -510.0,
     -347.0,
     -331.0,
-    -331.0
+    -254.0
    ],
    "DeepSeek": [
     61.0,
@@ -174,7 +174,7 @@
     -739.0,
     -663.0,
     -541.0,
-    -541.0
+    -464.0
    ],
    "GLM": [
     46.0,
@@ -211,7 +211,7 @@
     -973.0,
     -897.0,
     -981.0,
-    -981.0
+    -904.0
    ],
    "GPT": [
     61.0,
@@ -248,7 +248,7 @@
     -720.0,
     -658.0,
     -742.0,
-    -742.0
+    -665.0
    ],
    "Gemini": [
     61.0,
@@ -285,7 +285,7 @@
     -632.0,
     -556.0,
     -478.0,
-    -478.0
+    -401.0
    ],
    "Grok": [
     61.0,
@@ -322,7 +322,7 @@
     -678.0,
     -702.0,
     -580.0,
-    -580.0
+    -503.0
    ],
    "Kimi": [
     61.0,
@@ -359,161 +359,303 @@
     -861.0,
     -885.0,
     -978.0,
-    -978.0
+    -901.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-12-08_BOS@ATL",
-   "game_date": "2026-12-08",
-   "status": "live",
-   "commence_time": "2026-12-09T00:00:00Z",
-   "tw": "12/8(二) 17:00",
-   "home": "ATL",
-   "away": "BOS",
-   "home_zh": "老鷹",
-   "away_zh": "塞爾提克",
-   "home_name": "Atlanta Hawks",
-   "away_name": "Boston Celtics",
-   "home_en": "Hawks",
-   "away_en": "Celtics",
-   "home_score": 83,
-   "away_score": 93,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-09T00:00:05Z",
-    "ml_home": 2.68,
-    "ml_away": 1.5,
-    "spread_line": 5.0,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.91
-   },
-   "consensus": {
-    "home_win_prob": 0.359,
-    "pred_margin": -5.4,
-    "pred_total": 219.4,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "BOS",
-    "fav_zh": "塞爾提克",
-    "fav_en": "Celtics",
-    "fav_prob": 0.641
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.34,
-     "pred_margin": -6.0,
-     "pred_total": 218.0,
-     "confidence": "med",
-     "reasoning": "Boston's superior defense, stronger overall point differential, and major availability advantage outweigh Atlanta's home court, recent form, and extra rest. The Hawks should remain competitive, but their depleted rotation makes Boston the more likely winner.",
-     "reasoning_zh": "波士頓較出色的防守、整體得失分差，以及明顯的人員完整度優勢，足以抵銷亞特蘭大的主場、近期狀態與多一天休息。老鷹仍有機會維持競爭力，但輪替陣容受損使塞爾提克更可能獲勝。",
-     "odds": 1.51,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.4,
-     "pred_margin": -5.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "Boston's much stronger season point differential and fully healthy roster outweigh Atlanta's home court, especially with the Hawks missing two rotation guards. Atlanta's Jalen Johnson and Daniels keep it competitive, but Boston's defense should prevail by a modest margin.",
-     "reasoning_zh": "塞爾提克本季淨勝分明顯較佳且陣容完整，老鷹缺少McCollum與Dort兩名輪替後衛，主場優勢不足以彌補。老鷹靠Jalen Johnson與Daniels能保持競爭力，但塞爾提克的防守應能以小幅差距勝出。",
-     "odds": 1.51,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.32,
-     "pred_margin": -6.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "The Celtics boast a fully healthy roster and an elite defense that allows just 103 points per game, giving them a significant edge. Meanwhile, the Hawks are missing key rotation pieces in CJ McCollum and Luguentz Dort, which will severely limit their offensive depth and perimeter defense. With Jayson Tatum regaining his form, Boston should secure the win.",
-     "reasoning_zh": "塞爾提克擁有完全健康的陣容和場均僅失103分的頂級防守，這為他們帶來了顯著優勢。同時，老鷹缺少了麥凱倫（CJ McCollum）和多特（Luguentz Dort）等關鍵輪替球員，這將嚴重限制他們的進攻深度與外線防守。隨著塔圖姆（Jayson Tatum）找回狀態，波士頓應能順利贏下比賽。",
-     "odds": 1.51,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.32,
-     "pred_margin": -6.0,
-     "pred_total": 218.0,
-     "confidence": "med",
-     "reasoning": "Boston is favored by market and by the injury/rest module despite Atlanta being at home. The Celtics' no-injury status, stronger defense, and higher net differential outweigh Atlanta's home court and slightly better recent form.",
-     "reasoning_zh": "波士頓在讓分與傷兵/休息模組上佔優，即使亞特蘭大在主場且近況較佳，但塞爾提克沒有傷兵、防守較強且淨勝分較高，因此略佔上風。",
-     "odds": 1.51,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.41,
-     "pred_margin": -2.0,
-     "pred_total": 216.0,
-     "confidence": "med",
-     "reasoning": "Boston's defensive dominance and Atlanta's crippling injury losses to McCollum and Dort give the Celtics a clear edge, though the Hawks' superior recent momentum and home court keep the margin tight. Tatum's ongoing Achilles rehabilitation adds uncertainty to Boston's ceiling.",
-     "reasoning_zh": "塞爾提克憑藉頂尖防守與老鷹嚴重的傷兵缺陣（McCollum、Dort等）佔據上風，但老鷹近期狀態更佳且擁有主場優勢，使比分差距可能不大；Tatum阿基里斯腱尚在恢復期也為塞爾提克增添變數。",
-     "odds": 1.51,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.36,
-     "pred_margin": -6.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "Boston’s clearer efficiency edge and full roster outweigh Atlanta’s home court and better recent form. Missing McCollum, Dort and other rotation minutes is the highest-confidence factor and should cap the Hawks’ offense against an elite Celtics defense in this NBA Cup semifinal.",
-     "reasoning_zh": "塞爾提克的效率優勢與完整陣容，足以壓過老鷹的主場與較佳近況。麥科倫、多特等約62分鐘輪換缺陣是信心最高的因素，應會限制老鷹進攻，面對塞爾提克頂級防守難以完全追平。",
-     "odds": 1.51,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.36,
-     "pred_margin": -7.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "Boston's fully healthy roster against an Atlanta side missing roughly 62 minutes per game (McCollum, Dort, Newell) is the decisive edge, compounded by Boston's superior +8.3 net rating and a current 3-game win streak with Tatum regaining form. Atlanta's home court, extra day of rest, and better recent form (7-3) keep this competitive, but not enough to overcome the personnel gap, so Boston wins a moderately close NBA Cup semifinal.",
-     "reasoning_zh": "塞爾提克全員健康，對上少了約每場 62 分鐘輪值的老鷹（麥卡倫、多特、紐威爾缺陣），這是本場最關鍵的優勢，加上塞爾提克淨勝分 +8.3 明顯優於老鷹的 +3.4，且近期三連勝、塔圖姆狀態回穩。老鷹雖有主場優勢、多一天休息及近十場 7 勝 3 敗的佳績，仍不足以彌補戰力缺口，預期塞爾提克在 NBA 盃準決賽以些差距取勝。",
-     "odds": 1.51,
-     "result": null,
-     "pnl": null
-    }
-   ],
+   "game_id": "2026-12-10_NYK@CHA",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "tw": "12/10(四) 17:00",
+   "home": "CHA",
+   "away": "NYK",
+   "home_zh": "黃蜂",
+   "away_zh": "尼克",
+   "home_name": "Charlotte Hornets",
+   "away_name": "New York Knicks",
+   "home_en": "Hornets",
+   "away_en": "Knicks",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
    "recs": [],
    "hits": null
   },
   {
+   "game_id": "2026-12-10_CHI@ORL",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "tw": "12/10(四) 17:00",
+   "home": "ORL",
+   "away": "CHI",
+   "home_zh": "魔術",
+   "away_zh": "公牛",
+   "home_name": "Orlando Magic",
+   "away_name": "Chicago Bulls",
+   "home_en": "Magic",
+   "away_en": "Bulls",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_IND@WAS",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "tw": "12/10(四) 17:00",
+   "home": "WAS",
+   "away": "IND",
+   "home_zh": "巫師",
+   "away_zh": "溜馬",
+   "home_name": "Washington Wizards",
+   "away_name": "Indiana Pacers",
+   "home_en": "Wizards",
+   "away_en": "Pacers",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_DET@PHI",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "tw": "12/10(四) 17:00",
+   "home": "PHI",
+   "away": "DET",
+   "home_zh": "76人",
+   "away_zh": "活塞",
+   "home_name": "Philadelphia 76ers",
+   "away_name": "Detroit Pistons",
+   "home_en": "76ers",
+   "away_en": "Pistons",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_NOP@BKN",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T00:30:00Z",
+   "tw": "12/10(四) 17:30",
+   "home": "BKN",
+   "away": "NOP",
+   "home_zh": "籃網",
+   "away_zh": "鵜鶘",
+   "home_name": "Brooklyn Nets",
+   "away_name": "New Orleans Pelicans",
+   "home_en": "Nets",
+   "away_en": "Pelicans",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_CLE@MIA",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T00:30:00Z",
+   "tw": "12/10(四) 17:30",
+   "home": "MIA",
+   "away": "CLE",
+   "home_zh": "熱火",
+   "away_zh": "騎士",
+   "home_name": "Miami Heat",
+   "away_name": "Cleveland Cavaliers",
+   "home_en": "Heat",
+   "away_en": "Cavaliers",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_TOR@MIL",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T01:00:00Z",
+   "tw": "12/10(四) 18:00",
+   "home": "MIL",
+   "away": "TOR",
+   "home_zh": "公鹿",
+   "away_zh": "暴龍",
+   "home_name": "Milwaukee Bucks",
+   "away_name": "Toronto Raptors",
+   "home_en": "Bucks",
+   "away_en": "Raptors",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_POR@DAL",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T01:00:00Z",
+   "tw": "12/10(四) 18:00",
+   "home": "DAL",
+   "away": "POR",
+   "home_zh": "獨行俠",
+   "away_zh": "拓荒者",
+   "home_name": "Dallas Mavericks",
+   "away_name": "Portland Trail Blazers",
+   "home_en": "Mavericks",
+   "away_en": "Trail Blazers",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_OKC@PHX",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T02:00:00Z",
+   "tw": "12/10(四) 19:00",
+   "home": "PHX",
+   "away": "OKC",
+   "home_zh": "太陽",
+   "away_zh": "雷霆",
+   "home_name": "Phoenix Suns",
+   "away_name": "Oklahoma City Thunder",
+   "home_en": "Suns",
+   "away_en": "Thunder",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_DEN@GSW",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T03:00:00Z",
+   "tw": "12/10(四) 20:00",
+   "home": "GSW",
+   "away": "DEN",
+   "home_zh": "勇士",
+   "away_zh": "金塊",
+   "home_name": "Golden State Warriors",
+   "away_name": "Denver Nuggets",
+   "home_en": "Warriors",
+   "away_en": "Nuggets",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_UTA@LAL",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T03:00:00Z",
+   "tw": "12/10(四) 20:00",
+   "home": "LAL",
+   "away": "UTA",
+   "home_zh": "湖人",
+   "away_zh": "爵士",
+   "home_name": "Los Angeles Lakers",
+   "away_name": "Utah Jazz",
+   "home_en": "Lakers",
+   "away_en": "Jazz",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_MIN@SAC",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T03:00:00Z",
+   "tw": "12/10(四) 20:00",
+   "home": "SAC",
+   "away": "MIN",
+   "home_zh": "國王",
+   "away_zh": "灰狼",
+   "home_name": "Sacramento Kings",
+   "away_name": "Minnesota Timberwolves",
+   "home_en": "Kings",
+   "away_en": "Timberwolves",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-10_HOU@LAC",
+   "game_date": "2026-12-10",
+   "status": "scheduled",
+   "commence_time": "2026-12-11T03:30:00Z",
+   "tw": "12/10(四) 20:30",
+   "home": "LAC",
+   "away": "HOU",
+   "home_zh": "快艇",
+   "away_zh": "火箭",
+   "home_name": "Los Angeles Clippers",
+   "away_name": "Houston Rockets",
+   "home_en": "Clippers",
+   "away_en": "Rockets",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  }
+ ],
+ "results": [
+  {
    "game_id": "2026-12-08_SAS@MEM",
    "game_date": "2026-12-08",
-   "status": "scheduled",
+   "status": "final",
    "commence_time": "2026-12-09T02:30:00Z",
    "tw": "12/8(二) 19:30",
    "home": "MEM",
@@ -524,8 +666,8 @@
    "away_name": "San Antonio Spurs",
    "home_en": "Grizzlies",
    "away_en": "Spurs",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 91,
+   "away_score": 109,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-09T02:05:10Z",
@@ -559,8 +701,8 @@
      "reasoning": "San Antonio holds the stronger overall profile and has a major availability advantage, with Memphis missing several high-minute contributors including leading scorer Ty Jerome. Memphis' 5-5 home record provides limited evidence of a meaningful home-court edge against a Spurs team that is 9-2 on the road.",
      "reasoning_zh": "聖安東尼奧的整體表現較強，且在人員可用性上占有明顯優勢；曼菲斯缺少多名高上場時間球員，包括得分王 Ty Jerome。灰熊主場僅 5 勝 5 敗，面對客場 9 勝 2 敗的馬刺，主場優勢相當有限。",
      "odds": 1.26,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 26.0
     },
     {
      "name": "Claude",
@@ -574,8 +716,8 @@
      "reasoning": "Memphis is without its leading scorer Jerome plus Boozer and Grant, losing about 97 minutes of rotation play. A healthier San Antonio team led by Wembanyama holds the better net rating and the rest edge. Memphis has depth like Spencer and Coward, but the gap is likely about 8-10 points.",
      "reasoning_zh": "灰熊缺少頭號得分手Jerome，加上Boozer與Grant，合計流失約97分鐘輪替戰力。陣容較完整的馬刺有Wembanyama領軍，淨效率較佳，休息也略多一天。灰熊雖有Spencer、Coward等深度，但雙方差距預估約8至10分。",
      "odds": 1.26,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 26.0
     },
     {
      "name": "Gemini",
@@ -589,8 +731,8 @@
      "reasoning": "The Grizzlies are severely depleted, missing their leading scorer Ty Jerome along with key contributors Cameron Boozer and Jerami Grant. The Spurs enter this NBA Cup semifinal relatively healthy, boasting a dominant 9-2 road record and a superior +10.4 point differential. With Victor Wembanyama anchoring both ends of the floor, San Antonio has a clear advantage over the short-handed Memphis squad.",
      "reasoning_zh": "灰熊遭遇嚴重的傷兵潮，缺少了頭號得分手 Ty Jerome 以及主力輪替 Cameron Boozer 和 Jerami Grant。馬刺在這場 NBA 盃準決賽中陣容相對完整，且擁有強勢的 9 勝 2 敗客場戰績與高達 +10.4 的得失分差。在 Victor Wembanyama 坐鎮攻防兩端的情況下，陣容殘缺的曼菲斯很難與之抗衡，聖安東尼奧勝算極高。",
      "odds": 1.26,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 26.0
     },
     {
      "name": "DeepSeek",
@@ -604,8 +746,8 @@
      "reasoning": "San Antonio enters with a stronger record, better road form, and a significant rest and injury advantage. Memphis is missing key rotation players including its leading scorer, while the Spurs' lineup metrics and player ability scores favor them. The market also leans heavily toward San Antonio, and the data supports a comfortable Spurs win.",
      "reasoning_zh": "聖安東尼奧馬刺擁有更好的戰績、客場表現，以及明顯的休息與傷病優勢。曼菲斯灰熊缺少包含得分王在內的多名主力輪替，而馬刺的陣容數據與球員能力評分都佔上風。市場也大幅看好馬刺，數據支持馬刺輕鬆取勝。",
      "odds": 1.26,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 26.0
     },
     {
      "name": "Kimi",
@@ -619,8 +761,8 @@
      "reasoning": "The Grizzlies are severely shorthanded entering this semifinal, having lost nearly 100 minutes of key contributors including their leading scorer, while the healthier Spurs hold the conference's best record, a +10.4 differential, and decisive edges in rest and talent across all analytical modules, making a San Antonio victory the objective outcome.",
      "reasoning_zh": "灰熊隊在此場準決賽中陣容嚴重缺陣，流失近100分鐘的關鍵輪替與頭號得分手；反觀馬刺隊不僅陣容更完整，更握有西區最佳戰績、+10.4的淨勝分，以及休息天數與整體戰力上的全面優勢，客觀數據明確支持馬刺取勝。",
      "odds": 1.26,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 26.0
     },
     {
      "name": "Grok",
@@ -634,8 +776,8 @@
      "reasoning": "San Antonio is the West’s top seed with a strong road record, while Memphis is merely .500 at home and is missing its leading scorer plus about 97 minutes of rotation. Rest is a wash and every quantitative module points to the Spurs, so a high-single to low-double-digit away win is the objective read.",
      "reasoning_zh": "馬刺是西區第一、客場戰績出色，灰熊主場僅五成勝率，且缺少得分王傑洛姆與約97分鐘輪替戰力。休息天數大致持平，三項量化模組都偏向馬刺，客隊以高個位數至低兩位數分差取勝是較客觀的判斷。",
      "odds": 1.26,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 26.0
     },
     {
      "name": "GLM",
@@ -649,15 +791,159 @@
      "reasoning": "San Antonio enters as the West's best team (19-5, +10.4 differential, 9-2 on the road) while Memphis is missing roughly 97 minutes of rotation including leading scorer Ty Jerome and 31-minute-per-game Cameron Boozer. All three quantitative modules favor the Spurs, and Wembanyama's availability edge plus slightly fresher legs make SAS a clear favorite despite MEM's nominal home listing.",
      "reasoning_zh": "馬刺以西區第一戰績（19-5、淨勝分+10.4、客場9-2）出戰，而灰熊傷兵滿營，合計約97分鐘輪替缺口，包括頭號得分手Ty Jerome（場均21.9分）與場均31分鐘的Cameron Boozer。三項量化模組均看好馬刺，加上溫班亞瑪的球星優勢與更充足的休息，即使灰熊名義上為主場，馬刺仍是明顯的奪勝熱門。",
      "odds": 1.26,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 26.0
     }
    ],
    "recs": [],
-   "hits": null
-  }
- ],
- "results": [
+   "hits": "7/7"
+  },
+  {
+   "game_id": "2026-12-08_BOS@ATL",
+   "game_date": "2026-12-08",
+   "status": "final",
+   "commence_time": "2026-12-09T00:00:00Z",
+   "tw": "12/8(二) 17:00",
+   "home": "ATL",
+   "away": "BOS",
+   "home_zh": "老鷹",
+   "away_zh": "塞爾提克",
+   "home_name": "Atlanta Hawks",
+   "away_name": "Boston Celtics",
+   "home_en": "Hawks",
+   "away_en": "Celtics",
+   "home_score": 97,
+   "away_score": 111,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-09T00:00:05Z",
+    "ml_home": 2.68,
+    "ml_away": 1.5,
+    "spread_line": 5.0,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.91
+   },
+   "consensus": {
+    "home_win_prob": 0.359,
+    "pred_margin": -5.4,
+    "pred_total": 219.4,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "BOS",
+    "fav_zh": "塞爾提克",
+    "fav_en": "Celtics",
+    "fav_prob": 0.641
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.34,
+     "pred_margin": -6.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "Boston's superior defense, stronger overall point differential, and major availability advantage outweigh Atlanta's home court, recent form, and extra rest. The Hawks should remain competitive, but their depleted rotation makes Boston the more likely winner.",
+     "reasoning_zh": "波士頓較出色的防守、整體得失分差，以及明顯的人員完整度優勢，足以抵銷亞特蘭大的主場、近期狀態與多一天休息。老鷹仍有機會維持競爭力，但輪替陣容受損使塞爾提克更可能獲勝。",
+     "odds": 1.51,
+     "result": "WON",
+     "pnl": 51.0
+    },
+    {
+     "name": "Claude",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.4,
+     "pred_margin": -5.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Boston's much stronger season point differential and fully healthy roster outweigh Atlanta's home court, especially with the Hawks missing two rotation guards. Atlanta's Jalen Johnson and Daniels keep it competitive, but Boston's defense should prevail by a modest margin.",
+     "reasoning_zh": "塞爾提克本季淨勝分明顯較佳且陣容完整，老鷹缺少McCollum與Dort兩名輪替後衛，主場優勢不足以彌補。老鷹靠Jalen Johnson與Daniels能保持競爭力，但塞爾提克的防守應能以小幅差距勝出。",
+     "odds": 1.51,
+     "result": "WON",
+     "pnl": 51.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.32,
+     "pred_margin": -6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "The Celtics boast a fully healthy roster and an elite defense that allows just 103 points per game, giving them a significant edge. Meanwhile, the Hawks are missing key rotation pieces in CJ McCollum and Luguentz Dort, which will severely limit their offensive depth and perimeter defense. With Jayson Tatum regaining his form, Boston should secure the win.",
+     "reasoning_zh": "塞爾提克擁有完全健康的陣容和場均僅失103分的頂級防守，這為他們帶來了顯著優勢。同時，老鷹缺少了麥凱倫（CJ McCollum）和多特（Luguentz Dort）等關鍵輪替球員，這將嚴重限制他們的進攻深度與外線防守。隨著塔圖姆（Jayson Tatum）找回狀態，波士頓應能順利贏下比賽。",
+     "odds": 1.51,
+     "result": "WON",
+     "pnl": 51.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.32,
+     "pred_margin": -6.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "Boston is favored by market and by the injury/rest module despite Atlanta being at home. The Celtics' no-injury status, stronger defense, and higher net differential outweigh Atlanta's home court and slightly better recent form.",
+     "reasoning_zh": "波士頓在讓分與傷兵/休息模組上佔優，即使亞特蘭大在主場且近況較佳，但塞爾提克沒有傷兵、防守較強且淨勝分較高，因此略佔上風。",
+     "odds": 1.51,
+     "result": "WON",
+     "pnl": 51.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.41,
+     "pred_margin": -2.0,
+     "pred_total": 216.0,
+     "confidence": "med",
+     "reasoning": "Boston's defensive dominance and Atlanta's crippling injury losses to McCollum and Dort give the Celtics a clear edge, though the Hawks' superior recent momentum and home court keep the margin tight. Tatum's ongoing Achilles rehabilitation adds uncertainty to Boston's ceiling.",
+     "reasoning_zh": "塞爾提克憑藉頂尖防守與老鷹嚴重的傷兵缺陣（McCollum、Dort等）佔據上風，但老鷹近期狀態更佳且擁有主場優勢，使比分差距可能不大；Tatum阿基里斯腱尚在恢復期也為塞爾提克增添變數。",
+     "odds": 1.51,
+     "result": "WON",
+     "pnl": 51.0
+    },
+    {
+     "name": "Grok",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.36,
+     "pred_margin": -6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Boston’s clearer efficiency edge and full roster outweigh Atlanta’s home court and better recent form. Missing McCollum, Dort and other rotation minutes is the highest-confidence factor and should cap the Hawks’ offense against an elite Celtics defense in this NBA Cup semifinal.",
+     "reasoning_zh": "塞爾提克的效率優勢與完整陣容，足以壓過老鷹的主場與較佳近況。麥科倫、多特等約62分鐘輪換缺陣是信心最高的因素，應會限制老鷹進攻，面對塞爾提克頂級防守難以完全追平。",
+     "odds": 1.51,
+     "result": "WON",
+     "pnl": 51.0
+    },
+    {
+     "name": "GLM",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.36,
+     "pred_margin": -7.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Boston's fully healthy roster against an Atlanta side missing roughly 62 minutes per game (McCollum, Dort, Newell) is the decisive edge, compounded by Boston's superior +8.3 net rating and a current 3-game win streak with Tatum regaining form. Atlanta's home court, extra day of rest, and better recent form (7-3) keep this competitive, but not enough to overcome the personnel gap, so Boston wins a moderately close NBA Cup semifinal.",
+     "reasoning_zh": "塞爾提克全員健康，對上少了約每場 62 分鐘輪值的老鷹（麥卡倫、多特、紐威爾缺陣），這是本場最關鍵的優勢，加上塞爾提克淨勝分 +8.3 明顯優於老鷹的 +3.4，且近期三連勝、塔圖姆狀態回穩。老鷹雖有主場優勢、多一天休息及近十場 7 勝 3 敗的佳績，仍不足以彌補戰力缺口，預期塞爾提克在 NBA 盃準決賽以些差距取勝。",
+     "odds": 1.51,
+     "result": "WON",
+     "pnl": 51.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-07_BKN@CHI",
    "game_date": "2026-12-07",
