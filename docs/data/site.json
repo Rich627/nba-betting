@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:10:00-07:00",
+ "generated_at": "2026-12-10T16:36:39-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -390,8 +390,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 2.55,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 2.52,
     "ml_away": 1.56,
     "spread_line": 4.5,
     "spread_home_odds": 1.91,
@@ -536,7 +536,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
+    "fetched_at": "2026-12-10T23:35:03Z",
     "ml_home": 1.29,
     "ml_away": 3.8,
     "spread_line": -9.0,
@@ -696,23 +696,23 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 2.79,
-    "ml_away": 1.47,
-    "spread_line": 6.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 2.75,
+    "ml_away": 1.49,
+    "spread_line": 5.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89
    },
    "consensus": {
-    "home_win_prob": 0.346,
-    "pred_margin": -6.1,
-    "pred_total": 228.1,
+    "home_win_prob": 0.367,
+    "pred_margin": -5.3,
+    "pred_total": 227.9,
     "agreement": 1.0,
     "n_models": 7,
     "fav": "IND",
     "fav_zh": "溜馬",
     "fav_en": "Pacers",
-    "fav_prob": 0.654
+    "fav_prob": 0.633
    },
    "models": [
     {
@@ -720,13 +720,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.34,
-     "pred_margin": -6.0,
-     "pred_total": 228.0,
+     "home_win_prob": 0.36,
+     "pred_margin": -5.0,
+     "pred_total": 227.0,
      "confidence": "med",
-     "reasoning": "Indiana's superior point differential and projected matchup edge outweigh Washington's home court and one-day rest advantage. The Pacers' higher-powered offense should exploit a Wizards defense allowing 116.3 points per game.",
-     "reasoning_zh": "印第安納在得失分差與近期對戰效率上都占優，足以抵銷華盛頓的主場與多休一天優勢。溜馬火力較強，應能有效攻擊巫師場均失分116.3分的防守。",
-     "odds": 1.47,
+     "reasoning": "Indiana's superior recent efficiency, overall point differential, and current momentum outweigh Washington's home-court, rest, and injury-availability advantages. The Pacers' faster pace and stronger matchup profile support a moderate road win.",
+     "reasoning_zh": "印第安納近期攻守效率、整體得失分差與目前氣勢都較佳，足以抵銷華盛頓的主場、休息天數及傷兵出勤優勢。溜馬較快的比賽節奏與更有利的對戰數據，支持他們在客場以中等差距取勝。",
+     "odds": 1.49,
      "result": null,
      "pnl": null
     },
@@ -735,13 +735,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.36,
-     "pred_margin": -6.0,
-     "pred_total": 226.0,
+     "home_win_prob": 0.38,
+     "pred_margin": -5.0,
+     "pred_total": 227.0,
      "confidence": "med",
-     "reasoning": "Indiana's per-100 efficiency is clearly better than Washington's, and Haliburton is regaining form. Washington's depth is thinned by Champagnie's absence and Dybantsa's illness. Washington's slight rest edge and home court narrow the gap but don't overturn it.",
-     "reasoning_zh": "溜馬近期每百回合攻防效率明顯優於巫師，哈利伯頓狀態回升；巫師則因Champagnie缺陣、Dybantsa生病出戰成疑而陣容深度受損。巫師雖有些微休息與主場優勢，但不足以扭轉劣勢。",
-     "odds": 1.47,
+     "reasoning": "Indiana holds a clear efficiency edge over the last 10 games, and Haliburton's resurgence boosts their ceiling against a Washington team that is 3-7 at home. Washington's extra rest and Indiana's missing rotation guards narrow the gap, but the Pacers remain the more likely winner by around 4-6 points.",
+     "reasoning_zh": "溜馬近十場效率明顯佔優，哈利伯頓狀態回升，提高了球隊上限；巫師主場戰績僅3勝7敗。巫師休息較充足，溜馬也缺少輪換後衛，這些因素縮小了差距，但溜馬仍較有機會勝出，預估贏約4至6分。",
+     "odds": 1.49,
      "result": null,
      "pnl": null
     },
@@ -750,13 +750,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.32,
-     "pred_margin": -8.0,
-     "pred_total": 232.0,
+     "home_win_prob": 0.34,
+     "pred_margin": -7.0,
+     "pred_total": 231.0,
      "confidence": "med",
-     "reasoning": "The Pacers are riding a three-game winning streak and boast a significantly better offensive rhythm, highlighted by Tyrese Haliburton's recent explosive performances. The Wizards struggle defensively, especially at home, and the potential absence of AJ Dybantsa would leave them vulnerable against Indiana's high-paced attack.",
-     "reasoning_zh": "溜馬目前處於三連勝，且在哈利伯頓近期的爆發帶領下，進攻節奏顯著提升。巫師在主場的防守表現不佳，加上主力側翼 AJ Dybantsa 出戰成疑，這將使他們難以抵擋溜馬的高節奏攻勢。",
-     "odds": 1.47,
+     "reasoning": "The Pacers are riding a three-game winning streak and feature a significantly better offensive rating and point differential than the Wizards. Although Washington has a slight rest advantage and features Anthony Davis, their defense has been porous (118.1 DRTG over the last 10 games), which Tyrese Haliburton and Indiana's fast-paced offense should exploit.",
+     "reasoning_zh": "溜馬目前處於三連勝，且在進攻效率與淨勝分上明顯優於巫師。儘管華盛頓擁有微弱的休息優勢以及安東尼·戴維斯坐鎮，但他們近期的防守十分糟糕（近10場防守效率值高達118.1），這將讓哈利伯頓與溜馬的快節奏進攻有機可乘。",
+     "odds": 1.49,
      "result": null,
      "pnl": null
     },
@@ -765,13 +765,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.35,
-     "pred_margin": -6.0,
-     "pred_total": 228.0,
+     "home_win_prob": 0.37,
+     "pred_margin": -5.0,
+     "pred_total": 227.0,
      "confidence": "med",
-     "reasoning": "Indiana's lineup/pace and player-ability advantages outweigh Washington's slight rest edge; the Pacers should exploit a Wizards defense allowing 118.1 points per 100 possessions. Expect a competitive game with IND winning by about 5-7 points.",
-     "reasoning_zh": "印第安納在陣容節奏與球員能力上佔優，足以抵銷華盛頓的休息優勢；溜馬應能攻擊巫師每百回合失118.1分的防守。預期比數接近，但溜馬約贏5至7分。",
-     "odds": 1.47,
+     "reasoning": "Indiana's better point differential, recent form, and Haliburton/Siakam edge outweigh Washington's rest and home-court advantage. The Wizards' poor home record and defense make an upset less likely, though Anthony Davis should keep it close.",
+     "reasoning_zh": "印第安納的淨效率與近期三連勝狀態優於華盛頓，且哈利伯頓與西亞卡姆的球星優勢足以抵銷巫師的主場與休息優勢。巫師主場戰績不佳、防守偏弱，但戴維斯能讓比賽保持競爭力。",
+     "odds": 1.49,
      "result": null,
      "pnl": null
     },
@@ -780,13 +780,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.33,
-     "pred_margin": -5.0,
-     "pred_total": 229.0,
+     "home_win_prob": 0.38,
+     "pred_margin": -4.0,
+     "pred_total": 230.0,
      "confidence": "med",
-     "reasoning": "Indiana’s superior offensive and defensive efficiency, reflected in a +6.7 per-100 net rating advantage and a much better point differential, outweighs Washington’s extra day of rest and home court. The Pacers’ three-game winning streak and Haliburton’s elite recent play give them the clear edge against a Wizards team that has been one of the league’s worst defenses and is only 3-7 at home.",
-     "reasoning_zh": "溜馬的進攻與防守效率明顯優於巫師，每100次球權淨勝6.7分，且近期三連勝、Haliburton狀態火熱；巫師雖多休息一天且坐鎮主場，但本季主場僅3勝7敗、防守效率聯盟墊底，難以抵擋溜馬的節奏與火力。",
-     "odds": 1.47,
+     "reasoning": "Indiana's superior offensive efficiency, better point differential and current form outweigh Washington's home-court and rest advantages, but Haliburton's minutes restriction and Indiana's heavier injury minute load prevent a blowout.",
+     "reasoning_zh": "印第安納的進攻效率、淨勝分與近期狀態優於華盛頓的主場與休息優勢，但哈利伯頓的出場時間限制與溜馬較高的傷病缺陣分鐘數讓比賽不會一面倒。",
+     "odds": 1.49,
      "result": null,
      "pnl": null
     },
@@ -795,13 +795,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.37,
+     "home_win_prob": 0.36,
      "pred_margin": -6.0,
      "pred_total": 226.0,
      "confidence": "med",
-     "reasoning": "Indiana’s better point differential, three-game win streak, and a 6.7-per-100 matchup edge outweigh Washington’s slight rest advantage and similar injury-minute losses. Washington’s 3-7 home mark and weaker defense point to a Pacers road win by about six, with Dybantsa’s status the main swing factor.",
-     "reasoning_zh": "溜馬淨勝分較佳、正處三連勝，對位效率每百回合約優巫師 6.7 分，足以抵銷巫師休息略多與傷兵分鐘相近的小優勢。巫師主場僅 3-7、防守較弱，預期溜馬客場小勝約六分；Dybantsa 出賽成疑是主要變數。",
-     "odds": 1.47,
+     "reasoning": "Indiana is the better side on season point differential, recent form, and the efficiency matchup, and should score more against Washington’s weak defense. Washington’s home court, extra rest, and fewer missing minutes are real but smaller edges, and the Pacers’ absences are low-impact. Expect a moderate Indiana road win rather than a toss-up.",
+     "reasoning_zh": "溜馬在賽季淨勝分、近期狀態與攻防對位效率上都優於巫師，面對巫師偏弱的防守應能得到更多分數。巫師有主場、多一天休息與較少缺陣分鐘，但優勢幅度較小，且溜馬缺的是貢獻偏低的輪換。整體較合理的結果是溜馬客場小勝，而非五五波。",
+     "odds": 1.49,
      "result": null,
      "pnl": null
     },
@@ -810,13 +810,13 @@
      "pick": "IND",
      "pick_zh": "溜馬",
      "pick_en": "Pacers",
-     "home_win_prob": 0.35,
-     "pred_margin": -6.0,
-     "pred_total": 228.0,
+     "home_win_prob": 0.38,
+     "pred_margin": -5.0,
+     "pred_total": 227.0,
      "confidence": "med",
-     "reasoning": "Indiana's superior recent form (W3, -1.4 net vs -6.2), Haliburton's resurgence, and a favorable per-100 matchup (IND 114.0/113.8 vs WAS 111.6/118.1) outweigh Washington's rest and home-court edges. Washington's injury hits (Champagnie out, Dybantsa questionable at 34 mpg) remove positive contributors while Indiana's absences are low-impact, so the Pacers should win a moderately paced game by mid-single digits.",
-     "reasoning_zh": "溜馬近期狀態明顯較佳（三連勝、淨勝分-1.4 對 巫師-6.2），哈利伯頓手感回溫，且近10場每百回合對位（溜馬114.0/113.8 對 巫師111.6/118.1）有利印第安納。巫師雖多休一天並有主場優勢，但Champagnie報銷、Dybantsa（場均34分鐘）出賽成疑，傷的是正面貢獻球員；溜馬缺陣的多為低影響力替補，預期溜馬以中個位數差距帶走客場勝利。",
-     "odds": 1.47,
+     "reasoning": "Indiana's three-game surge with Haliburton heating up, combined with a last-10 efficiency matchup that nets roughly -6.7 per 100 for Washington, gives the Pacers the edge despite the Wizards' rest and injury advantages. Washington's poor home record (3-7) and trade-distraction risk keep this competitive, so a moderate IND edge around 62% with a ~5-point margin is the objective read.",
+     "reasoning_zh": "溜馬近期三連勝，Haliburton 剛砍下本季新高 33 分帶領球隊大勝熱火，且近十場效率對位（巫師防守效率 118.1 對溜馬進攻效率 114.0，淨值約 -6.7）明顯偏向溜馬。巫師雖有較多休息天數與較輕的傷兵影響，但主場戰績僅 3-7，加上 Anthony Davis 交易傳聞的干擾，客觀評估溜馬約以 62% 勝率、5 分左右差距取勝。",
+     "odds": 1.49,
      "result": null,
      "pnl": null
     }
@@ -842,11 +842,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 1.54,
-    "ml_away": 2.59,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 1.53,
+    "ml_away": 2.6,
     "spread_line": -4.5,
-    "spread_home_odds": 1.91,
+    "spread_home_odds": 1.93,
     "spread_away_odds": 1.91
    },
    "consensus": {
@@ -988,12 +988,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 1.93,
-    "ml_away": 1.9,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 2.0,
+    "ml_away": 1.83,
     "spread_line": 1.5,
-    "spread_home_odds": 1.85,
-    "spread_away_odds": 1.95
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.459,
@@ -1134,12 +1134,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 1.83,
-    "ml_away": 2.02,
-    "spread_line": -1.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 1.74,
+    "ml_away": 2.15,
+    "spread_line": -2.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.88
    },
    "consensus": {
     "home_win_prob": 0.583,
@@ -1280,12 +1280,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 3.26,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 3.29,
     "ml_away": 1.36,
     "spread_line": 6.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89
    },
    "consensus": {
     "home_win_prob": 0.3,
@@ -1426,12 +1426,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 1.83,
-    "ml_away": 2.0,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 1.8,
+    "ml_away": 2.06,
     "spread_line": -1.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.92
    },
    "consensus": {
     "home_win_prob": 0.536,
@@ -1572,12 +1572,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 2.4,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 2.38,
     "ml_away": 1.61,
     "spread_line": 4.0,
-    "spread_home_odds": 1.88,
-    "spread_away_odds": 1.93
+    "spread_home_odds": 1.87,
+    "spread_away_odds": 1.95
    },
    "consensus": null,
    "models": [],
@@ -1602,12 +1602,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 2.03,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 2.05,
     "ml_away": 1.81,
     "spread_line": 1.5,
     "spread_home_odds": 1.92,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.9
    },
    "consensus": null,
    "models": [],
@@ -1632,9 +1632,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
+    "fetched_at": "2026-12-10T23:35:03Z",
     "ml_home": 1.4,
-    "ml_away": 3.05,
+    "ml_away": 3.0,
     "spread_line": -6.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -1662,7 +1662,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
+    "fetched_at": "2026-12-10T23:35:03Z",
     "ml_home": 4.5,
     "ml_away": 1.22,
     "spread_line": 10.5,
@@ -1692,8 +1692,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-10T22:00:08Z",
-    "ml_home": 4.2,
+    "fetched_at": "2026-12-10T23:35:03Z",
+    "ml_home": 4.19,
     "ml_away": 1.25,
     "spread_line": 9.0,
     "spread_home_odds": 1.93,
@@ -1722,11 +1722,11 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-10T22:00:08Z",
+    "fetched_at": "2026-12-10T23:35:03Z",
     "ml_home": 2.15,
     "ml_away": 1.74,
     "spread_line": 2.0,
-    "spread_home_odds": 1.91,
+    "spread_home_odds": 1.94,
     "spread_away_odds": 1.91
    },
    "consensus": null,
