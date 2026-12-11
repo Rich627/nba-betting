@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:35:30-07:00",
+ "generated_at": "2026-12-10T19:01:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,7 +13,7 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 235,
+  "n_predicted_games": 236,
   "n_recs": 47,
   "recs_won": 21,
   "recs_graded": 45,
@@ -394,8 +394,8 @@
    "away_name": "New York Knicks",
    "home_en": "Hornets",
    "away_en": "Knicks",
-   "home_score": 62,
-   "away_score": 53,
+   "home_score": 86,
+   "away_score": 78,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:05:35Z",
@@ -540,8 +540,8 @@
    "away_name": "Chicago Bulls",
    "home_en": "Magic",
    "away_en": "Bulls",
-   "home_score": 62,
-   "away_score": 68,
+   "home_score": 84,
+   "away_score": 86,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:05:35Z",
@@ -700,8 +700,8 @@
    "away_name": "Indiana Pacers",
    "home_en": "Wizards",
    "away_en": "Pacers",
-   "home_score": 62,
-   "away_score": 56,
+   "home_score": 88,
+   "away_score": 85,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:05:35Z",
@@ -846,8 +846,8 @@
    "away_name": "Detroit Pistons",
    "home_en": "76ers",
    "away_en": "Pistons",
-   "home_score": 56,
-   "away_score": 82,
+   "home_score": 77,
+   "away_score": 98,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:05:35Z",
@@ -992,8 +992,8 @@
    "away_name": "New Orleans Pelicans",
    "home_en": "Nets",
    "away_en": "Pelicans",
-   "home_score": 44,
-   "away_score": 49,
+   "home_score": 57,
+   "away_score": 56,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:35:03Z",
@@ -1138,8 +1138,8 @@
    "away_name": "Cleveland Cavaliers",
    "home_en": "Heat",
    "away_en": "Cavaliers",
-   "home_score": 60,
-   "away_score": 35,
+   "home_score": 76,
+   "away_score": 49,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:35:03Z",
@@ -1284,8 +1284,8 @@
    "away_name": "Toronto Raptors",
    "home_en": "Bucks",
    "away_en": "Raptors",
-   "home_score": 22,
-   "away_score": 27,
+   "home_score": 45,
+   "away_score": 49,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:35:03Z",
@@ -1430,8 +1430,8 @@
    "away_name": "Portland Trail Blazers",
    "home_en": "Mavericks",
    "away_en": "Trail Blazers",
-   "home_score": 30,
-   "away_score": 33,
+   "home_score": 51,
+   "away_score": 46,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-11T00:35:03Z",
@@ -1580,12 +1580,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-11T01:35:03Z",
+    "fetched_at": "2026-12-11T02:00:06Z",
     "ml_home": 2.38,
     "ml_away": 1.61,
     "spread_line": 3.5,
     "spread_home_odds": 1.95,
-    "spread_away_odds": 1.89
+    "spread_away_odds": 1.87
    },
    "consensus": {
     "home_win_prob": 0.539,
@@ -1740,7 +1740,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-11T01:35:03Z",
+    "fetched_at": "2026-12-11T02:00:06Z",
     "ml_home": 2.1,
     "ml_away": 1.78,
     "spread_line": 2.0,
@@ -1886,12 +1886,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-11T01:35:03Z",
+    "fetched_at": "2026-12-11T02:00:06Z",
     "ml_home": 1.43,
-    "ml_away": 2.93,
-    "spread_line": -6.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "ml_away": 2.9,
+    "spread_line": -5.5,
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
    },
    "consensus": {
     "home_win_prob": 0.701,
@@ -2032,7 +2032,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-11T01:35:03Z",
+    "fetched_at": "2026-12-11T02:00:06Z",
     "ml_home": 4.5,
     "ml_away": 1.22,
     "spread_line": 10.5,
@@ -2178,15 +2178,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-11T01:35:03Z",
+    "fetched_at": "2026-12-11T02:00:06Z",
     "ml_home": 4.2,
     "ml_away": 1.25,
     "spread_line": 9.0,
     "spread_home_odds": 1.93,
     "spread_away_odds": 1.89
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.186,
+    "pred_margin": -9.9,
+    "pred_total": 224.4,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "HOU",
+    "fav_zh": "火箭",
+    "fav_en": "Rockets",
+    "fav_prob": 0.814
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.19,
+     "pred_margin": -9.0,
+     "pred_total": 225.0,
+     "confidence": "high",
+     "reasoning": "Houston holds decisive advantages in season performance, recent form, efficiency, and availability, while equal rest removes a potential Clippers edge. Los Angeles' home court and Houston's less dominant 5-4 road record add some upset risk, but the Rockets are still the clear objective pick.",
+     "reasoning_zh": "休士頓在整季表現、近期狀態、攻守效率與球員健康度方面都占有明顯優勢，而雙方休息天數相同，也讓快艇沒有體能上的額外利多。洛杉磯的主場優勢，以及火箭客場僅5勝4敗，仍帶來一定爆冷可能，但客觀上火箭仍是明確較佳的選擇。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.22,
+     "pred_margin": -10.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Houston is far stronger by point differential, recent net rating and player ability, and it is fully healthy while the Clippers are without Beal. LAC's home-court edge narrows the gap somewhat, but a roughly 10-point Houston win looks most likely, close to the market's 9-point spread.",
+     "reasoning_zh": "火箭在得失分差、近期淨效率與球員能力上全面佔優，且陣容完整，快艇則缺少Beal。快艇主場優勢略能縮小差距，但火箭約贏10分最有可能，與盤口讓9分相近。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.22,
+     "pred_margin": -9.0,
+     "pred_total": 225.0,
+     "confidence": "high",
+     "reasoning": "Houston enters this matchup with a significant advantage in both recent form and overall team health, boasting an 18-5 record and a six-game winning streak. The Clippers are struggling immensely, winning just one of their last ten games, and the absence of Bradley Beal further hampers their offensive capabilities. With a massive net rating disparity favoring the Rockets, Houston should comfortably secure the road victory.",
+     "reasoning_zh": "休士頓火箭近期狀態極佳，不僅拉出一波六連勝，且陣容健康完整。相反地，洛杉磯快艇近十場僅拿下一勝，加上主力得分手 Bradley Beal 缺陣，進攻端火力大受影響。兩隊在攻防效率上的巨大差距，預期火箭能在客場輕鬆取勝。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.17,
+     "pred_margin": -11.0,
+     "pred_total": 221.0,
+     "confidence": "high",
+     "reasoning": "The Rockets are the objectively stronger team by record, form, net rating, and player availability. The Clippers' home court and rest parity do not offset a large efficiency gap and key absences.",
+     "reasoning_zh": "火箭在戰績、近況、淨效率與陣容完整度上都明顯優於快艇，且快艇缺少主力並有傷兵管理問題，主場與休息天數相同也難以彌補效率差距。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.12,
+     "pred_margin": -12.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "Houston is an elite Western Conference contender on a six-game winning streak, while depleted Los Angeles sits near the conference basement with poor recent form and significant injuries; every quantitative module favors the Rockets by a wide margin.",
+     "reasoning_zh": "火箭是西區頂尖勁旅且正處於六連勝，而陣容不整的快艇不僅戰績墊底、近期狀態低迷；所有量化模型皆大幅看好火箭。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.23,
+     "pred_margin": -9.0,
+     "pred_total": 227.0,
+     "confidence": "high",
+     "reasoning": "Houston’s record, net rating, six-game streak and last-10 offense (123.3 ORTG) are far ahead of a 5-17 Clippers side that is 1-9 lately and without Beal. Even rest and a small injury edge add to the away side, so a Rockets win by roughly nine is the data-based call, with Houston’s 5-4 road record the main reason not to treat it as a blowout lock.",
+     "reasoning_zh": "火箭戰績、淨勝分、六連勝與近十場進攻效率（123.3）明顯優於5勝17敗、近十場1勝9敗且缺少Beal的快艇。雙方休息相同、傷兵略利客隊，依數據預期火箭約贏9分；唯一保留是火箭客場僅5勝4敗，不宜直接看成大勝鎖定。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.15,
+     "pred_margin": -9.0,
+     "pred_total": 225.0,
+     "confidence": "high",
+     "reasoning": "Houston's dominance across every module — an 18-point per-100 last-10 net rating gap, a six-game win streak, and a fully healthy roster against a Clippers team missing Bradley Beal and riding a 1-9 stretch — points to a comfortable road win. The equal rest removes the only plausible upset angle, so I project roughly a 9-10 point Houston margin (117-108), consistent with the market spread.",
+     "reasoning_zh": "火箭在各項數據模組全面佔優：近10場每百回合淨勝分差距約18分、六連勝、傷兵名單乾淨，而快艇缺少Bradley Beal且近10場僅1勝。雙方休息天數相同，快艇沒有任何明顯爆冷優勢，預估火箭以約9到10分差距（117比108）在客場輕鬆取勝。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -2208,7 +2324,7 @@
    "away_score": null,
    "odds": {
     "n_books": 8,
-    "fetched_at": "2026-12-11T01:35:03Z",
+    "fetched_at": "2026-12-11T02:00:06Z",
     "ml_home": 2.15,
     "ml_away": 1.74,
     "spread_line": 2.0,
