@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T07:00:10-07:00",
+ "generated_at": "2026-12-11T08:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -398,9 +398,9 @@
    "away_score": null,
    "odds": {
     "n_books": 8,
-    "fetched_at": "2026-12-11T02:35:03Z",
-    "ml_home": 2.15,
-    "ml_away": 1.74,
+    "fetched_at": "2026-12-11T15:00:06Z",
+    "ml_home": 2.1,
+    "ml_away": 1.77,
     "spread_line": 2.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
