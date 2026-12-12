@@ -26,7 +26,9 @@ anything.
 08-20 :05/:20/  recheck 3-25 min before each predicted tip: official NBA injury report + ESPN
   :35/:50               vs the snapshot the models saw. A rotation player's status change
                         (>= 8 expected minutes) voids the picks, re-runs the models at fresh
-                        odds and sends one ⚠️ 傷兵異動 message. No change = no message, no spend.
+                        odds and sends one ⚠️ 傷兵異動 message. A confirmed NBA.com starting
+                        five that differs from the one the models saw (or a seen starter now
+                        Inactive) does the same (⚠️ 先發異動). No change = no message, no spend.
 each run      scripts/deploy_site.sh rebuilds docs/data/site.json and pushes (GitHub Pages)
 ```
 

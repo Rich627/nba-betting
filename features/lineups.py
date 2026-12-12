@@ -158,6 +158,52 @@ def safe_game_lineups(con, game_id):
         return None
 
 
+def diff(base, current):
+    """Starting-lineup changes that matter for the pre-tip re-check (pure, conservative).
+
+    `base` is the lineups dict the models saw (stored on the 'predict' snapshot, see
+    game_lineups); `current` is {team: tonight(...)} for the same date. Per team:
+      - "five":     the current lineup is CONFIRMED with a full five whose set of players
+                    differs from the five the models saw (projected -> confirmed with the
+                    same five is not a change; a still-projected five never triggers);
+      - "inactive": a starter the models saw is now listed Inactive.
+    A team missing on either side (not posted / no data) is skipped, never a change.
+    Returns [{team, kind, out, in}] — `out` the seen starters no longer starting (or now
+    inactive), `in` the new starters (empty for "inactive")."""
+    changes = []
+    for team, seen in ((base or {}).get("teams") or {}).items():
+        now = (current or {}).get(team)
+        if not seen or not now or not seen.get("starters"):
+            continue
+        seen_names = {norm_name(n): n for n in seen["starters"]}
+        now_names = {norm_name(n): n for n in now.get("starters") or []}
+        inactive = {norm_name(n) for n in now.get("inactive") or []}
+        if (now.get("status") == "confirmed" and len(now_names) >= 5
+                and set(now_names) != set(seen_names)):
+            changes.append({"team": team, "kind": "five",
+                            "out": [seen_names[k] for k in seen_names if k not in now_names],
+                            "in": [now_names[k] for k in now_names if k not in seen_names]})
+        elif inactive & set(seen_names):
+            changes.append({"team": team, "kind": "inactive",
+                            "out": [seen_names[k] for k in seen_names if k in inactive], "in": []})
+    return changes
+
+
+def changes_since(con, game_id, base):
+    """diff() of the stored baseline lineups against what is in starting_lineups now.
+    Never raises: no baseline, no current data or any failure -> [] (no re-run)."""
+    try:
+        if not base or not base.get("teams"):
+            return []
+        day = base.get("date")
+        if not day:
+            return []
+        return diff(base, {t: tonight(con, t, day) for t in base["teams"]})
+    except Exception as e:  # noqa: BLE001
+        print(f"   [lineups] WARNING {game_id}: lineup re-check skipped: {type(e).__name__}: {str(e)[:120]}")
+        return []
+
+
 def prompt_line(lu, team):
     """Compact per-team line for the LLM prompt."""
     f = (lu or {}).get("teams", {}).get(team)

@@ -217,3 +217,155 @@ class PromptAndFailSafeTests(DatabaseTest):
         snap = scheduler.INJ.load_snapshot(self.con, "g2")
         self.assertEqual(snap["lineups"]["teams"]["BOS"]["starters"], REGULARS)
         self.assertEqual(self.con.execute("SELECT COUNT(*) FROM predictions").fetchone()[0], 2)
+
+
+class LineupDiffTests(DatabaseTest):
+    """features.lineups.diff — what counts as a lineup change for the pre-tip re-check."""
+    SEEN = {"date": DAY, "teams": {"BOS": {"status": "expected", "starters": REGULARS}, "LAL": None}}
+
+    def cur(self, five, status="confirmed", inactive=()):
+        return {"BOS": {"status": status, "starters": list(five), "inactive": list(inactive)}}
+
+    def test_changed_confirmed_five_is_a_change(self):
+        five = REGULARS[:4] + ["Foxtrot Six"]
+        self.assertEqual(LU.diff(self.SEEN, self.cur(five)),
+                         [{"team": "BOS", "kind": "five", "out": ["Echo Five"], "in": ["Foxtrot Six"]}])
+
+    def test_same_five_confirmed_is_not_a_change(self):
+        self.assertEqual(LU.diff(self.SEEN, self.cur(reversed(REGULARS))), [])
+        # spelling differences (accents, Jr.) do not count either
+        seen = {"date": DAY, "teams": {"BOS": {"starters": ["Nikola Jokić", "Jaren Jackson Jr.", *REGULARS[:3]]}}}
+        self.assertEqual(LU.diff(seen, self.cur(["Nikola Jokic", "Jaren Jackson Jr", *REGULARS[:3]])), [])
+
+    def test_projected_five_or_partial_confirmed_five_never_triggers_by_itself(self):
+        five = REGULARS[:4] + ["Foxtrot Six"]
+        self.assertEqual(LU.diff(self.SEEN, self.cur(five, status="expected")), [])
+        self.assertEqual(LU.diff(self.SEEN, self.cur(REGULARS[:4])), [])
+
+    def test_seen_starter_now_inactive_is_a_change(self):
+        cur = self.cur(REGULARS[:4], status="expected", inactive=["Echo Five", "Golf Seven"])
+        self.assertEqual(LU.diff(self.SEEN, cur),
+                         [{"team": "BOS", "kind": "inactive", "out": ["Echo Five"], "in": []}])
+
+    def test_missing_data_on_either_side_is_not_a_change(self):
+        five = REGULARS[:4] + ["Foxtrot Six"]
+        self.assertEqual(LU.diff(None, self.cur(five)), [])
+        self.assertEqual(LU.diff({"date": DAY, "teams": {"BOS": None}}, self.cur(five)), [])
+        self.assertEqual(LU.diff(self.SEEN, {"BOS": None}), [])
+        self.assertEqual(LU.diff(self.SEEN, {}), [])
+        self.assertEqual(LU.changes_since(self.con, "g", None), [])
+        self.assertEqual(LU.changes_since(self.con, "g", self.SEEN), [])        # nothing stored now
+
+    def test_failure_is_logged_and_means_no_change(self):
+        with patch.object(LU, "tonight", side_effect=RuntimeError("boom")), \
+                contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(LU.changes_since(self.con, "g", self.SEEN), [])
+        self.assertIn("lineup re-check skipped: RuntimeError", out.getvalue())
+
+
+class LineupRecheckTests(DatabaseTest):
+    """The pre-tip re-check re-runs a game whose confirmed five differs from the one the
+    models saw, exactly as it does for an injury-status change."""
+
+    def setUp(self):
+        super().setUp()
+        self.contexts.enter_context(patch.object(scheduler, "utcnow", return_value=NOW))
+        self.contexts.enter_context(contextlib.redirect_stdout(io.StringIO()))
+        self.contexts.enter_context(patch.dict("os.environ", {"OPENROUTER_API_KEY": "k"}))
+        self.queued = self.contexts.enter_context(patch.object(scheduler, "queue_message"))
+        self.game(gid="g", tip=NOW + datetime.timedelta(minutes=20))
+
+    def predicted(self, data=None):
+        if data is not None:
+            F.store(self.con, DAY, F.parse(data))
+        with patch.object(scheduler.M, "predict_all", return_value={"GPT": GOOD}):
+            scheduler.notification_pass(self.con, 3, False, False)
+        self.recommendation(gid="g", pick="home", odds=1.8)
+        self.queued.reset_mock()
+
+    def recheck(self):
+        prompts = []
+
+        def fake(game, *a, **kw):
+            prompts.append(M.build_prompt(game))
+            return {"GPT": {**GOOD, "win_prob": 0.55}}
+        with patch.object(scheduler.M, "predict_all", side_effect=fake) as rerun:
+            n = scheduler.recheck_pass(self.con, False, refresh_odds=lambda: None)
+            again = scheduler.recheck_pass(self.con, False, refresh_odds=lambda: None)
+        self.assertEqual(again, 0)                                               # once per game
+        return n, rerun.call_count, prompts
+
+    def recs(self):
+        return self.con.execute("SELECT COUNT(*) FROM recommendations").fetchone()[0]
+
+    def rechecked(self):
+        return self.con.execute("SELECT rechecked_at FROM games WHERE game_id='g'").fetchone()[0]
+
+    def test_changed_confirmed_five_voids_reruns_once_and_alerts(self):
+        self.predicted(payload(REGULARS))
+        F.store(self.con, DAY, F.parse(payload(REGULARS[:4] + ["Foxtrot Six"], "Confirmed")))
+        n, calls, prompts = self.recheck()
+        self.assertEqual((n, calls), (1, 1))
+        self.assertIn("BOS: confirmed: Alpha One", prompts[0])                  # re-run sees the confirmed five
+        section, msg = self.queued.call_args[0][:2]
+        self.assertEqual(section, "賽前異動")
+        self.assertIn("⚠️ *先發異動*", msg)
+        self.assertIn("確認先發異動：Echo Five → *Foxtrot Six*", msg)
+        self.assertIn("原建議作廢：獨贏", msg)
+        self.assertIn("— 依最新名單重跑 —", msg)
+        stored = json.loads(self.con.execute(
+            "SELECT payload FROM injury_snapshots WHERE kind='recheck'").fetchone()[0])
+        self.assertEqual(stored["lineup_changes"][0]["out"], ["Echo Five"])
+        self.assertEqual(stored["voided"][0]["odds"], 1.8)
+        self.assertIsNotNone(self.rechecked())
+        # the baseline stays what the original prediction saw
+        self.assertEqual(scheduler.INJ.load_snapshot(self.con, "g")["lineups"]["teams"]["BOS"]["starters"], REGULARS)
+
+    def test_same_five_confirmed_marks_checked_without_message_or_spend(self):
+        self.predicted(payload(REGULARS))
+        F.store(self.con, DAY, F.parse(payload(REGULARS, "Confirmed", bos_bench=[("Golf Seven", "Inactive")])))
+        n, calls, _ = self.recheck()
+        self.assertEqual((n, calls), (0, 0))
+        self.queued.assert_not_called()
+        self.assertEqual(self.recs(), 1)
+        self.assertIsNotNone(self.rechecked())
+
+    def test_seen_starter_now_inactive_voids_and_reruns(self):
+        self.predicted(payload(REGULARS))
+        F.store(self.con, DAY, F.parse(payload(REGULARS[:4], bos_bench=[("Echo Five", "Inactive")])))
+        n, calls, _ = self.recheck()
+        self.assertEqual((n, calls), (1, 1))
+        msg = self.queued.call_args[0][1]
+        self.assertIn("Echo Five：預計先發 → *缺陣*", msg)
+        self.assertIn("原建議作廢：獨贏", msg)
+
+    def test_no_lineup_seen_at_prediction_never_triggers(self):
+        self.predicted()                                                         # models saw no lineup
+        F.store(self.con, DAY, F.parse(payload(REGULARS[:4] + ["Foxtrot Six"], "Confirmed")))
+        self.assertEqual(self.recheck()[:2], (0, 0))
+        self.queued.assert_not_called()
+        self.assertEqual(self.recs(), 1)
+        self.assertIsNotNone(self.rechecked())
+
+    def test_no_lineup_posted_now_never_triggers(self):
+        self.predicted(payload(REGULARS))
+        self.con.execute("DELETE FROM starting_lineups")                        # feed gone / not posted
+        self.con.commit()
+        self.assertEqual(self.recheck()[:2], (0, 0))
+        self.queued.assert_not_called()
+        self.assertEqual(self.recs(), 1)
+
+    def test_lineup_failure_never_breaks_the_injury_recheck(self):
+        self.predicted(payload(REGULARS))
+        self.con.execute("INSERT INTO player_season_stats(player_key,player,team,gp,avg_min,avg_pts,as_of) "
+                         "VALUES('jaylen brown','Jaylen Brown','BOS',8,34,25,'x')")
+        self.con.execute(
+            "INSERT INTO official_injuries(team,player,status,reason,matchup,game_date,report,report_label) "
+            "VALUES('BOS','Jaylen Brown','Out','knee','LAL@BOS','11/06/2026','r','label')")
+        self.con.commit()
+        with patch.object(LU, "tonight", side_effect=RuntimeError("boom")):
+            n, calls, _ = self.recheck()
+        self.assertEqual((n, calls), (1, 1))                                     # injury path still works
+        head = self.queued.call_args[0][1].split("\n")[0]
+        self.assertIn("⚠️ *傷兵異動*", head)
+        self.assertEqual(self.recs(), 0)
