@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:37:03-07:00",
+ "generated_at": "2026-12-11T19:00:23-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -391,7 +391,7 @@
   {
    "game_id": "2026-12-11_SAS@BOS",
    "game_date": "2026-12-11",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-12T01:00:00Z",
    "tw": "12/11(五) 18:00",
    "home": "BOS",
@@ -402,8 +402,8 @@
    "away_name": "San Antonio Spurs",
    "home_en": "Celtics",
    "away_en": "Spurs",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 42,
+   "away_score": 29,
    "odds": {
     "n_books": 8,
     "fetched_at": "2026-12-12T00:35:17Z",
