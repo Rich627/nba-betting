@@ -24,6 +24,10 @@ Each run:
       ESPN) and diff it against the snapshot stored at prediction time. A material change
       (>= 8 expected rotation minutes) voids the game's recommendations, re-runs the models
       at fresh odds (2 credits, once per run) and queues one ⚠️ 傷兵異動 message.
+      2026-12-12: the same happens when the CONFIRMED NBA.com starting five differs from
+      the five the models saw (stored on the snapshot), or a starter they saw is now
+      Inactive (features.lineups.diff; header ⚠️ 先發異動 when no injury change). Same
+      five projected -> confirmed, or no lineup data on either side, never triggers.
       Exit status 10 means something was queued (the cron wrapper redeploys the site).
   [blind] 2026-12-06 experiment: every time [5]/[7] runs the models for a game, the same
       7 models also run, in parallel, on the same prompt WITHOUT market information
@@ -399,8 +403,19 @@ def _change_line(c):
     return f"• {T.zh(c['team'])} {c['player']}：{old} → *{new}*{role}"
 
 
+def _lineup_change_line(c):
+    team = T.zh(c["team"])
+    if c["kind"] == "inactive":
+        return f"• {team} {'、'.join(c['out'])}：預計先發 → *缺陣*"
+    out = "、".join(c["out"]) or "—"
+    new = "、".join(c["in"]) or "—"
+    return f"• {team} 確認先發異動：{out} → *{new}*"
+
+
 def recheck_pass(con, dry_run, window=RECHECK_WINDOW_MIN, refresh_odds=None):
-    """Pre-tip injury re-check. Returns the number of games whose picks changed."""
+    """Pre-tip injury re-check. Returns the number of games whose picks changed.
+    A material injury-status change OR a confirmed starting lineup that differs from the
+    five the models saw (features.lineups.diff) re-runs the models the same way."""
     now = utcnow()
     lo, hi = (now + datetime.timedelta(minutes=m) for m in window)
     cands = [g for g in con.execute(
@@ -423,20 +438,22 @@ def recheck_pass(con, dry_run, window=RECHECK_WINDOW_MIN, refresh_odds=None):
             checked.append(gid)
             continue
         changes = INJ.diff(base, new)
+        lu_changes = LU.changes_since(con, gid, base.get("lineups"))
         open_q = INJ.unresolved(new)
-        if not changes:
+        if not changes and not lu_changes:
             print(f" [recheck] {gid}: no material change"
                   + (f" (still undecided: {', '.join(e['player'] for e in open_q)})" if open_q else ""))
             if not dry_run:
-                INJ.save_snapshot(con, gid, "recheck", new, {"changes": []})
+                INJ.save_snapshot(con, gid, "recheck", new, {"changes": [], "lineup_changes": []})
             checked.append(gid)
             continue
-        print(f" [recheck] {gid}: {len(changes)} material change(s): "
-              + "; ".join(f"{c['player']} {c['old']}->{c['new']}" for c in changes))
+        print(f" [recheck] {gid}: {len(changes)} material change(s), {len(lu_changes)} lineup change(s): "
+              + "; ".join([f"{c['player']} {c['old']}->{c['new']}" for c in changes]
+                          + [f"{c['team']} {c['kind']} out={c['out']} in={c['in']}" for c in lu_changes]))
         old_recs = [dict(r) for r in con.execute(
             "SELECT market,pick,odds,line,edge FROM recommendations WHERE game_id=?", (gid,))]
-        head = f"⚠️ *傷兵異動* {T.matchup_zh(home, away)} {T.local_label(g['commence_time'])}"
-        lines = [head] + [_change_line(c) for c in changes[:6]]
+        head = f"⚠️ *{'傷兵異動' if changes else '先發異動'}* {T.matchup_zh(home, away)} {T.local_label(g['commence_time'])}"
+        lines = [head] + [_change_line(c) for c in changes[:6]] + [_lineup_change_line(c) for c in lu_changes]
         if old_recs:
             lines.append("原建議作廢：" + "、".join(
                 pick_label(home, away, r["pick"], r["market"]) + (f" @{r['odds']:.2f}" if r.get("odds") else "")
@@ -444,7 +461,8 @@ def recheck_pass(con, dry_run, window=RECHECK_WINDOW_MIN, refresh_odds=None):
         if dry_run:
             blocks.append("\n".join(lines + ["（dry-run：未重跑）"]))
             continue
-        INJ.save_snapshot(con, gid, "recheck", new, {"changes": changes, "voided": old_recs})
+        INJ.save_snapshot(con, gid, "recheck", new, {"changes": changes, "lineup_changes": lu_changes,
+                                                    "voided": old_recs})
         con.execute("DELETE FROM recommendations WHERE game_id=? AND result IS NULL", (gid,))
         con.commit()
         if not have_models:
