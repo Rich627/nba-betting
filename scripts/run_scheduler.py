@@ -7,7 +7,7 @@ re-running within the same hour never double-posts.
 
 Each run:
   [1] ESPN scoreboard today-2..today+1 (ET): schedule + results + rest/b2b   (free)
-  [2] ESPN standings + injury report                                          (free)
+  [2] ESPN standings + injury report + NBA.com starting lineups               (free)
   [3] the-odds-api h2h/spreads/totals — ONLY if a game is inside the notify
       window and NBA_SKIP_ODDS != 1                                           (3 credits)
   [4] settlement pass: grade predictions + recs for newly-final games, rebuild
@@ -58,9 +58,10 @@ try:
 except Exception:  # noqa: BLE001
     pass
 
-from data import fetch_espn, fetch_news, fetch_odds, fetch_official_injuries, injuries as INJ, teams as T  # noqa: E402
+from data import fetch_espn, fetch_lineups, fetch_news, fetch_odds, fetch_official_injuries, injuries as INJ, teams as T  # noqa: E402
 from data.db import connect  # noqa: E402
 from engine import edge as E, settle as S  # noqa: E402
+from features import lineups as LU  # noqa: E402
 from models import predict as M  # noqa: E402
 
 PENDING_DIR = os.path.expanduser("~/.whatsapp-channel/pending")
@@ -244,10 +245,11 @@ def predict_game(con, g, weights, skip_models, snap=None, save_kind="predict"):
         return head + "\n" + fetch_odds.odds_summary(odds, home, away) + "\n（未跑模型）"
     if snap is None:
         snap = INJ.snapshot(con, gid)
+    lineups = LU.safe_game_lineups(con, gid)   # None when not posted / on any failure
     if save_kind and snap:
-        INJ.save_snapshot(con, gid, save_kind, snap)
+        INJ.save_snapshot(con, gid, save_kind, snap, {"lineups": lineups} if lineups else None)
     _run_modules(con, gid, snap)
-    game = M.game_dict_from_db(gid, con, injury_snapshot=snap)
+    game = M.game_dict_from_db(gid, con, injury_snapshot=snap, lineups=lineups)
     blind_ex = blind_fut = None
     if blind_run_enabled():
         try:
@@ -497,12 +499,19 @@ def digest_pass(con, dry_run, hours=24):
 
 
 # ----------------------------------------------------------------------------- main
+def _lineup_note(con):
+    res = fetch_lineups.fetch_for_upcoming(con)
+    return "; ".join(f"{d} {note}" for d, note in res.items()) or "no upcoming games"
+
+
 def refresh_injuries(con):
-    """ESPN injuries, the official NBA report and ESPN season minutes. Each is free and
-    independent: one failing source never blocks the others or the run."""
+    """ESPN injuries, the official NBA report, ESPN season minutes and NBA.com starting
+    lineups. Each is free and independent: one failing source never blocks the others or
+    the run (a lineup failure just leaves the lineup line out of the prompt)."""
     for name, fn in (("espn injuries", lambda: f"{fetch_espn.fetch_injuries(con)} rows"),
                      ("official report", lambda: "{} rows ({})".format(*fetch_official_injuries.fetch(con))),
-                     ("season minutes", lambda: f"{INJ.fetch_season_stats(con)} players")):
+                     ("season minutes", lambda: f"{INJ.fetch_season_stats(con)} players"),
+                     ("starting lineups", lambda: _lineup_note(con))):
         try:
             print(f" [injuries] {name}: {fn()}")
         except Exception as e:  # noqa: BLE001

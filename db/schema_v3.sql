@@ -62,3 +62,15 @@ CREATE TABLE IF NOT EXISTS blind_predictions (
   home_won INTEGER, settled_at TEXT,
   PRIMARY KEY (game_id, model, market)
 );
+
+-- 2026-12-12: starting lineups from NBA.com's daily lineups JSON (data/fetch_lineups.py).
+-- One row per listed player; the rows of an ET date are replaced on every fetch, older
+-- dates are kept. starter=1: in the starting five. lineup_status: Expected (projected) /
+-- Confirmed (official, ~30 min before tip; then the whole roster is listed with
+-- roster_status Active / Inactive). player_key = data.injuries.norm_name(player).
+CREATE TABLE IF NOT EXISTS starting_lineups (
+  game_date TEXT, team TEXT, player_key TEXT, player TEXT, person_id INTEGER,
+  nba_game_id TEXT, opponent TEXT, is_home INTEGER, position TEXT, starter INTEGER,
+  lineup_status TEXT, roster_status TEXT, updated TEXT, as_of TEXT,
+  PRIMARY KEY (game_date, team, player)
+);

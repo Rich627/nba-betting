@@ -1,0 +1,559 @@
+{
+ "games": [
+  {
+   "gameId": "0022600341",
+   "gameStatus": 2,
+   "gameStatusText": "1st Qtr             ",
+   "homeTeam": {
+    "teamId": 1610612763,
+    "teamAbbreviation": "MEM",
+    "players": [
+     {
+      "personId": 1642907,
+      "teamId": 1610612763,
+      "firstName": "Cedric",
+      "lastName": "Coward",
+      "playerName": "Cedric Coward",
+      "lineupStatus": "Confirmed",
+      "position": "SG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642377,
+      "teamId": 1610612763,
+      "firstName": "Jaylen",
+      "lastName": "Wells",
+      "playerName": "Jaylen Wells",
+      "lineupStatus": "Confirmed",
+      "position": "SF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642285,
+      "teamId": 1610612763,
+      "firstName": "Cam",
+      "lastName": "Spencer",
+      "playerName": "Cam Spencer",
+      "lineupStatus": "Confirmed",
+      "position": "PG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1631200,
+      "teamId": 1610612763,
+      "firstName": "Kris",
+      "lastName": "Murray",
+      "playerName": "Kris Murray",
+      "lineupStatus": "Confirmed",
+      "position": "PF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1641744,
+      "teamId": 1610612763,
+      "firstName": "Zach",
+      "lastName": "Edey",
+      "playerName": "Zach Edey",
+      "lineupStatus": "Confirmed",
+      "position": "C",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 203924,
+      "teamId": 1610612763,
+      "firstName": "Jerami",
+      "lastName": "Grant",
+      "playerName": "Jerami Grant",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1630191,
+      "teamId": 1610612763,
+      "firstName": "Isaiah",
+      "lastName": "Stewart",
+      "playerName": "Isaiah Stewart",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1630590,
+      "teamId": 1610612763,
+      "firstName": "Scotty",
+      "lastName": "Pippen Jr.",
+      "playerName": "Scotty Pippen Jr.",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1641707,
+      "teamId": 1610612763,
+      "firstName": "Taylor",
+      "lastName": "Hendricks",
+      "playerName": "Taylor Hendricks",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1641765,
+      "teamId": 1610612763,
+      "firstName": "Olivier-Maxence",
+      "lastName": "Prosper",
+      "playerName": "Olivier-Maxence Prosper",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642366,
+      "teamId": 1610612763,
+      "firstName": "Quinten",
+      "lastName": "Post",
+      "playerName": "Quinten Post",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642914,
+      "teamId": 1610612763,
+      "firstName": "Javon",
+      "lastName": "Small",
+      "playerName": "Javon Small",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642942,
+      "teamId": 1610612763,
+      "firstName": "Jahmai",
+      "lastName": "Mashack",
+      "playerName": "Jahmai Mashack",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1629660,
+      "teamId": 1610612763,
+      "firstName": "Ty",
+      "lastName": "Jerome",
+      "playerName": "Ty Jerome",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1641713,
+      "teamId": 1610612763,
+      "firstName": "GG",
+      "lastName": "Jackson",
+      "playerName": "GG Jackson",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1643409,
+      "teamId": 1610612763,
+      "firstName": "Cameron",
+      "lastName": "Boozer",
+      "playerName": "Cameron Boozer",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1643510,
+      "teamId": 1610612763,
+      "firstName": "Karim",
+      "lastName": "López",
+      "playerName": "Karim López",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1643563,
+      "teamId": 1610612763,
+      "firstName": "Richie",
+      "lastName": "Saunders",
+      "playerName": "Richie Saunders",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     }
+    ]
+   },
+   "awayTeam": {
+    "teamId": 1610612749,
+    "teamAbbreviation": "MIL",
+    "players": [
+     {
+      "personId": 1629639,
+      "teamId": 1610612749,
+      "firstName": "Tyler",
+      "lastName": "Herro",
+      "playerName": "Tyler Herro",
+      "lineupStatus": "Confirmed",
+      "position": "SG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1631170,
+      "teamId": 1610612749,
+      "firstName": "Jaime",
+      "lastName": "Jaquez Jr.",
+      "playerName": "Jaime Jaquez Jr.",
+      "lineupStatus": "Confirmed",
+      "position": "SF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1631157,
+      "teamId": 1610612749,
+      "firstName": "Ryan",
+      "lastName": "Rollins",
+      "playerName": "Ryan Rollins",
+      "lineupStatus": "Confirmed",
+      "position": "PG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1631250,
+      "teamId": 1610612749,
+      "firstName": "Pete",
+      "lastName": "Nance",
+      "playerName": "Pete Nance",
+      "lineupStatus": "Confirmed",
+      "position": "PF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642276,
+      "teamId": 1610612749,
+      "firstName": "Kel'el",
+      "lastName": "Ware",
+      "playerName": "Kel'el Ware",
+      "lineupStatus": "Confirmed",
+      "position": "C",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1627747,
+      "teamId": 1610612749,
+      "firstName": "Caris",
+      "lastName": "LeVert",
+      "playerName": "Caris LeVert",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1630579,
+      "teamId": 1610612749,
+      "firstName": "Jericho",
+      "lastName": "Sims",
+      "playerName": "Jericho Sims",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1631172,
+      "teamId": 1610612749,
+      "firstName": "Ousmane",
+      "lastName": "Dieng",
+      "playerName": "Ousmane Dieng",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1631260,
+      "teamId": 1610612749,
+      "firstName": "AJ",
+      "lastName": "Green",
+      "playerName": "AJ Green",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642504,
+      "teamId": 1610612749,
+      "firstName": "Cormac",
+      "lastName": "Ryan",
+      "playerName": "Cormac Ryan",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1643415,
+      "teamId": 1610612749,
+      "firstName": "Brayden",
+      "lastName": "Burries",
+      "playerName": "Brayden Burries",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1643417,
+      "teamId": 1610612749,
+      "firstName": "Nate",
+      "lastName": "Ament",
+      "playerName": "Nate Ament",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1626167,
+      "teamId": 1610612749,
+      "firstName": "Myles",
+      "lastName": "Turner",
+      "playerName": "Myles Turner",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1628398,
+      "teamId": 1610612749,
+      "firstName": "Kyle",
+      "lastName": "Kuzma",
+      "playerName": "Kyle Kuzma",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1629018,
+      "teamId": 1610612749,
+      "firstName": "Gary",
+      "lastName": "Trent Jr.",
+      "playerName": "Gary Trent Jr.",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642857,
+      "teamId": 1610612749,
+      "firstName": "Kasparas",
+      "lastName": "Jakučionis",
+      "playerName": "Kasparas Jakučionis",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642880,
+      "teamId": 1610612749,
+      "firstName": "Kam",
+      "lastName": "Jones",
+      "playerName": "Kam Jones",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     },
+     {
+      "personId": 1642881,
+      "teamId": 1610612749,
+      "firstName": "Bogoljub",
+      "lastName": "Marković",
+      "playerName": "Bogoljub Marković",
+      "lineupStatus": "Confirmed",
+      "position": "",
+      "rosterStatus": "Inactive",
+      "timestamp": "2026-12-12T16:34:00"
+     }
+    ]
+   }
+  },
+  {
+   "gameId": "0022600343",
+   "gameStatus": 1,
+   "gameStatusText": "7:30 pm ET",
+   "homeTeam": {
+    "teamId": 1610612755,
+    "teamAbbreviation": "PHI",
+    "players": [
+     {
+      "personId": 1642845,
+      "teamId": 1610612755,
+      "firstName": "VJ",
+      "lastName": "Edgecombe",
+      "playerName": "VJ Edgecombe",
+      "lineupStatus": "Expected",
+      "position": "SG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 2544,
+      "teamId": 1610612755,
+      "firstName": "LeBron",
+      "lastName": "James",
+      "playerName": "LeBron James",
+      "lineupStatus": "Expected",
+      "position": "SF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 1630178,
+      "teamId": 1610612755,
+      "firstName": "Tyrese",
+      "lastName": "Maxey",
+      "playerName": "Tyrese Maxey",
+      "lineupStatus": "Expected",
+      "position": "PG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 1631230,
+      "teamId": 1610612755,
+      "firstName": "Dominick",
+      "lastName": "Barlow",
+      "playerName": "Dominick Barlow",
+      "lineupStatus": "Expected",
+      "position": "PF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 203954,
+      "teamId": 1610612755,
+      "firstName": "Joel",
+      "lastName": "Embiid",
+      "playerName": "Joel Embiid",
+      "lineupStatus": "Expected",
+      "position": "C",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     }
+    ]
+   },
+   "awayTeam": {
+    "teamId": 1610612753,
+    "teamAbbreviation": "ORL",
+    "players": [
+     {
+      "personId": 1630217,
+      "teamId": 1610612753,
+      "firstName": "Desmond",
+      "lastName": "Bane",
+      "playerName": "Desmond Bane",
+      "lineupStatus": "Expected",
+      "position": "SG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 1630532,
+      "teamId": 1610612753,
+      "firstName": "Franz",
+      "lastName": "Wagner",
+      "playerName": "Franz Wagner",
+      "lineupStatus": "Expected",
+      "position": "SF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 1630591,
+      "teamId": 1610612753,
+      "firstName": "Jalen",
+      "lastName": "Suggs",
+      "playerName": "Jalen Suggs",
+      "lineupStatus": "Expected",
+      "position": "PG",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 1628976,
+      "teamId": 1610612753,
+      "firstName": "Wendell",
+      "lastName": "Carter Jr.",
+      "playerName": "Wendell Carter Jr.",
+      "lineupStatus": "Expected",
+      "position": "PF",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     },
+     {
+      "personId": 1629048,
+      "teamId": 1610612753,
+      "firstName": "Goga",
+      "lastName": "Bitadze",
+      "playerName": "Goga Bitadze",
+      "lineupStatus": "Expected",
+      "position": "C",
+      "rosterStatus": "Active",
+      "timestamp": "2026-12-12T17:10:21"
+     }
+    ]
+   }
+  },
+  {
+   "gameId": "0022600999",
+   "gameStatus": 1,
+   "gameStatusText": "10:30 pm ET",
+   "homeTeam": {
+    "teamId": 1610612747,
+    "teamAbbreviation": "LAL",
+    "players": []
+   },
+   "awayTeam": {
+    "teamId": 1610612738,
+    "teamAbbreviation": "BOS",
+    "players": []
+   }
+  }
+ ]
+}

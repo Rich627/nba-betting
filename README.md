@@ -42,6 +42,11 @@ publish a no-bet conclusion or mark the game as notified.
 data/      fetch_espn.py   schedule + results + standings + injuries (free, no key, reliable)
            fetch_official_injuries.py  the league's 15-minute injury PDF (Probable /
                            Questionable / Doubtful / Out), parsed with the standard library
+           fetch_lineups.py  NBA.com daily lineups JSON (stats.nba.com/js/data/leaders/
+                           00_daily_lineups_YYYYMMDD.json, a static file, no key): projected
+                           ("Expected") fives before tip (whole 12/12 evening slate up by 17:10
+                           ET; first-posting time not yet measured), "Confirmed" fives + Active/
+                           Inactive roster ~30 min before tip; refreshed every sweep/re-check
            injuries.py     one injury view per game (official first, ESPN fallback) with ESPN
                            season minutes as role weight; snapshots + diff for the re-check
            fetch_odds.py   all books stored; most common line + observed lower median price
@@ -49,6 +54,11 @@ data/      fetch_espn.py   schedule + results + standings + injuries (free, no k
                            = "<ET date>_<AWAY>@<HOME>" so no source needs reconciling
            fetch_players.py / fetch_results.py   optional nba_api layer (stats.nba.com is
                            often unreachable; the scheduler does not depend on it)
+features/  lineups.py      tonight's five vs the usual starters (last 10 games, ESPN box
+                           `started`): usual starters missing, new starters, confirmed-
+                           inactive rotation players, minutes-weighted same-position strength
+                           of tonight's five vs the usual five. One line in the shared prompt
+                           (live and blind) only when a lineup is posted; any failure = no line
 features/ analysis/        player-level modules (only run when nba_api data exists;
                            injuries_rest_b2b runs live without it on data/injuries.py)
            fetch_news.py   ESPN news feed (league + per-team), last-72h headlines go into the prompt

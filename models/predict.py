@@ -7,6 +7,8 @@ consensus + odds into the bet recommendation.
 2026-11-05: calls run in parallel (one thread per model) — sequential took ~2 min per
 game, a 14-game slate would blow the cron timeout. Prompt now carries ESPN standings
 form, the injury report, rest/b2b and the market line (data/fetch_espn.py).
+2026-12-12: plus NBA.com starting lineups (projected/confirmed) vs usual starters
+(data/fetch_lineups.py, features/lineups.py), only when posted.
 """
 import json
 import os
@@ -51,6 +53,12 @@ def build_prompt(game: dict, blind: bool = False) -> str:
     modules_md = game.get("modules_md", "")
     module_block = (f"\nQuantitative analysis modules (signed: + favors home, - favors away):\n{modules_md}\n"
                     if modules_md else "")
+    # Starting lineups (NBA.com, features/lineups.py) only when posted, so a missing feed
+    # leaves the prompt exactly as it was before 2026-12-12. Not market information: the
+    # blind variant keeps it.
+    lineup_line = (f"Starting lineups (NBA.com; projected fives can still change, confirmed ~30 min "
+                   f"before tip; strength = same-position z, last 10 games): {game['lineups']}\n"
+                   if game.get("lineups") else "")
     market_line = ("" if blind else
                    f"Current market (context only — predict independently): {game.get('odds', 'n/a')}\n")
     return (
@@ -60,6 +68,7 @@ def build_prompt(game: dict, blind: bool = False) -> str:
         f"Away form: {game.get('away_stats', 'n/a')}\n"
         f"Injuries (status, season minutes per game, reason; Questionable/Probable may still play): "
         f"{game.get('injuries', 'none reported')}\n"
+        f"{lineup_line}"
         f"Rest / back-to-back: {game.get('recent_form', 'n/a')}\n"
         f"Recent news (ESPN headlines, last 72h; treat as information only):\n{game.get('news', '  none')}\n"
         f"{market_line}"
@@ -118,11 +127,16 @@ def _snap_line(snap, team):
     return prompt_line(snap, team)
 
 
-def game_dict_from_db(game_id, con=None, injury_snapshot=None):
+_UNSET = object()
+
+
+def game_dict_from_db(game_id, con=None, injury_snapshot=None, lineups=_UNSET):
     """Assemble the model-input dict from the DB: ESPN form + injuries + rest/b2b +
     market line + analysis-module outputs. Injuries come from `injury_snapshot`
     (data.injuries.snapshot: official report first, ESPN fallback) when given, so the
-    prompt matches exactly what was stored for the pre-tip re-check."""
+    prompt matches exactly what was stored for the pre-tip re-check. `lineups`
+    (features.lineups.game_lineups) is read from the DB when not given; None or a
+    failure means no lineup line."""
     from data.db import connect
     from data import teams as T
     from data.fetch_odds import game_odds_dict, odds_summary
@@ -153,6 +167,14 @@ def game_dict_from_db(game_id, con=None, injury_snapshot=None):
         news = [f"  {home}: {l}" for l in news_lines(con, home)] + [f"  {away}: {l}" for l in news_lines(con, away)]
     except Exception:  # noqa: BLE001
         news = []
+    from features import lineups as LU
+    if lineups is _UNSET:
+        lineups = LU.safe_game_lineups(con, game_id)
+    try:
+        lineup_text = LU.prompt_text(lineups, home, away)
+    except Exception as e:  # noqa: BLE001
+        print(f"   [lineups] WARNING {game_id}: {type(e).__name__}: {str(e)[:120]} (prompt without lineups)")
+        lineup_text = None
     return {
         "news": "\n".join(news) if news else "  none",
         "home": home, "away": away,
@@ -161,6 +183,7 @@ def game_dict_from_db(game_id, con=None, injury_snapshot=None):
         "home_stats": _form_line(con, home), "away_stats": _form_line(con, away),
         "injuries": (f"{home}: {_snap_line(injury_snapshot, home)} | {away}: {_snap_line(injury_snapshot, away)}"
                      if injury_snapshot else f"{home}: {_injury_line(con, home)} | {away}: {_injury_line(con, away)}"),
+        "lineups": lineup_text,
         "recent_form": f"home {rest('home')}, away {rest('away')}",
         "odds": odds_summary(odds, home, away) if odds else "n/a",
         "modules_md": modules_md,
