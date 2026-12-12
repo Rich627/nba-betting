@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:00:23-07:00",
+ "generated_at": "2026-12-11T23:46:24-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,15 +22,9 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 231,
+   "bets": 232,
    "wins": 155,
-   "pnl": -626.0
-  },
-  {
-   "model": "Gemini",
-   "bets": 234,
-   "wins": 154,
-   "pnl": -934.0
+   "pnl": -726.0
   },
   {
    "model": "DeepSeek",
@@ -39,28 +33,34 @@
    "pnl": -997.0
   },
   {
+   "model": "Gemini",
+   "bets": 235,
+   "wins": 154,
+   "pnl": -1034.0
+  },
+  {
    "model": "Grok",
-   "bets": 234,
+   "bets": 235,
    "wins": 152,
-   "pnl": -1036.0
+   "pnl": -1136.0
   },
   {
    "model": "GPT",
-   "bets": 235,
+   "bets": 236,
    "wins": 154,
-   "pnl": -1198.0
+   "pnl": -1298.0
   },
   {
    "model": "GLM",
-   "bets": 234,
+   "bets": 235,
    "wins": 151,
-   "pnl": -1437.0
+   "pnl": -1537.0
   },
   {
    "model": "Kimi",
-   "bets": 234,
+   "bets": 235,
    "wins": 148,
-   "pnl": -1614.0
+   "pnl": -1714.0
   }
  ],
  "wallet_history": {
@@ -143,7 +143,7 @@
     -254.0,
     -254.0,
     -626.0,
-    -626.0
+    -726.0
    ],
    "DeepSeek": [
     61.0,
@@ -223,7 +223,7 @@
     -904.0,
     -904.0,
     -1437.0,
-    -1437.0
+    -1537.0
    ],
    "GPT": [
     61.0,
@@ -263,7 +263,7 @@
     -665.0,
     -665.0,
     -1198.0,
-    -1198.0
+    -1298.0
    ],
    "Gemini": [
     61.0,
@@ -303,7 +303,7 @@
     -401.0,
     -401.0,
     -934.0,
-    -934.0
+    -1034.0
    ],
    "Grok": [
     61.0,
@@ -343,7 +343,7 @@
     -503.0,
     -503.0,
     -1036.0,
-    -1036.0
+    -1136.0
    ],
    "Kimi": [
     61.0,
@@ -383,142 +383,11 @@
     -901.0,
     -901.0,
     -1614.0,
-    -1614.0
+    -1714.0
    ]
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026-12-11_SAS@BOS",
-   "game_date": "2026-12-11",
-   "status": "live",
-   "commence_time": "2026-12-12T01:00:00Z",
-   "tw": "12/11(五) 18:00",
-   "home": "BOS",
-   "away": "SAS",
-   "home_zh": "塞爾提克",
-   "away_zh": "馬刺",
-   "home_name": "Boston Celtics",
-   "away_name": "San Antonio Spurs",
-   "home_en": "Celtics",
-   "away_en": "Spurs",
-   "home_score": 42,
-   "away_score": 29,
-   "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-12T00:35:17Z",
-    "ml_home": 2.24,
-    "ml_away": 1.69,
-    "spread_line": 2.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.89
-   },
-   "consensus": {
-    "home_win_prob": 0.423,
-    "pred_margin": -3.3,
-    "pred_total": 220.0,
-    "agreement": 1.0,
-    "n_models": 6,
-    "fav": "SAS",
-    "fav_zh": "馬刺",
-    "fav_en": "Spurs",
-    "fav_prob": 0.577
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.42,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's 10-2 road record, +10.6 scoring differential, and superior recent offense give it a narrow edge. Boston's home court, stronger recent defense, and cleaner injury report should keep the game close.",
-     "reasoning_zh": "聖安東尼奧憑藉客場10勝2敗、+10.6得失分差及較出色的近期進攻，取得些微優勢。不過，波士頓擁有主場優勢、近期防守較佳且傷兵名單更完整，因此比賽預計相當接近。",
-     "odds": 1.69,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.43,
-     "pred_margin": -4.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "With the Cup Final at a neutral venue, Boston's listed home edge largely disappears. San Antonio's superior record, recent offensive efficiency and Wembanyama-led star power outweigh its frontcourt and wing depth losses. Boston's stingy defense and full health keep this close.",
-     "reasoning_zh": "NBA盃決賽在中立場地舉行，塞爾提克名義上的主場優勢幾乎消失。馬刺戰績較佳，近期進攻效率也較高，加上溫班亞瑪領軍的球星實力，足以抵銷鋒線與側翼的輪替傷兵。不過塞爾提克防守紮實、陣容完整，比賽預料會相當接近。",
-     "odds": 1.69,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.4,
-     "pred_margin": -4.0,
-     "pred_total": 218.0,
-     "confidence": "med",
-     "reasoning": "Although the Celtics are fully healthy and the Spurs are missing Keldon Johnson, San Antonio's dominant form (20-5, +10.6 point differential) and Victor Wembanyama's elite production give them a clear edge. In a neutral-site NBA Cup Final, the Spurs' superior offensive efficiency and pace should be enough to overcome Boston's defense.",
-     "reasoning_zh": "雖然塞爾提克全員健康，而馬刺缺少了 Keldon Johnson，但聖安東尼奧近期的統治力（20勝5敗，淨勝分高達 +10.6）以及 Victor Wembanyama 的頂級發揮讓他們佔據優勢。在這場中立場地舉行的季中錦標賽決賽中，馬刺更出色的進攻效率與節奏應能突破波士頓的防線。",
-     "odds": 1.69,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.44,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's elite road record, higher point differential and superior available player ability—led by Wembanyama and Castle—outweigh Boston's health advantage, projecting a narrow Spurs victory in a high-stakes final.",
-     "reasoning_zh": "聖安東尼奧憑藉頂級的客場戰績、更高的淨勝分與更出色的可用球員戰力——由溫班亞馬與卡斯爾領銜——壓過波士頓的健康優勢，預計在這場高張力決賽中以微弱差距勝出。",
-     "odds": 1.69,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.43,
-     "pred_margin": -3.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "San Antonio is the stronger side by record, point differential, recent form, and availability-weighted talent with Wembanyama active, while the Cup final setting reduces any true home-court boost for Boston. Missing roughly 38 rotation minutes trims that edge, so this projects as a close Spurs win rather than a comfortable one.",
-     "reasoning_zh": "馬刺在戰績、淨勝分、近況與加權球員能力上都優於塞爾提克，文班亞馬可出賽，且NBA盃決賽中立場地削弱波士頓的主場優勢。馬刺約少38分鐘輪換時間，優勢因此收窄，預期是一場接近的客隊小勝。",
-     "odds": 1.69,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.42,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's clearly stronger season-long form, elite road record, and Wembanyama's availability give them a ~3-point edge on a neutral Cup Final floor, only partially offset by their depth injuries against a fully healthy Boston roster. Expect a tight, high-intensity final with the Spurs winning narrowly.",
-     "reasoning_zh": "馬刺本季戰績（20勝5敗）、淨勝分與客場戰績（10勝2敗）皆明顯優於塞爾提克，溫班亞瑪與卡斯爾均可出賽，且冠軍賽於中立場地舉行，削弱塞爾提克名義上的主場優勢；雖然馬刺缺少約38分鐘的輪替戰力（Keldon Johnson、Kornet等）而塞爾提克陣容完整，預期仍是一場膠著的比賽，馬刺約以3分小勝。",
-     "odds": 1.69,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
   {
    "game_id": "2026-12-12_MIL@MEM",
    "game_date": "2026-12-12",
@@ -758,9 +627,272 @@
    "models": [],
    "recs": [],
    "hits": null
+  },
+  {
+   "game_id": "2026-12-13_BOS@BKN",
+   "game_date": "2026-12-13",
+   "status": "scheduled",
+   "commence_time": "2026-12-13T20:00:00Z",
+   "tw": "12/13(日) 13:00",
+   "home": "BKN",
+   "away": "BOS",
+   "home_zh": "籃網",
+   "away_zh": "塞爾提克",
+   "home_name": "Brooklyn Nets",
+   "away_name": "Boston Celtics",
+   "home_en": "Nets",
+   "away_en": "Celtics",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-13_TOR@OKC",
+   "game_date": "2026-12-13",
+   "status": "scheduled",
+   "commence_time": "2026-12-13T20:30:00Z",
+   "tw": "12/13(日) 13:30",
+   "home": "OKC",
+   "away": "TOR",
+   "home_zh": "雷霆",
+   "away_zh": "暴龍",
+   "home_name": "Oklahoma City Thunder",
+   "away_name": "Toronto Raptors",
+   "home_en": "Thunder",
+   "away_en": "Raptors",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-13_DET@IND",
+   "game_date": "2026-12-13",
+   "status": "scheduled",
+   "commence_time": "2026-12-13T22:00:00Z",
+   "tw": "12/13(日) 15:00",
+   "home": "IND",
+   "away": "DET",
+   "home_zh": "溜馬",
+   "away_zh": "活塞",
+   "home_name": "Indiana Pacers",
+   "away_name": "Detroit Pistons",
+   "home_en": "Pacers",
+   "away_en": "Pistons",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-13_HOU@CHI",
+   "game_date": "2026-12-13",
+   "status": "scheduled",
+   "commence_time": "2026-12-13T23:00:00Z",
+   "tw": "12/13(日) 16:00",
+   "home": "CHI",
+   "away": "HOU",
+   "home_zh": "公牛",
+   "away_zh": "火箭",
+   "home_name": "Chicago Bulls",
+   "away_name": "Houston Rockets",
+   "home_en": "Bulls",
+   "away_en": "Rockets",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-13_LAC@SAS",
+   "game_date": "2026-12-13",
+   "status": "scheduled",
+   "commence_time": "2026-12-14T00:00:00Z",
+   "tw": "12/13(日) 17:00",
+   "home": "SAS",
+   "away": "LAC",
+   "home_zh": "馬刺",
+   "away_zh": "快艇",
+   "home_name": "San Antonio Spurs",
+   "away_name": "Los Angeles Clippers",
+   "home_en": "Spurs",
+   "away_en": "Clippers",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-13_NOP@SAC",
+   "game_date": "2026-12-13",
+   "status": "scheduled",
+   "commence_time": "2026-12-14T02:00:00Z",
+   "tw": "12/13(日) 19:00",
+   "home": "SAC",
+   "away": "NOP",
+   "home_zh": "國王",
+   "away_zh": "鵜鶘",
+   "home_name": "Sacramento Kings",
+   "away_name": "New Orleans Pelicans",
+   "home_en": "Kings",
+   "away_en": "Pelicans",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-11_SAS@BOS",
+   "game_date": "2026-12-11",
+   "status": "final",
+   "commence_time": "2026-12-12T01:00:00Z",
+   "tw": "12/11(五) 18:00",
+   "home": "BOS",
+   "away": "SAS",
+   "home_zh": "塞爾提克",
+   "away_zh": "馬刺",
+   "home_name": "Boston Celtics",
+   "away_name": "San Antonio Spurs",
+   "home_en": "Celtics",
+   "away_en": "Spurs",
+   "home_score": 94,
+   "away_score": 84,
+   "odds": {
+    "n_books": 8,
+    "fetched_at": "2026-12-12T00:35:17Z",
+    "ml_home": 2.24,
+    "ml_away": 1.69,
+    "spread_line": 2.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89
+   },
+   "consensus": {
+    "home_win_prob": 0.423,
+    "pred_margin": -3.3,
+    "pred_total": 220.0,
+    "agreement": 1.0,
+    "n_models": 6,
+    "fav": "SAS",
+    "fav_zh": "馬刺",
+    "fav_en": "Spurs",
+    "fav_prob": 0.577
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.42,
+     "pred_margin": -3.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's 10-2 road record, +10.6 scoring differential, and superior recent offense give it a narrow edge. Boston's home court, stronger recent defense, and cleaner injury report should keep the game close.",
+     "reasoning_zh": "聖安東尼奧憑藉客場10勝2敗、+10.6得失分差及較出色的近期進攻，取得些微優勢。不過，波士頓擁有主場優勢、近期防守較佳且傷兵名單更完整，因此比賽預計相當接近。",
+     "odds": 1.69,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Claude",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.43,
+     "pred_margin": -4.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "With the Cup Final at a neutral venue, Boston's listed home edge largely disappears. San Antonio's superior record, recent offensive efficiency and Wembanyama-led star power outweigh its frontcourt and wing depth losses. Boston's stingy defense and full health keep this close.",
+     "reasoning_zh": "NBA盃決賽在中立場地舉行，塞爾提克名義上的主場優勢幾乎消失。馬刺戰績較佳，近期進攻效率也較高，加上溫班亞瑪領軍的球星實力，足以抵銷鋒線與側翼的輪替傷兵。不過塞爾提克防守紮實、陣容完整，比賽預料會相當接近。",
+     "odds": 1.69,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.4,
+     "pred_margin": -4.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "Although the Celtics are fully healthy and the Spurs are missing Keldon Johnson, San Antonio's dominant form (20-5, +10.6 point differential) and Victor Wembanyama's elite production give them a clear edge. In a neutral-site NBA Cup Final, the Spurs' superior offensive efficiency and pace should be enough to overcome Boston's defense.",
+     "reasoning_zh": "雖然塞爾提克全員健康，而馬刺缺少了 Keldon Johnson，但聖安東尼奧近期的統治力（20勝5敗，淨勝分高達 +10.6）以及 Victor Wembanyama 的頂級發揮讓他們佔據優勢。在這場中立場地舉行的季中錦標賽決賽中，馬刺更出色的進攻效率與節奏應能突破波士頓的防線。",
+     "odds": 1.69,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.44,
+     "pred_margin": -3.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's elite road record, higher point differential and superior available player ability—led by Wembanyama and Castle—outweigh Boston's health advantage, projecting a narrow Spurs victory in a high-stakes final.",
+     "reasoning_zh": "聖安東尼奧憑藉頂級的客場戰績、更高的淨勝分與更出色的可用球員戰力——由溫班亞馬與卡斯爾領銜——壓過波士頓的健康優勢，預計在這場高張力決賽中以微弱差距勝出。",
+     "odds": 1.69,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Grok",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.43,
+     "pred_margin": -3.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "San Antonio is the stronger side by record, point differential, recent form, and availability-weighted talent with Wembanyama active, while the Cup final setting reduces any true home-court boost for Boston. Missing roughly 38 rotation minutes trims that edge, so this projects as a close Spurs win rather than a comfortable one.",
+     "reasoning_zh": "馬刺在戰績、淨勝分、近況與加權球員能力上都優於塞爾提克，文班亞馬可出賽，且NBA盃決賽中立場地削弱波士頓的主場優勢。馬刺約少38分鐘輪換時間，優勢因此收窄，預期是一場接近的客隊小勝。",
+     "odds": 1.69,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "GLM",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.42,
+     "pred_margin": -3.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's clearly stronger season-long form, elite road record, and Wembanyama's availability give them a ~3-point edge on a neutral Cup Final floor, only partially offset by their depth injuries against a fully healthy Boston roster. Expect a tight, high-intensity final with the Spurs winning narrowly.",
+     "reasoning_zh": "馬刺本季戰績（20勝5敗）、淨勝分與客場戰績（10勝2敗）皆明顯優於塞爾提克，溫班亞瑪與卡斯爾均可出賽，且冠軍賽於中立場地舉行，削弱塞爾提克名義上的主場優勢；雖然馬刺缺少約38分鐘的輪替戰力（Keldon Johnson、Kornet等）而塞爾提克陣容完整，預期仍是一場膠著的比賽，馬刺約以3分小勝。",
+     "odds": 1.69,
+     "result": "LOST",
+     "pnl": -100.0
+    }
+   ],
+   "recs": [],
+   "hits": "0/6"
+  },
   {
    "game_id": "2026-12-10_HOU@LAC",
    "game_date": "2026-12-10",
