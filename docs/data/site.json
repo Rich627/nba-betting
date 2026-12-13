@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:36:12-07:00",
+ "generated_at": "2026-12-13T15:02:19-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,7 +13,7 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 249,
+  "n_predicted_games": 250,
   "n_recs": 51,
   "recs_won": 23,
   "recs_graded": 49,
@@ -410,8 +410,8 @@
    "away_name": "Boston Celtics",
    "home_en": "Nets",
    "away_en": "Celtics",
-   "home_score": 64,
-   "away_score": 58,
+   "home_score": 77,
+   "away_score": 91,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-13T20:05:18Z",
@@ -570,8 +570,8 @@
    "away_name": "Toronto Raptors",
    "home_en": "Thunder",
    "away_en": "Raptors",
-   "home_score": 57,
-   "away_score": 50,
+   "home_score": 68,
+   "away_score": 62,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-13T20:05:18Z",
@@ -734,12 +734,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-13T21:35:17Z",
-    "ml_home": 2.0,
+    "fetched_at": "2026-12-13T22:00:27Z",
+    "ml_home": 2.02,
     "ml_away": 1.83,
     "spread_line": 1.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.93
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.461,
@@ -880,12 +880,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-13T21:35:17Z",
-    "ml_home": 4.33,
+    "fetched_at": "2026-12-13T22:00:27Z",
+    "ml_home": 4.2,
     "ml_away": 1.24,
     "spread_line": 10.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.92
    },
    "consensus": {
     "home_win_prob": 0.193,
@@ -1026,15 +1026,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-13T21:35:17Z",
+    "fetched_at": "2026-12-13T22:00:27Z",
     "ml_home": 1.42,
     "ml_away": 3.0,
-    "spread_line": -6.5,
+    "spread_line": -6.0,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.88
+    "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.681,
+    "pred_margin": 6.9,
+    "pred_total": 221.4,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "SAS",
+    "fav_zh": "馬刺",
+    "fav_en": "Spurs",
+    "fav_prob": 0.681
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.67,
+     "pred_margin": 6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's superior season profile, home performance, and substantial recent efficiency advantage make it the likelier winner against a Clippers team that has struggled badly on the road. The Spurs' injury uncertainty keeps the forecast moderately confident and makes a competitive game more plausible.",
+     "reasoning_zh": "聖安東尼奧憑藉明顯較佳的整季表現、主場戰績與近期效率優勢，面對客場表現低迷的快艇仍是較可能獲勝的一方。不過馬刺傷兵狀況不明，尤其溫班亞瑪與哈波仍列為出賽成疑，因此信心僅為中等，比賽也可能比雙方戰績差距顯示的更接近。",
+     "odds": 1.42,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.68,
+     "pred_margin": 8.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "The Spurs are far stronger on every efficiency measure, and the Clippers have been dreadful on the road and in recent form. Fox's absence and the questionable tags on Wembanyama and Harper add real risk, which keeps this a moderate rather than a heavy favorite.",
+     "reasoning_zh": "馬刺在各項效率數據上都明顯佔優，快艇客場戰績慘淡、近況低迷。不過Fox缺陣，Wembanyama與Harper也是出賽成疑，增加了變數，因此馬刺只是中度看好，而非大幅領先的熱門。",
+     "odds": 1.42,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.68,
+     "pred_margin": 7.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "Despite significant injury concerns for the Spurs, including the confirmed absence of De'Aaron Fox and the questionable status of Victor Wembanyama, the Clippers have been abysmal on the road (1-11). San Antonio's massive net rating advantage and elite defense should be enough to secure a home victory, though the margin may be tighter than usual.",
+     "reasoning_zh": "儘管馬刺面臨嚴重的傷兵問題（確定缺陣的福克斯以及出戰成疑的文班亞馬），但快艇本季客場戰績極糟（1勝11敗）。聖安東尼奧在淨效率值上擁有巨大優勢，且防守頂尖，這足以讓他們在主場拿下勝利，不過分差可能會比平常來得小。",
+     "odds": 1.42,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.68,
+     "pred_margin": 6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's home form and superior net rating give them the edge, but the absence of Fox and Johnson plus Wembanyama's questionable tag narrows the margin. The Clippers' 1-11 road record and poor defense make an upset unlikely if Wembanyama plays.",
+     "reasoning_zh": "聖安東尼奧主場強勢且淨效率較佳，但福克斯與強森缺陣、溫班亞馬出賽成疑縮小差距。快艇客場1勝11負且防守不佳，若溫班亞馬上陣，爆冷機會不高。",
+     "odds": 1.42,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.71,
+     "pred_margin": 7.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's reshuffled starting five still projects as stronger than its season average and its home efficiency remains elite, but the absence of De'Aaron Fox and Keldon Johnson—plus Victor Wembanyama's questionable status—keeps the margin tight against a fully rested Clippers side; ultimately, Los Angeles's dismal road record and porous defense make a Spurs win the most likely outcome.",
+     "reasoning_zh": "聖安東尼奧重組的先發陣容預計仍比季均更強，且主場效率維持頂尖水準，但德阿隆·福克斯與凱爾登·強森的缺陣，加上維克多·溫班亞瑪的出戰疑慮，讓面對充分休息的快艇時勝分差受到壓縮；最終，洛杉磯慘淡的客場戰績與疲弱的防守使馬刺在主場取勝成為最可能結果。",
+     "odds": 1.42,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.68,
+     "pred_margin": 7.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "San Antonio is still the stronger side at home: the efficiency gap and the Clippers' 1-11 road record support a Spurs win even without Fox and Johnson. Questionable status for Wembanyama and Harper, along with the large minute loss, narrows the margin and keeps confidence moderate.",
+     "reasoning_zh": "馬刺即使缺少福克斯與強森，主場效率優勢加上快艇客場1勝11敗，仍支持主隊取勝。文班亞馬與哈珀出賽成疑，且缺陣分鐘數偏高，會壓縮分差並使信心維持在中等。",
+     "odds": 1.42,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.67,
+     "pred_margin": 7.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's elite two-way form and home dominance (10-3, +10.6 differential) comfortably outweigh a badly depleted Clippers road team (1-11 away), even after accounting for the loss of Fox and Keldon Johnson and the questionable tags on Wembanyama and Harper. The injuries and LAC's rest edge narrow the margin from double digits to around 7, but the remaining SAS core (Wembanyama, Castle, Vassell, plus Harris's debut) still holds a clear talent and matchup advantage, keeping the Spurs firmly favored at roughly two-thirds win probability.",
+     "reasoning_zh": "馬刺本季攻守兩端與主場優勢壓倒性領先（主場10-3、淨勝分+10.6），即使失去Fox與Keldon Johnson，且Wembanyama與Harper帶傷疑慮，面對客場僅1勝11敗的快艇仍明顯佔優。傷兵與快艇多一天休息的優勢讓預期分差從兩位數縮小到約7分，但馬刺剩餘主力（Wembanyama、Castle、Vassell，加上Tobias Harris有望 debut）在戰力與對位上仍居上風，勝率約三分之二。",
+     "odds": 1.42,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1056,12 +1172,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-13T21:35:17Z",
-    "ml_home": 2.55,
+    "fetched_at": "2026-12-13T22:00:27Z",
+    "ml_home": 2.57,
     "ml_away": 1.54,
-    "spread_line": 4.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "spread_line": 5.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.92
    },
    "consensus": null,
    "models": [],
