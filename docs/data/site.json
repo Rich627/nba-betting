@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:37:10-07:00",
+ "generated_at": "2026-12-12T19:00:25-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 232,
-   "wins": 155,
-   "pnl": -726.0
+   "bets": 233,
+   "wins": 156,
+   "pnl": -697.0
   },
   {
    "model": "DeepSeek",
-   "bets": 234,
-   "wins": 153,
-   "pnl": -997.0
+   "bets": 235,
+   "wins": 154,
+   "pnl": -968.0
   },
   {
    "model": "Gemini",
-   "bets": 235,
-   "wins": 154,
-   "pnl": -1034.0
+   "bets": 236,
+   "wins": 155,
+   "pnl": -1005.0
   },
   {
    "model": "Grok",
-   "bets": 235,
-   "wins": 152,
-   "pnl": -1136.0
+   "bets": 236,
+   "wins": 153,
+   "pnl": -1107.0
   },
   {
    "model": "GPT",
-   "bets": 236,
-   "wins": 154,
-   "pnl": -1298.0
+   "bets": 237,
+   "wins": 155,
+   "pnl": -1269.0
   },
   {
    "model": "GLM",
-   "bets": 235,
-   "wins": 151,
-   "pnl": -1537.0
+   "bets": 236,
+   "wins": 152,
+   "pnl": -1508.0
   },
   {
    "model": "Kimi",
-   "bets": 235,
-   "wins": 148,
-   "pnl": -1714.0
+   "bets": 236,
+   "wins": 149,
+   "pnl": -1685.0
   }
  ],
  "wallet_history": {
@@ -145,7 +145,7 @@
     -254.0,
     -626.0,
     -726.0,
-    -726.0
+    -697.0
    ],
    "DeepSeek": [
     61.0,
@@ -186,7 +186,7 @@
     -464.0,
     -997.0,
     -997.0,
-    -997.0
+    -968.0
    ],
    "GLM": [
     46.0,
@@ -227,7 +227,7 @@
     -904.0,
     -1437.0,
     -1537.0,
-    -1537.0
+    -1508.0
    ],
    "GPT": [
     61.0,
@@ -268,7 +268,7 @@
     -665.0,
     -1198.0,
     -1298.0,
-    -1298.0
+    -1269.0
    ],
    "Gemini": [
     61.0,
@@ -309,7 +309,7 @@
     -401.0,
     -934.0,
     -1034.0,
-    -1034.0
+    -1005.0
    ],
    "Grok": [
     61.0,
@@ -350,7 +350,7 @@
     -503.0,
     -1036.0,
     -1136.0,
-    -1136.0
+    -1107.0
    ],
    "Kimi": [
     61.0,
@@ -391,7 +391,7 @@
     -901.0,
     -1614.0,
     -1714.0,
-    -1714.0
+    -1685.0
    ]
   }
  },
@@ -410,8 +410,8 @@
    "away_name": "Charlotte Hornets",
    "home_en": "Wizards",
    "away_en": "Hornets",
-   "home_score": 60,
-   "away_score": 57,
+   "home_score": 82,
+   "away_score": 74,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-13T00:00:59Z",
@@ -555,8 +555,8 @@
    "away_name": "Orlando Magic",
    "home_en": "76ers",
    "away_en": "Magic",
-   "home_score": 45,
-   "away_score": 58,
+   "home_score": 52,
+   "away_score": 68,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-13T00:36:54Z",
@@ -701,8 +701,8 @@
    "away_name": "Golden State Warriors",
    "home_en": "Cavaliers",
    "away_en": "Warriors",
-   "home_score": 22,
-   "away_score": 16,
+   "home_score": 41,
+   "away_score": 34,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-13T00:36:54Z",
@@ -836,7 +836,7 @@
   {
    "game_id": "2026-12-12_NYK@MIA",
    "game_date": "2026-12-12",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-13T01:30:00Z",
    "tw": "12/12(六) 18:30",
    "home": "MIA",
@@ -847,8 +847,8 @@
    "away_name": "New York Knicks",
    "home_en": "Heat",
    "away_en": "Knicks",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 17,
+   "away_score": 12,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-13T01:35:38Z",
@@ -1662,8 +1662,8 @@
      "reasoning": "Memphis has the stronger overall profile and a major matchup edge against Milwaukee's weak defense, while Milwaukee's 1-10 road record adds further downside. Injuries narrow the gap, but MEM remains the more likely winner at home.",
      "reasoning_zh": "曼菲斯整體戰績與攻守表現明顯較佳，面對密爾瓦基薄弱的防守也具備顯著對位優勢，而公鹿客場僅1勝10敗更增添風險。傷兵因素縮小了差距，但灰熊在主場仍是較可能獲勝的一方。",
      "odds": 1.29,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 29.0
     },
     {
      "name": "Claude",
@@ -1677,8 +1677,8 @@
      "reasoning": "Memphis holds a large efficiency edge, and Milwaukee is 1-10 on the road with a bottom-tier defense. However, Boozer and Jerome being out, along with Memphis's mediocre home record, temper the margin. The Grizzlies are favored to win by roughly 7-8 points.",
      "reasoning_zh": "灰熊在攻守效率上明顯佔優，公鹿客場僅1勝10敗且防守位居聯盟末段班。不過灰熊少了Boozer與Jerome，主場戰績也只有5勝6敗，壓縮了領先幅度。預期灰熊以約7至8分的差距勝出。",
      "odds": 1.29,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 29.0
     },
     {
      "name": "Gemini",
@@ -1692,8 +1692,8 @@
      "reasoning": "Despite Memphis dealing with injuries to key contributors like Cameron Boozer and Ty Jerome, Milwaukee's abysmal 1-10 road record and porous defense make the Grizzlies clear favorites. The Bucks are also missing starters Kyle Kuzma and Myles Turner, further depleting their frontcourt. With a four-day rest advantage and a massive edge in net rating, Memphis should comfortably handle Milwaukee at home.",
      "reasoning_zh": "儘管灰熊缺少了 Cameron Boozer 和 Ty Jerome 等主力輪替，但公鹿糟糕的客場戰績（1勝10敗）以及破洞百出的防守，讓灰熊依然佔據絕對優勢。公鹿同樣缺少了先發球員 Kyle Kuzma 和 Myles Turner，使得前場戰力受損。加上灰熊擁有四天的充分休息優勢以及淨勝分的巨大差距，他們應能在主場輕鬆擊退公鹿。",
      "odds": 1.29,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 29.0
     },
     {
      "name": "DeepSeek",
@@ -1707,8 +1707,8 @@
      "reasoning": "Memphis is the better team and the lineup/pace data strongly favors them, but their significant injuries keep the margin and confidence moderate. Milwaukee's 1-10 road record and poor defense make an upset unlikely.",
      "reasoning_zh": "灰熊整體戰力與陣容節奏數據明顯佔優，但傷兵較多使勝分與信心僅中等。公鹿客場1勝10敗且防守差，爆冷機率不高。",
      "odds": 1.29,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 29.0
     },
     {
      "name": "Kimi",
@@ -1722,8 +1722,8 @@
      "reasoning": "Memphis holds a massive lineup and pace matchup edge with a +11.2 net rating per 100 possessions, while Milwaukee's league-worst road record (1-10) and porous defense (118.6 DRTG) are overwhelming disadvantages against a well-rested Grizzlies squad.",
      "reasoning_zh": "灰熊在陣容與節奏對位上擁有每100回合+11.2的淨效率優勢，而公鹿聯盟最差的客場戰績（1勝10敗）與糟糕的防守效率（118.6）在面對充分休息的灰熊時處於絕對劣勢。",
      "odds": 1.29,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 29.0
     },
     {
      "name": "Grok",
@@ -1737,8 +1737,8 @@
      "reasoning": "Memphis is the clearly better team by record, net rating, and the lineup matchup (+11.2 per 100), and Milwaukee is 1-10 on the road. Memphis is missing more rotation minutes and is only 5-6 at home, so the margin should be closer to a high-single-digit spread than a blowout, but those absences are not enough to flip the pick.",
      "reasoning_zh": "灰熊在戰績、淨效率與對位模組（每百回合約+11.2）都明顯優於公鹿，且公鹿客場僅1勝10敗。灰熊缺陣分鐘較多、主場戰績也只有5勝6敗，分差應落在高個位數而非大勝，但傷兵仍不足以翻轉勝負。",
      "odds": 1.29,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 29.0
     },
     {
      "name": "GLM",
@@ -1752,12 +1752,12 @@
      "reasoning": "Memphis is vastly superior on the season (+6.3 vs -9.6 differential) and Milwaukee is 1-10 on the road, so even with Boozer and Jerome sidelined the Grizzlies' +11.2 per-100 matchup edge and rest advantage point to a comfortable home win; the injuries only trim the projected margin toward single digits.",
      "reasoning_zh": "灰熊本季整體戰力遠優於公鹿（淨勝分 +6.3 對 -9.6），且公鹿客場僅 1 勝 10 敗；即使 Boozer 與 Ty Jerome 缺陣，灰熊近十場每百回合淨勝 +11.2 的對位優勢加上多休息兩天，仍指向主場穩健取勝，傷兵因素只是讓預期分差縮小至個位數。",
      "odds": 1.29,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 29.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "7/7"
   },
   {
    "game_id": "2026-12-11_SAS@BOS",
