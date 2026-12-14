@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:01:14-07:00",
+ "generated_at": "2026-12-13T23:45:30-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 244,
-   "wins": 162,
-   "pnl": -750.0
+   "bets": 246,
+   "wins": 164,
+   "pnl": -673.0
   },
   {
    "model": "DeepSeek",
-   "bets": 245,
-   "wins": 159,
-   "pnl": -1097.0
+   "bets": 247,
+   "wins": 161,
+   "pnl": -1020.0
   },
   {
    "model": "GPT",
-   "bets": 248,
-   "wins": 161,
-   "pnl": -1322.0
+   "bets": 250,
+   "wins": 163,
+   "pnl": -1245.0
   },
   {
    "model": "Grok",
-   "bets": 247,
-   "wins": 158,
-   "pnl": -1336.0
+   "bets": 249,
+   "wins": 160,
+   "pnl": -1259.0
   },
   {
    "model": "Gemini",
-   "bets": 247,
-   "wins": 159,
-   "pnl": -1444.0
+   "bets": 249,
+   "wins": 161,
+   "pnl": -1367.0
   },
   {
    "model": "GLM",
-   "bets": 247,
-   "wins": 157,
-   "pnl": -1737.0
+   "bets": 249,
+   "wins": 159,
+   "pnl": -1660.0
   },
   {
    "model": "Kimi",
-   "bets": 247,
-   "wins": 154,
-   "pnl": -1862.0
+   "bets": 249,
+   "wins": 156,
+   "pnl": -1785.0
   }
  ],
  "wallet_history": {
@@ -147,7 +147,7 @@
     -626.0,
     -726.0,
     -646.0,
-    -750.0
+    -673.0
    ],
    "DeepSeek": [
     61.0,
@@ -189,7 +189,7 @@
     -997.0,
     -997.0,
     -831.0,
-    -1097.0
+    -1020.0
    ],
    "GLM": [
     46.0,
@@ -231,7 +231,7 @@
     -1437.0,
     -1537.0,
     -1471.0,
-    -1737.0
+    -1660.0
    ],
    "GPT": [
     61.0,
@@ -273,7 +273,7 @@
     -1198.0,
     -1298.0,
     -1256.0,
-    -1322.0
+    -1245.0
    ],
    "Gemini": [
     61.0,
@@ -315,7 +315,7 @@
     -934.0,
     -1034.0,
     -1178.0,
-    -1444.0
+    -1367.0
    ],
    "Grok": [
     61.0,
@@ -357,7 +357,7 @@
     -1036.0,
     -1136.0,
     -1070.0,
-    -1336.0
+    -1259.0
    ],
    "Kimi": [
     61.0,
@@ -399,303 +399,11 @@
     -1614.0,
     -1714.0,
     -1462.0,
-    -1862.0
+    -1785.0
    ]
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026-12-13_LAC@SAS",
-   "game_date": "2026-12-13",
-   "status": "live",
-   "commence_time": "2026-12-14T00:00:00Z",
-   "tw": "12/13(日) 17:00",
-   "home": "SAS",
-   "away": "LAC",
-   "home_zh": "馬刺",
-   "away_zh": "快艇",
-   "home_name": "San Antonio Spurs",
-   "away_name": "Los Angeles Clippers",
-   "home_en": "Spurs",
-   "away_en": "Clippers",
-   "home_score": 81,
-   "away_score": 87,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-14T00:00:26Z",
-    "ml_home": 1.24,
-    "ml_away": 4.32,
-    "spread_line": -10.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
-   },
-   "consensus": {
-    "home_win_prob": 0.764,
-    "pred_margin": 8.7,
-    "pred_total": 218.7,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "SAS",
-    "fav_zh": "馬刺",
-    "fav_en": "Spurs",
-    "fav_prob": 0.764
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.78,
-     "pred_margin": 8.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's superior defense, recent efficiency and home performance make it the more likely winner against a struggling Clippers team. However, the Spurs' 83 minutes of listed absences and the Clippers' extra rest should keep the game closer than the teams' full-season profiles suggest.",
-     "reasoning_zh": "聖安東尼奧憑藉較出色的防守、近期攻守效率與主場表現，面對近況低迷的快艇時勝算較高。不過，馬刺缺陣球員合計每場83分鐘，加上快艇多休息一天，預期比賽差距會比兩隊完整賽季數據所呈現的更小。",
-     "odds": 1.24,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.74,
-     "pred_margin": 8.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's depleted guard rotation narrows the gap, but Wembanyama's presence, Harris's return and the Clippers' dismal road form and recent slide still make the Spurs clear favorites. The injuries argue for a margin slightly below the -9.5 market line.",
-     "reasoning_zh": "馬刺後場傷兵嚴重，縮小了雙方差距，但溫班亞瑪可以出賽、哈里斯復出，加上快艇客場戰績慘淡、近況低迷，馬刺仍是明顯熱門。考量傷病因素，預估分差略小於盤口的-9.5分。",
-     "odds": 1.24,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.76,
-     "pred_margin": 9.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "Despite missing key guards De'Aaron Fox and Dylan Harper, the Spurs remain heavily favored at home against a struggling Clippers team that is 1-11 on the road. Victor Wembanyama's defensive anchor and the overall talent gap should secure a San Antonio victory, though the injuries might keep the margin closer than expected.",
-     "reasoning_zh": "儘管馬刺缺少了主力後衛 De'Aaron Fox 和 Dylan Harper，但面對客場戰績僅 1勝11敗 且近況低迷的快艇，他們在主場依然佔據絕對優勢。Victor Wembanyama 的防守威嚇力與雙方整體的實力差距應能確保聖安東尼奧收下勝利，不過傷兵問題可能會讓分差比預期來得小。",
-     "odds": 1.24,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.78,
-     "pred_margin": 12.0,
-     "pred_total": 218.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's home strength and Wembanyama advantage outweigh their injury absences and LAC's extra rest. The Clippers' road struggles make an upset unlikely, though the shorthanded Spurs may not win by a huge margin.",
-     "reasoning_zh": "馬刺的主場優勢和溫班亞瑪的對位優勢，足以抵銷後場傷兵與快艇多休一天的劣勢。快艇客場僅1勝11敗且防守不佳，爆冷機會低，但馬刺陣容不完整，可能難以大勝。",
-     "odds": 1.24,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.76,
-     "pred_margin": 7.0,
-     "pred_total": 221.0,
-     "confidence": "high",
-     "reasoning": "San Antonio's last-10 per-100 metrics and Wembanyama's elite availability preserve a decisive structural edge over a Clippers team that is 1-11 on the road and has lost nine of its last ten. Los Angeles benefits from fresher legs and San Antonio's significant injury losses, yet the remaining talent and efficiency gaps are too large to overcome.",
-     "reasoning_zh": "聖安東尼奧近10場的每100回合數據與Wembanyama的頂級表現，讓馬刺即使缺少多名主力仍保有決定性的結構優勢；反觀快艇客場僅1勝11敗且近10場吞下9敗。洛杉磯雖在體能與對方傷兵上佔到便宜，但剩餘的戰力與效率落差仍難以翻盤。",
-     "odds": 1.24,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.73,
-     "pred_margin": 8.0,
-     "pred_total": 218.0,
-     "confidence": "med",
-     "reasoning": "San Antonio is still the better side at home: elite record, strong defense, and Wembanyama available against a Clippers team that is 1-11 on the road. Fox, Harper, and Johnson being out, plus Harris's debut, should shrink the margin versus the raw standings, but not enough to flip the pick.",
-     "reasoning_zh": "馬刺主場仍較占優：戰績與防守出色，文班亞馬可出賽，對手快艇客場僅1勝11敗。福克斯、哈珀與強森缺陣，加上哈里斯首度出賽，分差應比戰績差距更接近，但還不足以翻盤。",
-     "odds": 1.24,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.8,
-     "pred_margin": 9.0,
-     "pred_total": 215.0,
-     "confidence": "high",
-     "reasoning": "San Antonio's massive form and matchup edge (20-5, +10.6 differential, strong at home) overwhelms a Clippers side that is 1-11 on the road and 1-9 in its last 10. However, the Spurs missing Fox, Harper and Keldon Johnson (83 mpg) plus coming off an NBA Cup final on shorter rest trims the expected margin to roughly single digits, keeping the win probability around 0.80 rather than higher.",
-     "reasoning_zh": "馬刺本季戰績與淨勝分大幅領先，且主場強勢（尋求主場六連勝），面對客場1勝11敗、近10場1勝9敗的快艇，勝面明顯。不過馬刺缺陣Fox、Harper與Keldon Johnson（合計約83分鐘上場時間），加上剛打完NBA盃冠軍賽、休息較少，預期分數會縮小到個位數，勝率約0.80。",
-     "odds": 1.24,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
-   "game_id": "2026-12-13_NOP@SAC",
-   "game_date": "2026-12-13",
-   "status": "scheduled",
-   "commence_time": "2026-12-14T02:00:00Z",
-   "tw": "12/13(日) 19:00",
-   "home": "SAC",
-   "away": "NOP",
-   "home_zh": "國王",
-   "away_zh": "鵜鶘",
-   "home_name": "Sacramento Kings",
-   "away_name": "New Orleans Pelicans",
-   "home_en": "Kings",
-   "away_en": "Pelicans",
-   "home_score": null,
-   "away_score": null,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-14T01:37:52Z",
-    "ml_home": 2.6,
-    "ml_away": 1.53,
-    "spread_line": 5.0,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
-   },
-   "consensus": {
-    "home_win_prob": 0.353,
-    "pred_margin": -5.9,
-    "pred_total": 226.4,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "NOP",
-    "fav_zh": "鵜鶘",
-    "fav_en": "Pelicans",
-    "fav_prob": 0.647
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "NOP",
-     "pick_zh": "鵜鶘",
-     "pick_en": "Pelicans",
-     "home_win_prob": 0.32,
-     "pred_margin": -6.0,
-     "pred_total": 230.0,
-     "confidence": "med",
-     "reasoning": "New Orleans owns the stronger statistical profile on both season-long and recent efficiency data, and its revamped starting lineup projects favorably. Sacramento's poor home performance and weaker defense make NOP the objective pick, though lineup turnover and both teams' 2-8 last-10 records keep confidence moderate.",
-     "reasoning_zh": "紐奧良在整季表現與近期攻守效率數據上都較佳，重組後的先發陣容評分也更有利。沙加緬度主場戰績低迷且防守較差，因此客觀上看好鵜鶘，但陣容磨合以及兩隊近10戰皆為2勝8敗，使信心僅屬中等。",
-     "odds": 1.53,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "NOP",
-     "pick_zh": "鵜鶘",
-     "pick_en": "Pelicans",
-     "home_win_prob": 0.38,
-     "pred_margin": -5.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "New Orleans has the better point differential, last-10 efficiency and a stronger confirmed starting five after the trade. Sacramento is weak at home and missing Keegan Murray. Trade integration adds some variance, but NOP should win by around 5.",
-     "reasoning_zh": "鵜鶘的分差、近十場攻防效率與交易後的先發陣容都較佳，國王主場戰績疲弱且缺少Keegan Murray。新陣容磨合存在變數，但鵜鶘預計約贏5分。",
-     "odds": 1.53,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "NOP",
-     "pick_zh": "鵜鶘",
-     "pick_en": "Pelicans",
-     "home_win_prob": 0.32,
-     "pred_margin": -7.0,
-     "pred_total": 227.0,
-     "confidence": "med",
-     "reasoning": "The Pelicans have significantly upgraded their roster with the recent acquisitions of Jalen Green and Michael Porter Jr., giving Zion Williamson much-needed offensive support. The Kings are struggling massively with a 3-20 record and a league-worst -12.3 point differential, and the loss of Keegan Murray only makes things harder for them on both ends of the floor. Expect New Orleans to capitalize on their new firepower and secure the road victory.",
-     "reasoning_zh": "鵜鶘最近透過交易獲得 Jalen Green 和 Michael Porter Jr.，大幅提升了先發陣容的進攻火力，也為 Zion Williamson 帶來強大支援。國王本季戰績慘澹（3勝20敗），淨勝分差高達 -12.3，加上主力 Keegan Murray 缺陣，攻防兩端更是雪上加霜。預期鵜鶘能發揮新陣容的優勢，在客場順利收下勝利。",
-     "odds": 1.53,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "NOP",
-     "pick_zh": "鵜鶘",
-     "pick_en": "Pelicans",
-     "home_win_prob": 0.36,
-     "pred_margin": -6.0,
-     "pred_total": 226.0,
-     "confidence": "med",
-     "reasoning": "The data modules favor New Orleans via lineup/pace and player ability, while Sacramento's poor home form and Keegan Murray's absence offset rest parity. Projecting NOP by about 6 points.",
-     "reasoning_zh": "數據模組在陣容節奏與球員能力上偏向紐奧良，且沙加緬度主場戰績差、Keegan Murray 缺陣抵消了休息日平手的因素。預測鵜鶘約贏 6 分。",
-     "odds": 1.53,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "NOP",
-     "pick_zh": "鵜鶘",
-     "pick_en": "Pelicans",
-     "home_win_prob": 0.34,
-     "pred_margin": -6.0,
-     "pred_total": 228.0,
-     "confidence": "med",
-     "reasoning": "Objective metrics favor New Orleans because of better offensive efficiency, a stronger projected starting lineup, and Sacramento’s historically poor home record and bottom-tier defense. The Pelicans also hold a clear per-possession scoring advantage in the lineup matchup.",
-     "reasoning_zh": "客觀數據顯示鵜鶘在進攻效率、先發陣容強度上皆優於國王，加上國王主場戰績慘淡且防守效率墊底，鵜鶘在每百回合對位淨效率上亦明顯佔優，因此看好鵜鶘取勝。",
-     "odds": 1.53,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "NOP",
-     "pick_zh": "鵜鶘",
-     "pick_en": "Pelicans",
-     "home_win_prob": 0.37,
-     "pred_margin": -5.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "Sacramento's season profile is far worse, and the efficiency matchup (net -6.2 per 100) plus a slightly upgraded Pelicans five point to a New Orleans win even on the road. The edge is only moderate: both clubs are 2-8 in their last 10, rest is even, NOP is 3-8 away on a three-game slide, and Green and Porter have yet to start together in this sample.",
-     "reasoning_zh": "國王本季戰績與淨分差明顯較差，效率對位每百回合落後約6.2分，鵜鶘先發紙面也略升，客場仍較有機會取勝。優勢只算中等：兩隊近10場都是2勝8敗、休息日相同，鵜鶘客場3勝8敗且連敗3場，Green與Porter也尚無近期先發樣本。",
-     "odds": 1.53,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "NOP",
-     "pick_zh": "鵜鶘",
-     "pick_en": "Pelicans",
-     "home_win_prob": 0.38,
-     "pred_margin": -6.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "All three quantitative modules favor NOP: better recent per-100 efficiency, a stronger availability-weighted lineup after the trades, and roughly even injury/rest conditions. SAC's home futility (2-12) and the loss of Keegan Murray offset their fresh upset win, so I project NOP by ~6 with a total near 224, though NOP's 3-game slide and new-player integration keep confidence moderate.",
-     "reasoning_zh": "三項量化模組皆偏向鵜鶘：近期每百回合效率較佳、交易後陣容（新增Jalen Green、Michael Porter Jr.）經加權評分優於原先五人，傷兵與休息條件則大致持平。國王主場戰績慘澹（2勝12敗）且失去先發Keegan Murray，雖剛爆冷擊敗灰狼，仍預估鵜鶘約贏6分、總分約224分；但鵜鶘三連敗且新援磨合尚需時間，信心程度為中等。",
-     "odds": 1.53,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
   {
    "game_id": "2026-12-14_TOR@CHA",
    "game_date": "2026-12-14",
@@ -953,9 +661,345 @@
    "models": [],
    "recs": [],
    "hits": null
+  },
+  {
+   "game_id": "2026-12-15_SAS@CLE",
+   "game_date": "2026-12-15",
+   "status": "scheduled",
+   "commence_time": "2026-12-16T01:00:00Z",
+   "tw": "12/15(二) 18:00",
+   "home": "CLE",
+   "away": "SAS",
+   "home_zh": "騎士",
+   "away_zh": "馬刺",
+   "home_name": "Cleveland Cavaliers",
+   "away_name": "San Antonio Spurs",
+   "home_en": "Cavaliers",
+   "away_en": "Spurs",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-15_DEN@POR",
+   "game_date": "2026-12-15",
+   "status": "scheduled",
+   "commence_time": "2026-12-16T04:00:00Z",
+   "tw": "12/15(二) 21:00",
+   "home": "POR",
+   "away": "DEN",
+   "home_zh": "拓荒者",
+   "away_zh": "金塊",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Denver Nuggets",
+   "home_en": "Trail Blazers",
+   "away_en": "Nuggets",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-13_NOP@SAC",
+   "game_date": "2026-12-13",
+   "status": "final",
+   "commence_time": "2026-12-14T02:00:00Z",
+   "tw": "12/13(日) 19:00",
+   "home": "SAC",
+   "away": "NOP",
+   "home_zh": "國王",
+   "away_zh": "鵜鶘",
+   "home_name": "Sacramento Kings",
+   "away_name": "New Orleans Pelicans",
+   "home_en": "Kings",
+   "away_en": "Pelicans",
+   "home_score": 110,
+   "away_score": 122,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-14T01:37:52Z",
+    "ml_home": 2.6,
+    "ml_away": 1.53,
+    "spread_line": 5.0,
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
+   },
+   "consensus": {
+    "home_win_prob": 0.353,
+    "pred_margin": -5.9,
+    "pred_total": 226.4,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "NOP",
+    "fav_zh": "鵜鶘",
+    "fav_en": "Pelicans",
+    "fav_prob": 0.647
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "NOP",
+     "pick_zh": "鵜鶘",
+     "pick_en": "Pelicans",
+     "home_win_prob": 0.32,
+     "pred_margin": -6.0,
+     "pred_total": 230.0,
+     "confidence": "med",
+     "reasoning": "New Orleans owns the stronger statistical profile on both season-long and recent efficiency data, and its revamped starting lineup projects favorably. Sacramento's poor home performance and weaker defense make NOP the objective pick, though lineup turnover and both teams' 2-8 last-10 records keep confidence moderate.",
+     "reasoning_zh": "紐奧良在整季表現與近期攻守效率數據上都較佳，重組後的先發陣容評分也更有利。沙加緬度主場戰績低迷且防守較差，因此客觀上看好鵜鶘，但陣容磨合以及兩隊近10戰皆為2勝8敗，使信心僅屬中等。",
+     "odds": 1.53,
+     "result": "WON",
+     "pnl": 53.0
+    },
+    {
+     "name": "Claude",
+     "pick": "NOP",
+     "pick_zh": "鵜鶘",
+     "pick_en": "Pelicans",
+     "home_win_prob": 0.38,
+     "pred_margin": -5.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "New Orleans has the better point differential, last-10 efficiency and a stronger confirmed starting five after the trade. Sacramento is weak at home and missing Keegan Murray. Trade integration adds some variance, but NOP should win by around 5.",
+     "reasoning_zh": "鵜鶘的分差、近十場攻防效率與交易後的先發陣容都較佳，國王主場戰績疲弱且缺少Keegan Murray。新陣容磨合存在變數，但鵜鶘預計約贏5分。",
+     "odds": 1.53,
+     "result": "WON",
+     "pnl": 53.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "NOP",
+     "pick_zh": "鵜鶘",
+     "pick_en": "Pelicans",
+     "home_win_prob": 0.32,
+     "pred_margin": -7.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "The Pelicans have significantly upgraded their roster with the recent acquisitions of Jalen Green and Michael Porter Jr., giving Zion Williamson much-needed offensive support. The Kings are struggling massively with a 3-20 record and a league-worst -12.3 point differential, and the loss of Keegan Murray only makes things harder for them on both ends of the floor. Expect New Orleans to capitalize on their new firepower and secure the road victory.",
+     "reasoning_zh": "鵜鶘最近透過交易獲得 Jalen Green 和 Michael Porter Jr.，大幅提升了先發陣容的進攻火力，也為 Zion Williamson 帶來強大支援。國王本季戰績慘澹（3勝20敗），淨勝分差高達 -12.3，加上主力 Keegan Murray 缺陣，攻防兩端更是雪上加霜。預期鵜鶘能發揮新陣容的優勢，在客場順利收下勝利。",
+     "odds": 1.53,
+     "result": "WON",
+     "pnl": 53.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "NOP",
+     "pick_zh": "鵜鶘",
+     "pick_en": "Pelicans",
+     "home_win_prob": 0.36,
+     "pred_margin": -6.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "The data modules favor New Orleans via lineup/pace and player ability, while Sacramento's poor home form and Keegan Murray's absence offset rest parity. Projecting NOP by about 6 points.",
+     "reasoning_zh": "數據模組在陣容節奏與球員能力上偏向紐奧良，且沙加緬度主場戰績差、Keegan Murray 缺陣抵消了休息日平手的因素。預測鵜鶘約贏 6 分。",
+     "odds": 1.53,
+     "result": "WON",
+     "pnl": 53.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "NOP",
+     "pick_zh": "鵜鶘",
+     "pick_en": "Pelicans",
+     "home_win_prob": 0.34,
+     "pred_margin": -6.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "Objective metrics favor New Orleans because of better offensive efficiency, a stronger projected starting lineup, and Sacramento’s historically poor home record and bottom-tier defense. The Pelicans also hold a clear per-possession scoring advantage in the lineup matchup.",
+     "reasoning_zh": "客觀數據顯示鵜鶘在進攻效率、先發陣容強度上皆優於國王，加上國王主場戰績慘淡且防守效率墊底，鵜鶘在每百回合對位淨效率上亦明顯佔優，因此看好鵜鶘取勝。",
+     "odds": 1.53,
+     "result": "WON",
+     "pnl": 53.0
+    },
+    {
+     "name": "Grok",
+     "pick": "NOP",
+     "pick_zh": "鵜鶘",
+     "pick_en": "Pelicans",
+     "home_win_prob": 0.37,
+     "pred_margin": -5.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Sacramento's season profile is far worse, and the efficiency matchup (net -6.2 per 100) plus a slightly upgraded Pelicans five point to a New Orleans win even on the road. The edge is only moderate: both clubs are 2-8 in their last 10, rest is even, NOP is 3-8 away on a three-game slide, and Green and Porter have yet to start together in this sample.",
+     "reasoning_zh": "國王本季戰績與淨分差明顯較差，效率對位每百回合落後約6.2分，鵜鶘先發紙面也略升，客場仍較有機會取勝。優勢只算中等：兩隊近10場都是2勝8敗、休息日相同，鵜鶘客場3勝8敗且連敗3場，Green與Porter也尚無近期先發樣本。",
+     "odds": 1.53,
+     "result": "WON",
+     "pnl": 53.0
+    },
+    {
+     "name": "GLM",
+     "pick": "NOP",
+     "pick_zh": "鵜鶘",
+     "pick_en": "Pelicans",
+     "home_win_prob": 0.38,
+     "pred_margin": -6.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "All three quantitative modules favor NOP: better recent per-100 efficiency, a stronger availability-weighted lineup after the trades, and roughly even injury/rest conditions. SAC's home futility (2-12) and the loss of Keegan Murray offset their fresh upset win, so I project NOP by ~6 with a total near 224, though NOP's 3-game slide and new-player integration keep confidence moderate.",
+     "reasoning_zh": "三項量化模組皆偏向鵜鶘：近期每百回合效率較佳、交易後陣容（新增Jalen Green、Michael Porter Jr.）經加權評分優於原先五人，傷兵與休息條件則大致持平。國王主場戰績慘澹（2勝12敗）且失去先發Keegan Murray，雖剛爆冷擊敗灰狼，仍預估鵜鶘約贏6分、總分約224分；但鵜鶘三連敗且新援磨合尚需時間，信心程度為中等。",
+     "odds": 1.53,
+     "result": "WON",
+     "pnl": 53.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
+  {
+   "game_id": "2026-12-13_LAC@SAS",
+   "game_date": "2026-12-13",
+   "status": "final",
+   "commence_time": "2026-12-14T00:00:00Z",
+   "tw": "12/13(日) 17:00",
+   "home": "SAS",
+   "away": "LAC",
+   "home_zh": "馬刺",
+   "away_zh": "快艇",
+   "home_name": "San Antonio Spurs",
+   "away_name": "Los Angeles Clippers",
+   "home_en": "Spurs",
+   "away_en": "Clippers",
+   "home_score": 111,
+   "away_score": 106,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-14T00:00:26Z",
+    "ml_home": 1.24,
+    "ml_away": 4.32,
+    "spread_line": -10.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
+   "consensus": {
+    "home_win_prob": 0.764,
+    "pred_margin": 8.7,
+    "pred_total": 218.7,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "SAS",
+    "fav_zh": "馬刺",
+    "fav_en": "Spurs",
+    "fav_prob": 0.764
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.78,
+     "pred_margin": 8.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's superior defense, recent efficiency and home performance make it the more likely winner against a struggling Clippers team. However, the Spurs' 83 minutes of listed absences and the Clippers' extra rest should keep the game closer than the teams' full-season profiles suggest.",
+     "reasoning_zh": "聖安東尼奧憑藉較出色的防守、近期攻守效率與主場表現，面對近況低迷的快艇時勝算較高。不過，馬刺缺陣球員合計每場83分鐘，加上快艇多休息一天，預期比賽差距會比兩隊完整賽季數據所呈現的更小。",
+     "odds": 1.24,
+     "result": "WON",
+     "pnl": 24.0
+    },
+    {
+     "name": "Claude",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.74,
+     "pred_margin": 8.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's depleted guard rotation narrows the gap, but Wembanyama's presence, Harris's return and the Clippers' dismal road form and recent slide still make the Spurs clear favorites. The injuries argue for a margin slightly below the -9.5 market line.",
+     "reasoning_zh": "馬刺後場傷兵嚴重，縮小了雙方差距，但溫班亞瑪可以出賽、哈里斯復出，加上快艇客場戰績慘淡、近況低迷，馬刺仍是明顯熱門。考量傷病因素，預估分差略小於盤口的-9.5分。",
+     "odds": 1.24,
+     "result": "WON",
+     "pnl": 24.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.76,
+     "pred_margin": 9.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Despite missing key guards De'Aaron Fox and Dylan Harper, the Spurs remain heavily favored at home against a struggling Clippers team that is 1-11 on the road. Victor Wembanyama's defensive anchor and the overall talent gap should secure a San Antonio victory, though the injuries might keep the margin closer than expected.",
+     "reasoning_zh": "儘管馬刺缺少了主力後衛 De'Aaron Fox 和 Dylan Harper，但面對客場戰績僅 1勝11敗 且近況低迷的快艇，他們在主場依然佔據絕對優勢。Victor Wembanyama 的防守威嚇力與雙方整體的實力差距應能確保聖安東尼奧收下勝利，不過傷兵問題可能會讓分差比預期來得小。",
+     "odds": 1.24,
+     "result": "WON",
+     "pnl": 24.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.78,
+     "pred_margin": 12.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's home strength and Wembanyama advantage outweigh their injury absences and LAC's extra rest. The Clippers' road struggles make an upset unlikely, though the shorthanded Spurs may not win by a huge margin.",
+     "reasoning_zh": "馬刺的主場優勢和溫班亞瑪的對位優勢，足以抵銷後場傷兵與快艇多休一天的劣勢。快艇客場僅1勝11敗且防守不佳，爆冷機會低，但馬刺陣容不完整，可能難以大勝。",
+     "odds": 1.24,
+     "result": "WON",
+     "pnl": 24.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.76,
+     "pred_margin": 7.0,
+     "pred_total": 221.0,
+     "confidence": "high",
+     "reasoning": "San Antonio's last-10 per-100 metrics and Wembanyama's elite availability preserve a decisive structural edge over a Clippers team that is 1-11 on the road and has lost nine of its last ten. Los Angeles benefits from fresher legs and San Antonio's significant injury losses, yet the remaining talent and efficiency gaps are too large to overcome.",
+     "reasoning_zh": "聖安東尼奧近10場的每100回合數據與Wembanyama的頂級表現，讓馬刺即使缺少多名主力仍保有決定性的結構優勢；反觀快艇客場僅1勝11敗且近10場吞下9敗。洛杉磯雖在體能與對方傷兵上佔到便宜，但剩餘的戰力與效率落差仍難以翻盤。",
+     "odds": 1.24,
+     "result": "WON",
+     "pnl": 24.0
+    },
+    {
+     "name": "Grok",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.73,
+     "pred_margin": 8.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "San Antonio is still the better side at home: elite record, strong defense, and Wembanyama available against a Clippers team that is 1-11 on the road. Fox, Harper, and Johnson being out, plus Harris's debut, should shrink the margin versus the raw standings, but not enough to flip the pick.",
+     "reasoning_zh": "馬刺主場仍較占優：戰績與防守出色，文班亞馬可出賽，對手快艇客場僅1勝11敗。福克斯、哈珀與強森缺陣，加上哈里斯首度出賽，分差應比戰績差距更接近，但還不足以翻盤。",
+     "odds": 1.24,
+     "result": "WON",
+     "pnl": 24.0
+    },
+    {
+     "name": "GLM",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.8,
+     "pred_margin": 9.0,
+     "pred_total": 215.0,
+     "confidence": "high",
+     "reasoning": "San Antonio's massive form and matchup edge (20-5, +10.6 differential, strong at home) overwhelms a Clippers side that is 1-11 on the road and 1-9 in its last 10. However, the Spurs missing Fox, Harper and Keldon Johnson (83 mpg) plus coming off an NBA Cup final on shorter rest trims the expected margin to roughly single digits, keeping the win probability around 0.80 rather than higher.",
+     "reasoning_zh": "馬刺本季戰績與淨勝分大幅領先，且主場強勢（尋求主場六連勝），面對客場1勝11敗、近10場1勝9敗的快艇，勝面明顯。不過馬刺缺陣Fox、Harper與Keldon Johnson（合計約83分鐘上場時間），加上剛打完NBA盃冠軍賽、休息較少，預期分數會縮小到個位數，勝率約0.80。",
+     "odds": 1.24,
+     "result": "WON",
+     "pnl": 24.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-13_HOU@CHI",
    "game_date": "2026-12-13",
