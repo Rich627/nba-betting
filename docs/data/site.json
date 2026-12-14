@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:39:00-07:00",
+ "generated_at": "2026-12-13T19:01:14-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 242,
+   "bets": 244,
    "wins": 162,
-   "pnl": -550.0
+   "pnl": -750.0
   },
   {
    "model": "DeepSeek",
-   "bets": 243,
-   "wins": 159,
-   "pnl": -897.0
-  },
-  {
-   "model": "Grok",
-   "bets": 245,
-   "wins": 158,
-   "pnl": -1136.0
-  },
-  {
-   "model": "Gemini",
    "bets": 245,
    "wins": 159,
-   "pnl": -1244.0
+   "pnl": -1097.0
   },
   {
    "model": "GPT",
-   "bets": 246,
-   "wins": 160,
+   "bets": 248,
+   "wins": 161,
    "pnl": -1322.0
   },
   {
+   "model": "Grok",
+   "bets": 247,
+   "wins": 158,
+   "pnl": -1336.0
+  },
+  {
+   "model": "Gemini",
+   "bets": 247,
+   "wins": 159,
+   "pnl": -1444.0
+  },
+  {
    "model": "GLM",
-   "bets": 245,
+   "bets": 247,
    "wins": 157,
-   "pnl": -1537.0
+   "pnl": -1737.0
   },
   {
    "model": "Kimi",
-   "bets": 245,
+   "bets": 247,
    "wins": 154,
-   "pnl": -1662.0
+   "pnl": -1862.0
   }
  ],
  "wallet_history": {
@@ -147,7 +147,7 @@
     -626.0,
     -726.0,
     -646.0,
-    -550.0
+    -750.0
    ],
    "DeepSeek": [
     61.0,
@@ -189,7 +189,7 @@
     -997.0,
     -997.0,
     -831.0,
-    -897.0
+    -1097.0
    ],
    "GLM": [
     46.0,
@@ -231,7 +231,7 @@
     -1437.0,
     -1537.0,
     -1471.0,
-    -1537.0
+    -1737.0
    ],
    "GPT": [
     61.0,
@@ -315,7 +315,7 @@
     -934.0,
     -1034.0,
     -1178.0,
-    -1244.0
+    -1444.0
    ],
    "Grok": [
     61.0,
@@ -357,7 +357,7 @@
     -1036.0,
     -1136.0,
     -1070.0,
-    -1136.0
+    -1336.0
    ],
    "Kimi": [
     61.0,
@@ -399,7 +399,7 @@
     -1614.0,
     -1714.0,
     -1462.0,
-    -1662.0
+    -1862.0
    ]
   }
  },
@@ -418,8 +418,8 @@
    "away_name": "Los Angeles Clippers",
    "home_en": "Spurs",
    "away_en": "Clippers",
-   "home_score": 58,
-   "away_score": 70,
+   "home_score": 81,
+   "away_score": 87,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-14T00:00:26Z",
@@ -1005,8 +1005,8 @@
      "reasoning": "Houston holds clear advantages in recent efficiency, lineup strength, health, and season-long scoring differential. Chicago's home-court edge and Houston's 6-4 road record add some upset risk, but the Rockets are still the objective pick.",
      "reasoning_zh": "休士頓在近期攻防效率、先發陣容強度、健康狀況與整季得失分差方面都明顯占優。芝加哥的主場優勢，加上火箭客場僅為6勝4敗，仍帶來一些爆冷風險，但客觀上火箭仍是較合理的選擇。",
      "odds": 1.24,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Claude",
@@ -1020,8 +1020,8 @@
      "reasoning": "Houston holds a large efficiency edge and is fully healthy, while Chicago is without two key rotation players and has a negative point differential. Rest is even, so there is no situational offset. Houston should win by roughly 10-12 points.",
      "reasoning_zh": "火箭效率優勢明顯且陣容完整，公牛則缺少兩名主力輪換球員，淨勝分也是負值。雙方休息天數相同，沒有賽程因素可以抵銷。預期火箭約贏10至12分。",
      "odds": 1.24,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1035,8 +1035,8 @@
      "reasoning": "Houston enters this matchup on a dominant seven-game winning streak with a fully healthy roster, boasting a massive +9.5 point differential. Chicago is struggling at home (4-8) and will be without key rotation players Caleb Wilson and Norman Powell, making it extremely difficult for them to keep pace with the Rockets' potent offense led by Kevin Durant and Alperen Sengun.",
      "reasoning_zh": "火箭目前處於強勢的七連勝，且陣容完全健康，賽季場均勝分差高達 +9.5 分。公牛在主場表現掙扎（4勝8敗），加上缺少了 Caleb Wilson 和 Norman Powell 等關鍵輪替球員，面對由 Kevin Durant 和 Alperen Sengun 領軍的火箭強大火力，公牛將難以抗衡。",
      "odds": 1.24,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -1050,8 +1050,8 @@
      "reasoning": "Houston's superior form, health, and two-way efficiency give them a clear edge, while Chicago is shorthanded and has struggled at home. The projected margin is around double digits, with Houston's defense keeping Chicago below their home average.",
      "reasoning_zh": "火箭狀態、健康狀況及攻守效率均明顯佔優，公牛缺兵少將且主場表現不佳。預期火箭能以雙位數分差取勝，並靠防守壓低公牛得分。",
      "odds": 1.24,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1065,8 +1065,8 @@
      "reasoning": "Houston dominates across every quantitative dimension, including a +13.5 per-100 possession net rating advantage, a fully healthy roster against Chicago's depleted rotation, and a vastly superior record and current form. Chicago's weak home defense and missing key contributors make an upset highly unlikely.",
      "reasoning_zh": "火箭隊在每項量化指標上都佔據壓倒性優勢，包括每百回合淨效率值領先13.5分、陣容完整無缺對上公牛輪替嚴重缺人，以及戰績與近況遠勝對手。公牛主場防守薄弱且缺少關鍵球員，爆冷機會極低。",
      "odds": 1.24,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1080,8 +1080,8 @@
      "reasoning": "Houston is clearly ahead on record, net rating, health, and lineup strength, while Chicago is 4-8 at home and missing two high-minute rotation players. Equal rest and Chicago's 6-4 last-10 stretch argue against a blowout lock, but the Rockets should still win by a comfortable margin on the road.",
      "reasoning_zh": "火箭在戰績、淨效率、健康與先發強度都明顯領先，公牛主場僅4勝8敗，且缺兩名高分鐘輪替。雙方休息相同、公牛近10場6勝4敗，因此未必一面倒，但火箭客場仍應以明顯分差取勝。",
      "odds": 1.24,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1095,12 +1095,12 @@
      "reasoning": "All three quantitative modules favor Houston, who arrive fully healthy on a seven-game win streak with elite recent two-way form (122.1 ORTG last 10), while Chicago is missing roughly 74 minutes per game from Wilson, Powell and Miller. The per-100 matchup gap of -13.5 in Houston's favor projects a comfortable road win around double digits, consistent with the market's +10.5 line.",
      "reasoning_zh": "三項量化模組均指向火箭：休士頓無傷兵且帶著七連勝與近十場頂級攻防（進攻效率122.1）來訪，而公牛缺少威爾森、鮑威爾與米勒合計約74分鐘的輪值戰力。對位模組顯示火箭每百回合淨勝13.5分，預期客場能以約兩位數差距輕鬆取勝，與盤口讓10.5分相符。",
      "odds": 1.24,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "0/7"
   },
   {
    "game_id": "2026-12-13_DET@IND",
@@ -1151,8 +1151,8 @@
      "reasoning": "Detroit has been the better team overall, but its substantially heavier injury burden reduces that advantage. Indiana is a narrow home pick in a close, lower-scoring game, with confidence limited by Haliburton's absence and Detroit's strong road form.",
      "reasoning_zh": "底特律整體表現較佳，但更嚴重的傷兵負擔削弱了原有優勢。印第安納憑藉主場與較佳的人員可用性些微占優，不過哈利伯頓缺陣，加上活塞客場戰績出色，因此信心偏低。",
      "odds": 2.0,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 100.0
     },
     {
      "name": "Claude",
@@ -1166,8 +1166,8 @@
      "reasoning": "Detroit's much better efficiency profile and road form outweigh its heavier injury list, especially since it just routed Philadelphia while short-handed. Indiana is also without Haliburton and sits at 9-15 with a negative differential. This is a narrow lean toward DET.",
      "reasoning_zh": "活塞的攻守效率明顯較佳，客場戰績也很強，足以抵銷較嚴重的傷兵名單，而且他們才剛在陣容不整的情況下大勝76人。溜馬同樣缺少哈利伯頓，戰績9勝15敗且得失分差為負。整體小幅看好活塞。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1181,8 +1181,8 @@
      "reasoning": "Both teams are missing their star playmakers in Haliburton and Cunningham, but Detroit's superior defense and impressive 9-3 road record give them the edge. While the Pistons are dealing with significant frontcourt injuries, Indiana's struggles at home and poor defensive rating make it difficult to trust them.",
      "reasoning_zh": "兩隊都缺少了當家控衛（Haliburton 和 Cunningham），但活塞出色的防守和高達 9勝3敗 的客場戰績讓他們佔據優勢。儘管活塞前場傷兵滿營，溜馬在主場的低迷表現和糟糕的防守效率仍讓人難以看好。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -1196,8 +1196,8 @@
      "reasoning": "Detroit's superior net rating and road performance outweigh their injury losses, while Indiana's offense is severely weakened without Haliburton. The Pistons' defensive edge and matchup advantage suggest a close road win.",
      "reasoning_zh": "底特律較佳的淨效率值與客場戰績抵銷了傷兵損失，而印第安納缺少哈利伯頓後進攻嚴重受創。活塞的防守優勢與對位利多顯示他們能拿下這場客場勝利。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1211,8 +1211,8 @@
      "reasoning": "Although Detroit is missing more minutes, its available rotation has proven capable by routing Philadelphia recently, while Indiana lacks Haliburton and owns a weak 4-6 home record. Detroit's elite road defense (DRTG 107.1) and superior available-player talent edge out Indiana's lighter injury sheet, producing a narrow away victory.",
      "reasoning_zh": "儘管活塞傷兵較多且缺陣時間更長，但其可用陣容近期已證明戰力，剛以大幅優勢擊敗76人；反觀溜馬缺少哈里伯頓，主場戰績僅4勝6負，且剛輸給巫師。活塞頂級的客場防守效率（DRTG 107.1）與較佳的可用球員天賦，讓他們能在客場小勝。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1226,8 +1226,8 @@
      "reasoning": "Detroit’s better net rating, elite road form, and remaining-player edge outweigh Indiana’s home court, but the Pistons’ heavier absences (Cade plus the frontcourt) shrink that gap to a narrow road win.",
      "reasoning_zh": "活塞本季淨效率與客場戰績明顯較佳，現有陣容能力與對位效率仍略占上風；不過缺陣分鐘遠多於溜馬，主場優勢使分差收斂，預期活塞小勝。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1241,12 +1241,12 @@
      "reasoning": "Detroit is clearly the stronger team (15-8, +5.5 diff, 9-3 road) and just won by 17 short-handed, but they lose more minutes to injury (105 vs 61) including Cade Cunningham. With Haliburton also out and Indiana only 4-6 at home, the near-neutral module signals tilt slightly toward Detroit's superior net rating and road form.",
      "reasoning_zh": "活塞整體戰績與淨效率明顯較佳（15勝8敗、淨分差+5.5、客場9勝3敗），且日前在傷兵滿營下仍大勝七六人17分；雖然活塞缺陣分鐘較多（含主將Cade Cunningham），但溜馬同樣少了Haliburton且主場僅4勝6敗，各項訊號接近抵銷後仍略看好活塞客場取勝。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "1/7"
   },
   {
    "game_id": "2026-12-13_TOR@OKC",
