@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:38:51-07:00",
+ "generated_at": "2026-12-14T19:00:22-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -426,8 +426,8 @@
    "away_name": "Toronto Raptors",
    "home_en": "Hornets",
    "away_en": "Raptors",
-   "home_score": 58,
-   "away_score": 57,
+   "home_score": 85,
+   "away_score": 80,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T00:06:52Z",
@@ -572,8 +572,8 @@
    "away_name": "Brooklyn Nets",
    "home_en": "Pistons",
    "away_en": "Nets",
-   "home_score": 52,
-   "away_score": 52,
+   "home_score": 77,
+   "away_score": 72,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T00:06:52Z",
@@ -732,8 +732,8 @@
    "away_name": "Philadelphia 76ers",
    "home_en": "Magic",
    "away_en": "76ers",
-   "home_score": 76,
-   "away_score": 61,
+   "home_score": 101,
+   "away_score": 75,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T00:06:52Z",
@@ -892,8 +892,8 @@
    "away_name": "Washington Wizards",
    "home_en": "Celtics",
    "away_en": "Wizards",
-   "home_score": 61,
-   "away_score": 37,
+   "home_score": 71,
+   "away_score": 47,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T00:35:18Z",
@@ -1038,8 +1038,8 @@
    "away_name": "Miami Heat",
    "home_en": "Bulls",
    "away_en": "Heat",
-   "home_score": 28,
-   "away_score": 21,
+   "home_score": 48,
+   "away_score": 50,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T01:05:19Z",
@@ -1184,8 +1184,8 @@
    "away_name": "Milwaukee Bucks",
    "home_en": "Mavericks",
    "away_en": "Bucks",
-   "home_score": 20,
-   "away_score": 26,
+   "home_score": 46,
+   "away_score": 52,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T01:05:19Z",
@@ -1315,8 +1315,8 @@
    "away_name": "Golden State Warriors",
    "home_en": "Grizzlies",
    "away_en": "Warriors",
-   "home_score": 34,
-   "away_score": 29,
+   "home_score": 63,
+   "away_score": 55,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T01:05:19Z",
@@ -1450,7 +1450,7 @@
   {
    "game_id": "2026-12-14_NYK@HOU",
    "game_date": "2026-12-14",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-15T01:30:00Z",
    "tw": "12/14(一) 18:30",
    "home": "HOU",
@@ -1461,8 +1461,8 @@
    "away_name": "New York Knicks",
    "home_en": "Rockets",
    "away_en": "Knicks",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 11,
+   "away_score": 16,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-15T01:35:18Z",
