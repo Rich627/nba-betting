@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:06:34-07:00",
+ "generated_at": "2026-12-14T17:08:11-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -14,7 +14,7 @@
  "stake": 100,
  "summary": {
   "n_predicted_games": 262,
-  "n_recs": 54,
+  "n_recs": 53,
   "recs_won": 23,
   "recs_graded": 51,
   "recs_pnl": -618.0
@@ -430,12 +430,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
-    "ml_home": 1.88,
-    "ml_away": 1.95,
+    "fetched_at": "2026-12-15T00:06:52Z",
+    "ml_home": 1.86,
+    "ml_away": 2.0,
     "spread_line": -1.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
    },
    "consensus": {
     "home_win_prob": 0.51,
@@ -576,11 +576,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 1.29,
     "ml_away": 3.8,
     "spread_line": -9.0,
-    "spread_home_odds": 1.93,
+    "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
    "consensus": {
@@ -736,7 +736,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 2.1,
     "ml_away": 1.77,
     "spread_line": 2.0,
@@ -896,23 +896,23 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 1.36,
     "ml_away": 3.25,
     "spread_line": -7.5,
-    "spread_home_odds": 1.88,
-    "spread_away_odds": 1.94
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
    },
    "consensus": {
-    "home_win_prob": 0.573,
-    "pred_margin": 2.0,
-    "pred_total": 216.7,
-    "agreement": 0.67,
-    "n_models": 6,
+    "home_win_prob": 0.551,
+    "pred_margin": 1.1,
+    "pred_total": 216.0,
+    "agreement": 0.57,
+    "n_models": 7,
     "fav": "BOS",
     "fav_zh": "塞爾提克",
     "fav_en": "Celtics",
-    "fav_prob": 0.573
+    "fav_prob": 0.551
    },
    "models": [
     {
@@ -920,13 +920,13 @@
      "pick": "BOS",
      "pick_zh": "塞爾提克",
      "pick_en": "Celtics",
-     "home_win_prob": 0.62,
-     "pred_margin": 4.0,
-     "pred_total": 214.0,
+     "home_win_prob": 0.63,
+     "pred_margin": 5.0,
+     "pred_total": 215.0,
      "confidence": "med",
-     "reasoning": "Boston's defense, home record, and substantially better season-long point differential make it the likelier winner. However, Tatum's absence and Boston's back-to-back reduce the expected margin against a fresher Washington lineup led by Anthony Davis and Trae Young.",
-     "reasoning_zh": "波士頓的防守、主場戰績與明顯較佳的球季得失分差，使其仍是較可能獲勝的一方。不過，塔圖姆缺陣加上塞爾提克背靠背出賽，面對休息較充足且由安東尼・戴維斯與崔・楊領軍的華盛頓，預期勝分差會明顯縮小。",
-     "odds": 1.34,
+     "reasoning": "Boston's superior defense, home performance, and overall point differential make it the more likely winner. However, Tatum's absence, depleted depth, and the back-to-back should keep Washington competitive and reduce Boston's expected margin.",
+     "reasoning_zh": "波士頓憑藉較出色的防守、主場表現與整季得失分差，仍是較可能獲勝的一方。不過，塔圖姆缺陣、輪替深度受損，加上背靠背出賽，應會讓華盛頓維持競爭力並縮小波士頓的預期勝分差。",
+     "odds": 1.36,
      "result": null,
      "pnl": null
     },
@@ -935,13 +935,13 @@
      "pick": "BOS",
      "pick_zh": "塞爾提克",
      "pick_en": "Celtics",
-     "home_win_prob": 0.63,
-     "pred_margin": 6.0,
-     "pred_total": 218.0,
-     "confidence": "med",
-     "reasoning": "Boston's large edge in efficiency and its home form still make it the favorite, even without Tatum on the second night of a back-to-back. Those absences and Washington's rest advantage narrow the margin below the -8.5 market spread, so I expect a roughly 6-point Celtics win with real upset risk.",
-     "reasoning_zh": "塞爾提克的攻防效率優勢明顯，加上主場戰績佳，即使背靠背作戰、塔圖姆輪休，仍是看好的一方。但主力缺陣加上巫師休息較充足，分差應會縮小到市場讓分8.5分以內，預估塞爾提克約贏6分，仍有一定爆冷風險。",
-     "odds": 1.34,
+     "home_win_prob": 0.61,
+     "pred_margin": 5.0,
+     "pred_total": 215.0,
+     "confidence": "low",
+     "reasoning": "Boston's season-long quality and home edge (+8.6 differential vs -6.0) still make them the favorite. Losing Tatum, Pritchard and Robinson on the second night of a back-to-back narrows the gap considerably. A modest Celtics win is most likely, and the -7.5 spread looks too generous given the absences.",
+     "reasoning_zh": "塞爾提克整季實力與主場優勢明顯（分差+8.6對巫師的-6.0），仍是較被看好的一方。不過塔圖姆、普理查德與羅賓森缺陣，加上背靠背第二晚，雙方差距大幅縮小。預期塞爾提克小勝，-7.5的讓分在主力缺陣下顯得過多。",
+     "odds": 1.36,
      "result": null,
      "pnl": null
     },
@@ -951,12 +951,27 @@
      "pick_zh": "塞爾提克",
      "pick_en": "Celtics",
      "home_win_prob": 0.62,
-     "pred_margin": 4.0,
-     "pred_total": 218.0,
+     "pred_margin": 6.0,
+     "pred_total": 212.0,
      "confidence": "med",
-     "reasoning": "Although Boston is the superior team and playing at home, they are on a back-to-back and resting Jayson Tatum. Washington has a significant rest advantage and boasts elite talent in Anthony Davis and Trae Young, which should allow them to keep the game highly competitive, even if Boston ultimately relies on its system to pull out a narrow victory.",
-     "reasoning_zh": "儘管波士頓在主場作戰且整體實力較佳，但他們處於背靠背的第二場比賽，且當家球星塔圖姆（Jayson Tatum）輪休。華盛頓擁有明顯的休息優勢，加上戴維斯（Anthony Davis）與楊恩（Trae Young）的頂級天賦，這將使巫師能咬緊比分，即便塞爾提克最終依靠體系險勝。",
-     "odds": 1.34,
+     "reasoning": "Although Boston is on a back-to-back and resting Jayson Tatum, their elite defensive structure and home-court advantage give them the edge. Washington has a significant rest advantage and star power in Anthony Davis and Trae Young, but their poor overall defense and recent offensive struggles make them hard to trust for an outright upset. Boston should grind out a close victory.",
+     "reasoning_zh": "儘管波士頓處於背靠背出賽且讓塔圖姆（Jayson Tatum）輪休，他們頂尖的防守體系與主場優勢仍讓他們佔據上風。華盛頓雖然擁有體能恢復的優勢，且陣中有戴維斯（Anthony Davis）與楊恩（Trae Young）等球星，但他們糟糕的團隊防守與近期進攻端的不穩定，讓人難以看好他們能直接爆冷。預期塞爾提克能在一場拉鋸戰中勝出。",
+     "odds": 1.36,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "WAS",
+     "pick_zh": "巫師",
+     "pick_en": "Wizards",
+     "home_win_prob": 0.42,
+     "pred_margin": -5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Boston is shorthanded and on a back-to-back, while Washington is fresher and has the stronger available top-end talent. The Celtics' home edge and defense should keep it close, but the Wizards have enough to pull off a narrow road win.",
+     "reasoning_zh": "波士頓缺兵少將且背靠背出賽，華盛頓體能較佳且可用球星較強。塞爾提克雖有主場與防守優勢能咬住比分，但巫師有機會在客場小勝。",
+     "odds": 3.25,
      "result": null,
      "pnl": null
     },
@@ -967,11 +982,11 @@
      "pick_en": "Wizards",
      "home_win_prob": 0.44,
      "pred_margin": -4.0,
-     "pred_total": 216.0,
+     "pred_total": 220.0,
      "confidence": "med",
-     "reasoning": "Boston enters shorthanded and fatigued on the second night of a back-to-back without Jayson Tatum and Payton Pritchard, while Washington brings a fresher, more talented available roster led by Anthony Davis and Trae Young, giving the Wizards a slight edge despite the TD Garden environment.",
-     "reasoning_zh": "塞爾提克背靠背出賽，且缺少 Jayson Tatum 與 Payton Pritchard 等主力共計 82 分鐘的輪替深度，體能與戰力明顯受損；反觀巫師以 Anthony Davis 與 Trae Young 領銜，可用陣容的球員能力值（+0.77）優於塞爾提克殘陣（+0.34），加上多一天休息，客隊在客場仍具備小幅勝算優勢。",
-     "odds": 3.41,
+     "reasoning": "Boston enters on a back-to-back without Jayson Tatum, Payton Pritchard and Mitchell Robinson, erasing most of its usual talent advantage. Washington’s confirmed starting five grades higher in same-position z-score, Trae Young and Anthony Davis provide elite creation, and the Wizards hold a significant rest and injury-impact edge, allowing them to steal a road win.",
+     "reasoning_zh": "塞爾提克背靠背出賽，且缺少 Jayson Tatum、Payton Pritchard 與 Mitchell Robinson，大幅削弱原有戰力。巫師先發陣容的相同位置 z-score 更高，Trae Young 與 Anthony Davis 提供頂級進攻火力，加上休息與傷病影響明顯有利客隊，巫師有望在客場爆冷取勝。",
+     "odds": 3.25,
      "result": null,
      "pnl": null
     },
@@ -980,13 +995,13 @@
      "pick": "WAS",
      "pick_zh": "巫師",
      "pick_en": "Wizards",
-     "home_win_prob": 0.44,
+     "home_win_prob": 0.46,
      "pred_margin": -4.0,
-     "pred_total": 220.0,
+     "pred_total": 218.0,
      "confidence": "low",
-     "reasoning": "Season quality and home court still favor Boston, but the highest-confidence, roster-adjusted signals point the other way: Boston is on a back-to-back without Tatum, Pritchard, and Robinson, and its projected starters rate below Washington's Davis-Young group. Team efficiency still favors the Celtics, so this is a thin upset lean rather than a clear Washington win.",
-     "reasoning_zh": "球季戰績與主場優勢仍偏向塞爾提克，但信心最高、且已依今晚可出賽名單調整的訊號相反：塞爾提克背靠背，且缺少Tatum、Pritchard與Robinson，預計先發強度也低於擁有Davis與Young的巫師。球隊效率數據仍利於塞爾提克，因此這只是狹幅爆冷傾向，並非巫師穩贏。",
-     "odds": 3.41,
+     "reasoning": "Boston’s record, defense, and home-court efficiency are clearly better, but tonight’s absences erase most of that gap: Tatum, Pritchard, and Robinson are out and Boston is on a back-to-back. Washington is healthier, better rested, and starts a full-strength group led by Davis and Young, so a narrow road win is the more objective call in a low-confidence toss-up.",
+     "reasoning_zh": "塞爾提克的戰績、防守與主場效率明顯較佳，但今晚缺陣幾乎抹平這項優勢：塔圖姆、普里查德與羅賓森缺席，且塞爾提克打背靠背。巫師較健康、休息較多，戴維斯與特雷·楊領銜完整先發，因此在低把握的五五波裡，客場小勝較符合當下數據。",
+     "odds": 3.25,
      "result": null,
      "pnl": null
     },
@@ -995,32 +1010,18 @@
      "pick": "BOS",
      "pick_zh": "塞爾提克",
      "pick_en": "Celtics",
-     "home_win_prob": 0.69,
-     "pred_margin": 6.0,
-     "pred_total": 214.0,
+     "home_win_prob": 0.68,
+     "pred_margin": 5.0,
+     "pred_total": 213.0,
      "confidence": "med",
-     "reasoning": "Boston is still the clearly better team with home court and a hot streak, so they should win, but resting Tatum plus missing Pritchard and Robinson on a back-to-back removes roughly 8-10 points of margin, while Washington's Davis/Young-led five enters fresher. Expect a Boston win by around 6 rather than the market's 8.5, with a modest total near 214 given BOS's slower pace and depleted creation.",
-     "reasoning_zh": "塞爾提克整體戰力仍明顯較優（淨勝分 +8.6、主場 7 勝 2 敗、五連勝以上），又有主場優勢，理應獲勝；但塔圖姆輪休、普里查德與羅賓遜缺陣合計 82 分鐘，且是背靠背出賽，優勢縮減約 8 到 10 分，而巫師由戴維斯與楊恩領軍、休息兩天體能較佳。預期塞爾提克約贏 6 分而非盤口的 8.5 分，總分約 214。",
-     "odds": 1.34,
+     "reasoning": "Boston's overall team-quality gap (+14.6 point differential) and home-court strength keep them favored, but resting Tatum while missing Pritchard and Robinson on a back-to-back trims the expected margin to roughly five points, closer than the market's -7.5. Washington's Davis/Young star duo and rest edge make an upset plausible but not likely against a hot Celtics squad.",
+     "reasoning_zh": "塞爾提克整季淨勝分領先巫師約14.6分，加上主場7勝2敗與五連勝以上的氣勢，仍是被看好的一方；但塔圖姆輪休、普里查德與羅賓森合計缺陣82分鐘，又是背靠背出賽，預期勝差縮小到約5分，比盤口的-7.5更接近。巫師的安東尼·戴維斯與崔·楊雙星加上多一天休息，有爆冷空間，但機率不高。",
+     "odds": 1.36,
      "result": null,
      "pnl": null
     }
    ],
-   "recs": [
-    {
-     "market": "spread",
-     "pick": "away +8.5",
-     "label": "讓分 巫師 +8.5",
-     "label_en": "Wizards +8.5",
-     "odds": 1.91,
-     "line": 8.5,
-     "edge": null,
-     "confidence": "med",
-     "why": "共識分差 +2.1 vs 盤口 -8.5（差 6.4 分）",
-     "result": null,
-     "pnl": null
-    }
-   ],
+   "recs": [],
    "hits": null
   },
   {
@@ -1041,7 +1042,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 3.69,
     "ml_away": 1.3,
     "spread_line": 8.5,
@@ -1187,7 +1188,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 1.34,
     "ml_away": 3.4,
     "spread_line": -7.0,
@@ -1318,9 +1319,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
-    "ml_home": 1.95,
-    "ml_away": 1.88,
+    "fetched_at": "2026-12-15T00:06:52Z",
+    "ml_home": 1.94,
+    "ml_away": 1.9,
     "spread_line": 1.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -1449,7 +1450,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 1.74,
     "ml_away": 2.15,
     "spread_line": -2.5,
@@ -1595,7 +1596,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 1.83,
     "ml_away": 2.0,
     "spread_line": -1.5,
@@ -1741,7 +1742,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 2.68,
     "ml_away": 1.5,
     "spread_line": 5.0,
@@ -1887,7 +1888,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-15T00:00:27Z",
+    "fetched_at": "2026-12-15T00:06:52Z",
     "ml_home": 1.34,
     "ml_away": 3.35,
     "spread_line": -7.5,
