@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:00:28-07:00",
+ "generated_at": "2026-12-15T08:00:29-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -428,7 +428,15 @@
    "away_en": "Spurs",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-15T15:00:29Z",
+    "ml_home": 2.62,
+    "ml_away": 1.53,
+    "spread_line": 4.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.9
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -450,7 +458,15 @@
    "away_en": "Nuggets",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-15T15:00:29Z",
+    "ml_home": 2.05,
+    "ml_away": 1.8,
+    "spread_line": 1.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.88
+   },
    "consensus": null,
    "models": [],
    "recs": [],
