@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:45:07-07:00",
+ "generated_at": "2026-12-16T07:00:08-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 258,
-   "wins": 171,
-   "pnl": -838.0
+   "bets": 259,
+   "wins": 172,
+   "pnl": -759.0
   },
   {
    "model": "DeepSeek",
-   "bets": 258,
-   "wins": 168,
-   "pnl": -987.0
+   "bets": 259,
+   "wins": 169,
+   "pnl": -908.0
   },
   {
    "model": "Gemini",
-   "bets": 261,
-   "wins": 170,
-   "pnl": -1150.0
+   "bets": 262,
+   "wins": 171,
+   "pnl": -1071.0
   },
   {
    "model": "GPT",
-   "bets": 262,
-   "wins": 171,
-   "pnl": -1226.0
+   "bets": 263,
+   "wins": 172,
+   "pnl": -1147.0
   },
   {
    "model": "GLM",
-   "bets": 261,
-   "wins": 168,
-   "pnl": -1443.0
+   "bets": 262,
+   "wins": 169,
+   "pnl": -1364.0
   },
   {
    "model": "Grok",
-   "bets": 261,
-   "wins": 166,
-   "pnl": -1561.0
+   "bets": 262,
+   "wins": 167,
+   "pnl": -1482.0
   },
   {
    "model": "Kimi",
-   "bets": 261,
-   "wins": 163,
-   "pnl": -1889.0
+   "bets": 262,
+   "wins": 164,
+   "pnl": -1810.0
   }
  ],
  "wallet_history": {
@@ -151,7 +151,7 @@
     -646.0,
     -673.0,
     -895.0,
-    -838.0
+    -759.0
    ],
    "DeepSeek": [
     61.0,
@@ -195,7 +195,7 @@
     -831.0,
     -1020.0,
     -1032.0,
-    -987.0
+    -908.0
    ],
    "GLM": [
     46.0,
@@ -239,7 +239,7 @@
     -1471.0,
     -1660.0,
     -1500.0,
-    -1443.0
+    -1364.0
    ],
    "GPT": [
     61.0,
@@ -283,7 +283,7 @@
     -1256.0,
     -1245.0,
     -1283.0,
-    -1226.0
+    -1147.0
    ],
    "Gemini": [
     61.0,
@@ -327,7 +327,7 @@
     -1178.0,
     -1367.0,
     -1207.0,
-    -1150.0
+    -1071.0
    ],
    "Grok": [
     61.0,
@@ -371,7 +371,7 @@
     -1070.0,
     -1259.0,
     -1618.0,
-    -1561.0
+    -1482.0
    ],
    "Kimi": [
     61.0,
@@ -415,157 +415,11 @@
     -1462.0,
     -1785.0,
     -1946.0,
-    -1889.0
+    -1810.0
    ]
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026-12-15_DEN@POR",
-   "game_date": "2026-12-15",
-   "status": "live",
-   "commence_time": "2026-12-16T04:00:00Z",
-   "tw": "12/15(二) 21:00",
-   "home": "POR",
-   "away": "DEN",
-   "home_zh": "拓荒者",
-   "away_zh": "金塊",
-   "home_name": "Portland Trail Blazers",
-   "away_name": "Denver Nuggets",
-   "home_en": "Trail Blazers",
-   "away_en": "Nuggets",
-   "home_score": 103,
-   "away_score": 115,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-16T03:35:38Z",
-    "ml_home": 2.07,
-    "ml_away": 1.79,
-    "spread_line": 2.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
-   },
-   "consensus": {
-    "home_win_prob": 0.413,
-    "pred_margin": -3.7,
-    "pred_total": 224.6,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "DEN",
-    "fav_zh": "金塊",
-    "fav_en": "Nuggets",
-    "fav_prob": 0.587
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "DEN",
-     "pick_zh": "金塊",
-     "pick_en": "Nuggets",
-     "home_win_prob": 0.42,
-     "pred_margin": -3.0,
-     "pred_total": 227.0,
-     "confidence": "med",
-     "reasoning": "Denver's major availability and starting-lineup advantages outweigh Portland's home edge and favorable recent matchup profile. With equal rest, the healthier Nuggets are more likely to execute late in a close game.",
-     "reasoning_zh": "丹佛在主力健康狀況與先發陣容強度上的明顯優勢，足以壓過波特蘭的主場優勢及近期對戰數據利多。雙方休息天數相同，因此陣容較完整的金塊更可能在接近的比賽中於決勝階段勝出。",
-     "odds": 1.79,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "DEN",
-     "pick_zh": "金塊",
-     "pick_en": "Nuggets",
-     "home_win_prob": 0.46,
-     "pred_margin": -3.0,
-     "pred_total": 227.0,
-     "confidence": "low",
-     "reasoning": "Portland has the better season profile and home court, but losing Lillard and Holiday thins its backcourt against a Denver starting five anchored by Jokić and Murray. That swings a near coin-flip slightly toward Denver.",
-     "reasoning_zh": "拓荒者本季數據較佳且坐擁主場，但缺少里拉德與哈勒戴，後場戰力變薄。金塊先發五人有約基奇與穆雷坐鎮，整體較強，因此在接近五五波的對戰中略為看好金塊。",
-     "odds": 1.79,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "DEN",
-     "pick_zh": "金塊",
-     "pick_en": "Nuggets",
-     "home_win_prob": 0.38,
-     "pred_margin": -5.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "Portland is severely depleted in the backcourt with both Damian Lillard and Jrue Holiday ruled out, stripping them of crucial scoring and perimeter defense. Denver enters the game with their core fully intact, giving Nikola Jokic and Jamal Murray a significant advantage against a struggling Blazers team on a three-game losing streak.",
-     "reasoning_zh": "拓荒者後場嚴重缺兵少將，Damian Lillard 和 Jrue Holiday 雙雙缺陣，大幅削弱了球隊的得分能力與外線防守。金塊則擁有完全健康的核心陣容，Nikola Jokic 和 Jamal Murray 面對處於三連敗低潮的拓荒者將佔據顯著優勢。",
-     "odds": 1.79,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "DEN",
-     "pick_zh": "金塊",
-     "pick_en": "Nuggets",
-     "home_win_prob": 0.39,
-     "pred_margin": -3.0,
-     "pred_total": 223.0,
-     "confidence": "med",
-     "reasoning": "Denver's availability edge with Jokic and Murray, plus Portland missing Lillard and Holiday, outweighs Portland's home court and slightly better recent net rating. The injury module strongly favors Denver, though lineup matchup suggests a close game. Projecting a narrow Denver win.",
-     "reasoning_zh": "丹佛金塊在約基奇與莫瑞領軍下，加上波特蘭拓荒者缺少里拉德與哈勒戴等後場主力，整體可用戰力佔優。雖然拓荒者主場且近期淨效率略佳，但傷兵影響更大，預期金塊小勝。",
-     "odds": 1.79,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "DEN",
-     "pick_zh": "金塊",
-     "pick_en": "Nuggets",
-     "home_win_prob": 0.4,
-     "pred_margin": -4.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "Denver is nearly full strength while Portland is missing 68 minutes per game including stars Damian Lillard and Jrue Holiday, giving the Nuggets a decisive injury edge. Denver's confirmed starting five also holds a sizable advantage in same-position z-score (+0.92 vs +0.48), outweighing Portland's home-court matchup.",
-     "reasoning_zh": "丹佛陣容近乎完整，而波特蘭缺少包含達米安·里拉德與朱·哈勒戴在內的68分鐘輪替戰力，使金塊在傷兵層面取得決定性優勢；此外金塊先發五虎的球員能力z-score（+0.92）明顯高於拓荒者（+0.48），足以抵銷主場對位劣勢。",
-     "odds": 1.79,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "DEN",
-     "pick_zh": "金塊",
-     "pick_en": "Nuggets",
-     "home_win_prob": 0.42,
-     "pred_margin": -4.0,
-     "pred_total": 226.0,
-     "confidence": "med",
-     "reasoning": "Portland’s injury load is the highest-confidence edge: Lillard, Holiday and other absences dwarf Denver’s loss of a negative-impact wing, while Jokic and Murray are both starting. Home court, Portland’s better season differential and defensive rating, and a lineup matchup that still leans slightly to the Blazers keep this from a blowout. Even rest and identical 5-5 last-10 form support a modest Denver road win.",
-     "reasoning_zh": "拓荒者傷兵是信心最高的優勢：里拉德、霍勒迪等人缺陣分鐘遠多於金塊僅缺一名貢獻為負的側翼，而約基奇與穆雷都先發。主場、較佳的賽季淨勝分與防守效率，以及對位模組仍略偏波特蘭，使比賽不致一面倒。雙方休息相同、近十場皆五勝五敗，因此小幅看好金塊客場取勝。",
-     "odds": 1.79,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "DEN",
-     "pick_zh": "金塊",
-     "pick_en": "Nuggets",
-     "home_win_prob": 0.42,
-     "pred_margin": -4.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "The decisive edge is the injury differential: Portland is without 68 minutes of rotation (including Lillard and Holiday) while Denver is near full strength with a stronger confirmed five led by Jokić and Murray. Portland's elite recent defense and home court keep it close, but the Nuggets' talent and depth advantage should prevail on the road.",
-     "reasoning_zh": "關鍵在於傷兵差距：拓荒者缺陣約68分鐘的輪替（含里拉德與哈勒戴），而金塊近乎完整，先發五人由約基奇與穆雷領軍且強度更高。拓荒者近期防守頂級加上主場優勢能讓比賽保持接近，但金塊的戰力與板凳深度優勢應能在客場取勝。",
-     "odds": 1.79,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
   {
    "game_id": "2026-12-16_WAS@BOS",
    "game_date": "2026-12-16",
@@ -1008,6 +862,152 @@
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-15_DEN@POR",
+   "game_date": "2026-12-15",
+   "status": "final",
+   "commence_time": "2026-12-16T04:00:00Z",
+   "tw": "12/15(二) 21:00",
+   "home": "POR",
+   "away": "DEN",
+   "home_zh": "拓荒者",
+   "away_zh": "金塊",
+   "home_name": "Portland Trail Blazers",
+   "away_name": "Denver Nuggets",
+   "home_en": "Trail Blazers",
+   "away_en": "Nuggets",
+   "home_score": 111,
+   "away_score": 120,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-16T03:35:38Z",
+    "ml_home": 2.07,
+    "ml_away": 1.79,
+    "spread_line": 2.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
+   "consensus": {
+    "home_win_prob": 0.413,
+    "pred_margin": -3.7,
+    "pred_total": 224.6,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "DEN",
+    "fav_zh": "金塊",
+    "fav_en": "Nuggets",
+    "fav_prob": 0.587
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.42,
+     "pred_margin": -3.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "Denver's major availability and starting-lineup advantages outweigh Portland's home edge and favorable recent matchup profile. With equal rest, the healthier Nuggets are more likely to execute late in a close game.",
+     "reasoning_zh": "丹佛在主力健康狀況與先發陣容強度上的明顯優勢，足以壓過波特蘭的主場優勢及近期對戰數據利多。雙方休息天數相同，因此陣容較完整的金塊更可能在接近的比賽中於決勝階段勝出。",
+     "odds": 1.79,
+     "result": "WON",
+     "pnl": 79.0
+    },
+    {
+     "name": "Claude",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.46,
+     "pred_margin": -3.0,
+     "pred_total": 227.0,
+     "confidence": "low",
+     "reasoning": "Portland has the better season profile and home court, but losing Lillard and Holiday thins its backcourt against a Denver starting five anchored by Jokić and Murray. That swings a near coin-flip slightly toward Denver.",
+     "reasoning_zh": "拓荒者本季數據較佳且坐擁主場，但缺少里拉德與哈勒戴，後場戰力變薄。金塊先發五人有約基奇與穆雷坐鎮，整體較強，因此在接近五五波的對戰中略為看好金塊。",
+     "odds": 1.79,
+     "result": "WON",
+     "pnl": 79.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.38,
+     "pred_margin": -5.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Portland is severely depleted in the backcourt with both Damian Lillard and Jrue Holiday ruled out, stripping them of crucial scoring and perimeter defense. Denver enters the game with their core fully intact, giving Nikola Jokic and Jamal Murray a significant advantage against a struggling Blazers team on a three-game losing streak.",
+     "reasoning_zh": "拓荒者後場嚴重缺兵少將，Damian Lillard 和 Jrue Holiday 雙雙缺陣，大幅削弱了球隊的得分能力與外線防守。金塊則擁有完全健康的核心陣容，Nikola Jokic 和 Jamal Murray 面對處於三連敗低潮的拓荒者將佔據顯著優勢。",
+     "odds": 1.79,
+     "result": "WON",
+     "pnl": 79.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.39,
+     "pred_margin": -3.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "Denver's availability edge with Jokic and Murray, plus Portland missing Lillard and Holiday, outweighs Portland's home court and slightly better recent net rating. The injury module strongly favors Denver, though lineup matchup suggests a close game. Projecting a narrow Denver win.",
+     "reasoning_zh": "丹佛金塊在約基奇與莫瑞領軍下，加上波特蘭拓荒者缺少里拉德與哈勒戴等後場主力，整體可用戰力佔優。雖然拓荒者主場且近期淨效率略佳，但傷兵影響更大，預期金塊小勝。",
+     "odds": 1.79,
+     "result": "WON",
+     "pnl": 79.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.4,
+     "pred_margin": -4.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Denver is nearly full strength while Portland is missing 68 minutes per game including stars Damian Lillard and Jrue Holiday, giving the Nuggets a decisive injury edge. Denver's confirmed starting five also holds a sizable advantage in same-position z-score (+0.92 vs +0.48), outweighing Portland's home-court matchup.",
+     "reasoning_zh": "丹佛陣容近乎完整，而波特蘭缺少包含達米安·里拉德與朱·哈勒戴在內的68分鐘輪替戰力，使金塊在傷兵層面取得決定性優勢；此外金塊先發五虎的球員能力z-score（+0.92）明顯高於拓荒者（+0.48），足以抵銷主場對位劣勢。",
+     "odds": 1.79,
+     "result": "WON",
+     "pnl": 79.0
+    },
+    {
+     "name": "Grok",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.42,
+     "pred_margin": -4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Portland’s injury load is the highest-confidence edge: Lillard, Holiday and other absences dwarf Denver’s loss of a negative-impact wing, while Jokic and Murray are both starting. Home court, Portland’s better season differential and defensive rating, and a lineup matchup that still leans slightly to the Blazers keep this from a blowout. Even rest and identical 5-5 last-10 form support a modest Denver road win.",
+     "reasoning_zh": "拓荒者傷兵是信心最高的優勢：里拉德、霍勒迪等人缺陣分鐘遠多於金塊僅缺一名貢獻為負的側翼，而約基奇與穆雷都先發。主場、較佳的賽季淨勝分與防守效率，以及對位模組仍略偏波特蘭，使比賽不致一面倒。雙方休息相同、近十場皆五勝五敗，因此小幅看好金塊客場取勝。",
+     "odds": 1.79,
+     "result": "WON",
+     "pnl": 79.0
+    },
+    {
+     "name": "GLM",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.42,
+     "pred_margin": -4.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "The decisive edge is the injury differential: Portland is without 68 minutes of rotation (including Lillard and Holiday) while Denver is near full strength with a stronger confirmed five led by Jokić and Murray. Portland's elite recent defense and home court keep it close, but the Nuggets' talent and depth advantage should prevail on the road.",
+     "reasoning_zh": "關鍵在於傷兵差距：拓荒者缺陣約68分鐘的輪替（含里拉德與哈勒戴），而金塊近乎完整，先發五人由約基奇與穆雷領軍且強度更高。拓荒者近期防守頂級加上主場優勢能讓比賽保持接近，但金塊的戰力與板凳深度優勢應能在客場取勝。",
+     "odds": 1.79,
+     "result": "WON",
+     "pnl": 79.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-15_SAS@CLE",
    "game_date": "2026-12-15",
