@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:37:20-07:00",
+ "generated_at": "2026-12-15T23:45:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 257,
-   "wins": 170,
-   "pnl": -895.0
+   "bets": 258,
+   "wins": 171,
+   "pnl": -838.0
   },
   {
    "model": "DeepSeek",
-   "bets": 257,
-   "wins": 167,
-   "pnl": -1032.0
+   "bets": 258,
+   "wins": 168,
+   "pnl": -987.0
   },
   {
    "model": "Gemini",
-   "bets": 260,
-   "wins": 169,
-   "pnl": -1207.0
+   "bets": 261,
+   "wins": 170,
+   "pnl": -1150.0
   },
   {
    "model": "GPT",
-   "bets": 261,
-   "wins": 170,
-   "pnl": -1283.0
+   "bets": 262,
+   "wins": 171,
+   "pnl": -1226.0
   },
   {
    "model": "GLM",
-   "bets": 260,
-   "wins": 167,
-   "pnl": -1500.0
+   "bets": 261,
+   "wins": 168,
+   "pnl": -1443.0
   },
   {
    "model": "Grok",
-   "bets": 260,
-   "wins": 165,
-   "pnl": -1618.0
+   "bets": 261,
+   "wins": 166,
+   "pnl": -1561.0
   },
   {
    "model": "Kimi",
-   "bets": 260,
-   "wins": 162,
-   "pnl": -1946.0
+   "bets": 261,
+   "wins": 163,
+   "pnl": -1889.0
   }
  ],
  "wallet_history": {
@@ -151,7 +151,7 @@
     -646.0,
     -673.0,
     -895.0,
-    -895.0
+    -838.0
    ],
    "DeepSeek": [
     61.0,
@@ -195,7 +195,7 @@
     -831.0,
     -1020.0,
     -1032.0,
-    -1032.0
+    -987.0
    ],
    "GLM": [
     46.0,
@@ -239,7 +239,7 @@
     -1471.0,
     -1660.0,
     -1500.0,
-    -1500.0
+    -1443.0
    ],
    "GPT": [
     61.0,
@@ -283,7 +283,7 @@
     -1256.0,
     -1245.0,
     -1283.0,
-    -1283.0
+    -1226.0
    ],
    "Gemini": [
     61.0,
@@ -327,7 +327,7 @@
     -1178.0,
     -1367.0,
     -1207.0,
-    -1207.0
+    -1150.0
    ],
    "Grok": [
     61.0,
@@ -371,7 +371,7 @@
     -1070.0,
     -1259.0,
     -1618.0,
-    -1618.0
+    -1561.0
    ],
    "Kimi": [
     61.0,
@@ -415,161 +415,15 @@
     -1462.0,
     -1785.0,
     -1946.0,
-    -1946.0
+    -1889.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-12-15_SAS@CLE",
-   "game_date": "2026-12-15",
-   "status": "live",
-   "commence_time": "2026-12-16T01:00:00Z",
-   "tw": "12/15(二) 18:00",
-   "home": "CLE",
-   "away": "SAS",
-   "home_zh": "騎士",
-   "away_zh": "馬刺",
-   "home_name": "Cleveland Cavaliers",
-   "away_name": "San Antonio Spurs",
-   "home_en": "Cavaliers",
-   "away_en": "Spurs",
-   "home_score": 108,
-   "away_score": 105,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-16T00:38:07Z",
-    "ml_home": 2.52,
-    "ml_away": 1.57,
-    "spread_line": 4.5,
-    "spread_home_odds": 1.89,
-    "spread_away_odds": 1.93
-   },
-   "consensus": {
-    "home_win_prob": 0.354,
-    "pred_margin": -6.7,
-    "pred_total": 224.7,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "SAS",
-    "fav_zh": "馬刺",
-    "fav_en": "Spurs",
-    "fav_prob": 0.646
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.38,
-     "pred_margin": -5.0,
-     "pred_total": 229.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's elite defense, road performance, and stronger available starting five give it the edge over a Cleveland team that has lost eight of its last 10. The Spurs' extensive backcourt and depth absences reduce the margin and keep confidence moderate.",
-     "reasoning_zh": "聖安東尼奧憑藉頂尖防守、出色客場表現，以及較強的現有先發陣容，面對近10場輸掉8場的克里夫蘭仍占上風。不過馬刺後場與板凳戰力傷缺嚴重，會縮小雙方差距，因此信心僅為中等。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.42,
-     "pred_margin": -4.0,
-     "pred_total": 226.0,
-     "confidence": "low",
-     "reasoning": "San Antonio is far better on efficiency and point differential, and Wembanyama is in elite form. Heavy backcourt absences and Cleveland's rest edge narrow the gap. Cleveland's poor recent form still leaves the Spurs as modest favorites.",
-     "reasoning_zh": "馬刺在效率與淨勝分上大幅領先，溫班亞瑪狀態極佳。不過後場多人缺陣，加上騎士休息較充足，縮小了差距。騎士近況低迷，馬刺仍小幅看好。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.38,
-     "pred_margin": -6.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "Despite the Spurs missing key guards like De'Aaron Fox and Dylan Harper, Victor Wembanyama's dominant interior presence and San Antonio's elite defense (106.1 DRTG) give them a distinct edge. The Cavaliers are mired in a slump, losing eight of their last ten games while struggling defensively, making it difficult to back them even with a rest and health advantage. San Antonio's system and superstar power should be enough to secure a road victory.",
-     "reasoning_zh": "儘管馬刺缺少了福克斯（De'Aaron Fox）和哈珀（Dylan Harper）等關鍵後衛，文班亞馬（Victor Wembanyama）在禁區的統治力以及球隊出色的防守（防守效率值 106.1）仍讓他們佔據優勢。騎士近期陷入低潮，過去 10 場吞下 8 敗且防守端漏洞百出，即使擁有體能與健康優勢也很難被看好。馬刺的體系與球星主宰力應足以讓他們在客場帶走勝利。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.33,
-     "pred_margin": -6.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's superior net rating and Wembanyama-led lineup should overcome the backcourt absences, while Cleveland's slump and 118.5 defensive rating make an upset unlikely.",
-     "reasoning_zh": "馬刺在淨效率與以Wembanyama為首的陣容對位佔優，應能克服後場缺陣；騎士近期低迷且防守效率118.5，爆冷機會較低。",
-     "odds": 1.45,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.24,
-     "pred_margin": -14.0,
-     "pred_total": 224.0,
-     "confidence": "high",
-     "reasoning": "Despite Clevelands rest and injury-availability advantage, San Antonios massive per-100 efficiency margin (net -14.5) and superior starting-five strength (+1.08) overwhelm the Cavaliers porous defense and 2-8 slump. Wembanyamas elite recent form supports an objective road win even with significant rotation minutes lost.",
-     "reasoning_zh": "儘管騎士在休息與傷病可用性上佔優，馬刺每百回合高達 -14.5 的效率差與先發戰力（+1.08）仍壓過騎士低迷的防守與近 10 戰 2 勝的劣勢；溫班亞馬近期 46 分的頂尖表現也支持馬刺客場取勝。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.35,
-     "pred_margin": -7.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "San Antonio is still the better side even without Fox, Harper, and Johnson: a 21-5 record, elite defense, and a Wembanyama-led starting five outweigh Cleveland's extra rest and the Spurs' missing minutes. Cleveland's 2-8 last-10 slump and weak defense point to a Spurs road win by about seven.",
-     "reasoning_zh": "即使缺少 Fox、Harper 與 Johnson，馬刺仍是較強的一方：21勝5敗、精英防守，以及由 Wembanyama 領軍的先發，足以抵銷騎士較多的休息與馬刺缺陣分鐘。騎士近10場2勝8敗且防守偏弱，預期馬刺客場以約7分勝出。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.38,
-     "pred_margin": -5.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's superior two-way form (113.4/106.1 per-100 last 10) and Wembanyama's dominance outweigh their heavy backcourt injuries, while Cleveland's slump (2-8, three straight losses, weak recent defense) and Mobley's illness-clouded return limit their upside despite home court and fresher legs. Expect a competitive, moderate-paced game with SAS winning by roughly five.",
-     "reasoning_zh": "馬刺近十場攻守表現優異（每百回合113.4/106.1），加上溫班亞瑪的宰制力，足以抵銷後場大量傷兵（Fox、Harper、Keldon Johnson缺陣）的影響；騎士近況低迷（近十場2勝8敗、三連敗、近期防守不佳），即使有主場與多一天休息、Mobley帶傷迴歸，仍難以扭轉頹勢。預期比賽具競爭性、節奏中等，馬刺約以五分之差取勝。",
-     "odds": 1.57,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
    "game_id": "2026-12-15_DEN@POR",
    "game_date": "2026-12-15",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-16T04:00:00Z",
    "tw": "12/15(二) 21:00",
    "home": "POR",
@@ -580,8 +434,8 @@
    "away_name": "Denver Nuggets",
    "home_en": "Trail Blazers",
    "away_en": "Nuggets",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 103,
+   "away_score": 115,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-16T03:35:38Z",
@@ -1085,9 +939,221 @@
    "models": [],
    "recs": [],
    "hits": null
+  },
+  {
+   "game_id": "2026-12-17_POR@IND",
+   "game_date": "2026-12-17",
+   "status": "scheduled",
+   "commence_time": "2026-12-18T00:00:00Z",
+   "tw": "12/17(四) 17:00",
+   "home": "IND",
+   "away": "POR",
+   "home_zh": "溜馬",
+   "away_zh": "拓荒者",
+   "home_name": "Indiana Pacers",
+   "away_name": "Portland Trail Blazers",
+   "home_en": "Pacers",
+   "away_en": "Trail Blazers",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-17_DAL@PHI",
+   "game_date": "2026-12-17",
+   "status": "scheduled",
+   "commence_time": "2026-12-18T00:00:00Z",
+   "tw": "12/17(四) 17:00",
+   "home": "PHI",
+   "away": "DAL",
+   "home_zh": "76人",
+   "away_zh": "獨行俠",
+   "home_name": "Philadelphia 76ers",
+   "away_name": "Dallas Mavericks",
+   "home_en": "76ers",
+   "away_en": "Mavericks",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-17_ATL@DEN",
+   "game_date": "2026-12-17",
+   "status": "scheduled",
+   "commence_time": "2026-12-18T02:00:00Z",
+   "tw": "12/17(四) 19:00",
+   "home": "DEN",
+   "away": "ATL",
+   "home_zh": "金塊",
+   "away_zh": "老鷹",
+   "home_name": "Denver Nuggets",
+   "away_name": "Atlanta Hawks",
+   "home_en": "Nuggets",
+   "away_en": "Hawks",
+   "home_score": null,
+   "away_score": null,
+   "odds": null,
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-15_SAS@CLE",
+   "game_date": "2026-12-15",
+   "status": "final",
+   "commence_time": "2026-12-16T01:00:00Z",
+   "tw": "12/15(二) 18:00",
+   "home": "CLE",
+   "away": "SAS",
+   "home_zh": "騎士",
+   "away_zh": "馬刺",
+   "home_name": "Cleveland Cavaliers",
+   "away_name": "San Antonio Spurs",
+   "home_en": "Cavaliers",
+   "away_en": "Spurs",
+   "home_score": 113,
+   "away_score": 117,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-16T00:38:07Z",
+    "ml_home": 2.52,
+    "ml_away": 1.57,
+    "spread_line": 4.5,
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
+   },
+   "consensus": {
+    "home_win_prob": 0.354,
+    "pred_margin": -6.7,
+    "pred_total": 224.7,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "SAS",
+    "fav_zh": "馬刺",
+    "fav_en": "Spurs",
+    "fav_prob": 0.646
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.38,
+     "pred_margin": -5.0,
+     "pred_total": 229.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's elite defense, road performance, and stronger available starting five give it the edge over a Cleveland team that has lost eight of its last 10. The Spurs' extensive backcourt and depth absences reduce the margin and keep confidence moderate.",
+     "reasoning_zh": "聖安東尼奧憑藉頂尖防守、出色客場表現，以及較強的現有先發陣容，面對近10場輸掉8場的克里夫蘭仍占上風。不過馬刺後場與板凳戰力傷缺嚴重，會縮小雙方差距，因此信心僅為中等。",
+     "odds": 1.57,
+     "result": "WON",
+     "pnl": 57.0
+    },
+    {
+     "name": "Claude",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.42,
+     "pred_margin": -4.0,
+     "pred_total": 226.0,
+     "confidence": "low",
+     "reasoning": "San Antonio is far better on efficiency and point differential, and Wembanyama is in elite form. Heavy backcourt absences and Cleveland's rest edge narrow the gap. Cleveland's poor recent form still leaves the Spurs as modest favorites.",
+     "reasoning_zh": "馬刺在效率與淨勝分上大幅領先，溫班亞瑪狀態極佳。不過後場多人缺陣，加上騎士休息較充足，縮小了差距。騎士近況低迷，馬刺仍小幅看好。",
+     "odds": 1.57,
+     "result": "WON",
+     "pnl": 57.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.38,
+     "pred_margin": -6.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Despite the Spurs missing key guards like De'Aaron Fox and Dylan Harper, Victor Wembanyama's dominant interior presence and San Antonio's elite defense (106.1 DRTG) give them a distinct edge. The Cavaliers are mired in a slump, losing eight of their last ten games while struggling defensively, making it difficult to back them even with a rest and health advantage. San Antonio's system and superstar power should be enough to secure a road victory.",
+     "reasoning_zh": "儘管馬刺缺少了福克斯（De'Aaron Fox）和哈珀（Dylan Harper）等關鍵後衛，文班亞馬（Victor Wembanyama）在禁區的統治力以及球隊出色的防守（防守效率值 106.1）仍讓他們佔據優勢。騎士近期陷入低潮，過去 10 場吞下 8 敗且防守端漏洞百出，即使擁有體能與健康優勢也很難被看好。馬刺的體系與球星主宰力應足以讓他們在客場帶走勝利。",
+     "odds": 1.57,
+     "result": "WON",
+     "pnl": 57.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.33,
+     "pred_margin": -6.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's superior net rating and Wembanyama-led lineup should overcome the backcourt absences, while Cleveland's slump and 118.5 defensive rating make an upset unlikely.",
+     "reasoning_zh": "馬刺在淨效率與以Wembanyama為首的陣容對位佔優，應能克服後場缺陣；騎士近期低迷且防守效率118.5，爆冷機會較低。",
+     "odds": 1.45,
+     "result": "WON",
+     "pnl": 45.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.24,
+     "pred_margin": -14.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "Despite Clevelands rest and injury-availability advantage, San Antonios massive per-100 efficiency margin (net -14.5) and superior starting-five strength (+1.08) overwhelm the Cavaliers porous defense and 2-8 slump. Wembanyamas elite recent form supports an objective road win even with significant rotation minutes lost.",
+     "reasoning_zh": "儘管騎士在休息與傷病可用性上佔優，馬刺每百回合高達 -14.5 的效率差與先發戰力（+1.08）仍壓過騎士低迷的防守與近 10 戰 2 勝的劣勢；溫班亞馬近期 46 分的頂尖表現也支持馬刺客場取勝。",
+     "odds": 1.57,
+     "result": "WON",
+     "pnl": 57.0
+    },
+    {
+     "name": "Grok",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.35,
+     "pred_margin": -7.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "San Antonio is still the better side even without Fox, Harper, and Johnson: a 21-5 record, elite defense, and a Wembanyama-led starting five outweigh Cleveland's extra rest and the Spurs' missing minutes. Cleveland's 2-8 last-10 slump and weak defense point to a Spurs road win by about seven.",
+     "reasoning_zh": "即使缺少 Fox、Harper 與 Johnson，馬刺仍是較強的一方：21勝5敗、精英防守，以及由 Wembanyama 領軍的先發，足以抵銷騎士較多的休息與馬刺缺陣分鐘。騎士近10場2勝8敗且防守偏弱，預期馬刺客場以約7分勝出。",
+     "odds": 1.57,
+     "result": "WON",
+     "pnl": 57.0
+    },
+    {
+     "name": "GLM",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.38,
+     "pred_margin": -5.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's superior two-way form (113.4/106.1 per-100 last 10) and Wembanyama's dominance outweigh their heavy backcourt injuries, while Cleveland's slump (2-8, three straight losses, weak recent defense) and Mobley's illness-clouded return limit their upside despite home court and fresher legs. Expect a competitive, moderate-paced game with SAS winning by roughly five.",
+     "reasoning_zh": "馬刺近十場攻守表現優異（每百回合113.4/106.1），加上溫班亞瑪的宰制力，足以抵銷後場大量傷兵（Fox、Harper、Keldon Johnson缺陣）的影響；騎士近況低迷（近十場2勝8敗、三連敗、近期防守不佳），即使有主場與多一天休息、Mobley帶傷迴歸，仍難以扭轉頹勢。預期比賽具競爭性、節奏中等，馬刺約以五分之差取勝。",
+     "odds": 1.57,
+     "result": "WON",
+     "pnl": 57.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-14_NOP@LAL",
    "game_date": "2026-12-14",
