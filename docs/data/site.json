@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:00:07-07:00",
+ "generated_at": "2026-12-17T08:00:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -444,7 +444,15 @@
    "away_en": "Trail Blazers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-17T15:00:07Z",
+    "ml_home": 2.1,
+    "ml_away": 1.77,
+    "spread_line": 2.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -467,13 +475,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 3,
-    "fetched_at": "2026-12-17T02:05:02Z",
-    "ml_home": 1.43,
-    "ml_away": 2.85,
-    "spread_line": -5.5,
-    "spread_home_odds": 1.88,
-    "spread_away_odds": 1.93
+    "n_books": 9,
+    "fetched_at": "2026-12-17T15:00:07Z",
+    "ml_home": 1.33,
+    "ml_away": 3.43,
+    "spread_line": -7.5,
+    "spread_home_odds": 1.87,
+    "spread_away_odds": 1.95
    },
    "consensus": null,
    "models": [],
@@ -497,13 +505,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 6,
-    "fetched_at": "2026-12-17T02:05:02Z",
-    "ml_home": 1.38,
-    "ml_away": 3.0,
-    "spread_line": -7.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.85
+    "n_books": 9,
+    "fetched_at": "2026-12-17T15:00:07Z",
+    "ml_home": 1.56,
+    "ml_away": 2.5,
+    "spread_line": -4.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
