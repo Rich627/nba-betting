@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:01:05-07:00",
+ "generated_at": "2026-12-17T19:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -439,7 +439,7 @@
   {
    "game_id": "2026-12-17_POR@IND",
    "game_date": "2026-12-17",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-18T00:00:00Z",
    "tw": "12/17(四) 17:00",
    "home": "IND",
@@ -450,8 +450,8 @@
    "away_name": "Portland Trail Blazers",
    "home_en": "Pacers",
    "away_en": "Trail Blazers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 72,
+   "away_score": 83,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-18T00:00:08Z",
@@ -585,7 +585,7 @@
   {
    "game_id": "2026-12-17_DAL@PHI",
    "game_date": "2026-12-17",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-18T00:00:00Z",
    "tw": "12/17(四) 17:00",
    "home": "PHI",
@@ -596,8 +596,8 @@
    "away_name": "Dallas Mavericks",
    "home_en": "76ers",
    "away_en": "Mavericks",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 91,
+   "away_score": 94,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-18T00:00:08Z",
