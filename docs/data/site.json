@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:00:06-07:00",
+ "generated_at": "2026-12-19T08:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -460,7 +460,15 @@
    "away_en": "Trail Blazers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-19T15:00:06Z",
+    "ml_home": 2.52,
+    "ml_away": 1.56,
+    "spread_line": 4.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -482,7 +490,15 @@
    "away_en": "Magic",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-19T15:00:06Z",
+    "ml_home": 1.54,
+    "ml_away": 2.55,
+    "spread_line": -4.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -504,7 +520,15 @@
    "away_en": "Bulls",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-19T15:00:06Z",
+    "ml_home": 1.43,
+    "ml_away": 2.95,
+    "spread_line": -6.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -526,7 +550,15 @@
    "away_en": "Lakers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-19T15:00:06Z",
+    "ml_home": 1.49,
+    "ml_away": 2.75,
+    "spread_line": -5.5,
+    "spread_home_odds": 1.92,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
