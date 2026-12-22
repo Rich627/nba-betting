@@ -3,7 +3,8 @@
 
 Applies schema.sql (v1), db/schema_v2.sql (player/analysis layers) and
 db/schema_v3.sql (live-season scheduler; since 2026-12-06 also the blind_predictions
-experiment table, since 2026-12-12 starting_lineups), then ADDs any missing columns listed in
+experiment table, since 2026-12-12 starting_lineups) and db/schema_kalshi.sql (2026-12-21
+Kalshi auto_bets log), then ADDs any missing columns listed in
 ADD_COLUMNS. Never drops anything. Safe to run repeatedly (idempotent).
 
   python3 db/migrate.py
@@ -16,6 +17,7 @@ DB = os.environ.get("NBA_DB", os.path.join(ROOT, "nba.db"))
 SCHEMA_V1 = os.path.join(ROOT, "schema.sql")
 SCHEMA_V2 = os.path.join(ROOT, "db", "schema_v2.sql")
 SCHEMA_V3 = os.path.join(ROOT, "db", "schema_v3.sql")
+SCHEMA_KALSHI = os.path.join(ROOT, "db", "schema_kalshi.sql")   # 2026-12-21 auto_bets
 
 # (table, column, type) — added only if the column is missing. NEVER drops.
 ADD_COLUMNS = [
@@ -73,7 +75,7 @@ def _table_exists(con, table):
 
 
 def migrate(con):
-    for path in (SCHEMA_V1, SCHEMA_V2, SCHEMA_V3):
+    for path in (SCHEMA_V1, SCHEMA_V2, SCHEMA_V3, SCHEMA_KALSHI):
         if os.path.exists(path):
             with open(path) as f:
                 con.executescript(f.read())

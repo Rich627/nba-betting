@@ -36,6 +36,12 @@ Each run:
       settled in [4] for scripts/compare_blind.py. Doubles OpenRouter calls (~+$0.09 per
       game, ~+$30/month). NBA_BLIND_RUN=0 turns it off. A blind failure is logged and
       never affects the live run.
+  [kalshi] 2026-12-21: KALSHI_MODE=off (default) | dry_run | live. After [5] marks games
+      notified, each game's card (winner, P, model agreement) goes to kalshi/autobet.py:
+      dry_run logs the order it would place to auto_bets; live places one limit BUY YES per
+      game (needs KALSHI_LIVE_CONFIRM=yes + Keychain credentials). After a [7] re-run the
+      card is reconciled: a flipped/withdrawn card cancels a still-resting order. Any
+      Kalshi failure is logged and never stops the sweep. Summary -> pending nba-kalshi-*.md.
 
 Usage:
   python3 scripts/run_scheduler.py                    # normal sweep
@@ -65,6 +71,7 @@ except Exception:  # noqa: BLE001
 from data import fetch_espn, fetch_lineups, fetch_news, fetch_odds, fetch_official_injuries, injuries as INJ, teams as T  # noqa: E402
 from data.db import connect  # noqa: E402
 from engine import edge as E, settle as S  # noqa: E402
+from kalshi import autobet as AB  # noqa: E402
 from features import lineups as LU  # noqa: E402
 from models import predict as M  # noqa: E402
 
@@ -90,20 +97,23 @@ def utcnow():
 _PENDING_PATHS = []
 
 
-def queue_message(section: str, msg: str, dry_run: bool):
+SWEEP_PREFACE = ("NBA 系統（~/nba-betting）自動產生的訊息。每個 ## 區塊各發成一則訊息到 NBA 群組，"
+                 "原文照發（可微調語氣，數字、賠率、建議一律不得更動或自行補充）。")
+
+
+def queue_message(section: str, msg: str, dry_run: bool, task: str = "nba-sweep", preface: str = SWEEP_PREFACE):
     """Publish one complete, immutable pending file per section. Readers may consume
     it immediately; later sections never append to a file the reader could delete."""
     print("\n" + "=" * 60 + f"\n[{section}]\n" + msg)
     if dry_run:
         return
     os.makedirs(PENDING_DIR, exist_ok=True)
-    path = os.path.join(PENDING_DIR, f"nba-sweep-{utcnow():%Y%m%dT%H%M%SZ}-{uuid.uuid4().hex}.md")
+    path = os.path.join(PENDING_DIR, f"{task}-{utcnow():%Y%m%dT%H%M%SZ}-{uuid.uuid4().hex}.md")
     tmp = path + ".tmp"
     try:
         with open(tmp, "x", encoding="utf-8") as f:
-            f.write(f"---\nchat_id: {NBA_CHAT_ID}\ntask: nba-sweep\n---\n\n")
-            f.write("NBA 系統（~/nba-betting）自動產生的訊息。每個 ## 區塊各發成一則訊息到 NBA 群組，"
-                    "原文照發（可微調語氣，數字、賠率、建議一律不得更動或自行補充）。\n")
+            f.write(f"---\nchat_id: {NBA_CHAT_ID}\ntask: {task}\n---\n\n")
+            f.write(preface + "\n")
             f.write(f"\n## {section}\n\n{msg}\n")
             f.flush()
             os.fsync(f.fileno())
@@ -142,6 +152,29 @@ def wallet_line(con):
     if not lb:
         return ""
     return "📊 模型錢包：" + " · ".join(f"{m} {pnl:+.0f} ({w}/{b})" for m, b, w, pnl in lb)
+
+
+# ----------------------------------------------------------------------------- kalshi
+_CARDS = {}   # game_id -> card from the latest model run in this process (kalshi.autobet)
+
+
+def autobet_pass(con, gids, dry_run, recheck=False):
+    """Hand finalized cards to kalshi.autobet. KALSHI_MODE=off (default) does nothing.
+    Never raises: a Kalshi problem must not break the sweep or the re-check."""
+    try:
+        cfg = AB.Config.from_env()
+        if cfg.mode == "off" or not gids:
+            return
+        if dry_run:
+            print(f" [kalshi] scheduler --dry-run: auto-bet ({cfg.mode}) not evaluated")
+            return
+        lines = AB.process(con, [(gid, _CARDS.get(gid)) for gid in gids], cfg, recheck=recheck, now=utcnow())
+        print(f" [kalshi] {cfg.mode}: {len(gids)} card(s) evaluated, {len(lines)} line(s)")
+        if lines and cfg.notify:
+            queue_message("Kalshi 自動下單", AB.summary(lines, cfg), False,
+                          task=AB.PENDING_TASK, preface=AB.PENDING_PREFACE)
+    except Exception as e:  # noqa: BLE001
+        print(f" [kalshi] FAILED (sweep unaffected): {type(e).__name__}: {str(e)[:200]}")
 
 
 # ----------------------------------------------------------------------------- passes
@@ -293,6 +326,10 @@ def predict_game(con, g, weights, skip_models, snap=None, save_kind="predict"):
         raise RuntimeError(f"no usable model predictions ({n_ok}/{len(preds)}); leaving game eligible for retry")
     fav = home if c["home_win_prob"] >= 0.5 else away
     fav_p = c["home_win_prob"] if fav == home else 1 - c["home_win_prob"]
+    try:
+        _CARDS[gid] = AB.card_from_consensus(gid, home, away, c, g["commence_time"])
+    except Exception as e:  # noqa: BLE001
+        print(f"   [kalshi] card for {gid} not built: {type(e).__name__}: {str(e)[:120]}")
     ph = round((c["pred_total"] + c["pred_margin"]) / 2)
     pa = round((c["pred_total"] - c["pred_margin"]) / 2)
     lines = [head,
@@ -394,6 +431,7 @@ def notification_pass(con, hours_ahead, skip_models, dry_run, limit=None):
     if not dry_run:
         con.executemany("UPDATE games SET notified_at=? WHERE game_id=?", [(now.isoformat(), gid) for gid in done])
         con.commit()
+    autobet_pass(con, done, dry_run)
 
 
 def _change_line(c):
@@ -428,7 +466,7 @@ def recheck_pass(con, dry_run, window=RECHECK_WINDOW_MIN, refresh_odds=None):
     have_models = bool(os.environ.get("OPENROUTER_API_KEY"))
     weights = S.weights_from_record(con)
     odds_fresh = False
-    blocks, checked = [], []
+    blocks, checked, rerun = [], [], []
     for g in cands:
         gid, home, away = g["game_id"], g["home_team"], g["away_team"]
         base = INJ.load_snapshot(con, gid, "predict")
@@ -465,6 +503,8 @@ def recheck_pass(con, dry_run, window=RECHECK_WINDOW_MIN, refresh_odds=None):
                                                     "voided": old_recs})
         con.execute("DELETE FROM recommendations WHERE game_id=? AND result IS NULL", (gid,))
         con.commit()
+        _CARDS.pop(gid, None)       # only a successful re-run below sets a new card
+        rerun.append(gid)
         if not have_models:
             lines.append("模型未啟用，這場先別下。")
         else:
@@ -482,6 +522,7 @@ def recheck_pass(con, dry_run, window=RECHECK_WINDOW_MIN, refresh_odds=None):
         checked.append(gid)
     if blocks:
         queue_message("賽前異動", "\n\n".join(blocks) + "\n\n開賽前最後確認，紙上驗證中。", dry_run)
+    autobet_pass(con, rerun, dry_run, recheck=True)   # flipped/withdrawn card -> cancel resting order
     if not dry_run and checked:
         con.executemany("UPDATE games SET rechecked_at=? WHERE game_id=?", [(now.isoformat(), gid) for gid in checked])
         con.commit()
