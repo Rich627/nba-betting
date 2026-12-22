@@ -129,6 +129,57 @@ wallets, messages or site). `python3 scripts/compare_blind.py` compares blind co
 live consensus and the vig-free market by Brier. Turn it off with `NBA_BLIND_RUN=0`
 (e.g. `export NBA_BLIND_RUN=0` in the cron wrapper or `.env`) after 2-3 weeks.
 
+## Kalshi auto-bet + history sync (2026-12-21)
+
+`kalshi/` places Rich's moneyline bets on Kalshi from the same card the NBA group gets,
+and pulls his Kalshi history for reconciliation. API: Kalshi Trade API v2, OpenAPI spec
+v3.41.0 (`https://docs.kalshi.com/openapi.yaml`). **Off by default.**
+
+Auto-bet (`kalshi/autobet.py`, hooked into `run_scheduler.py`, no crontab change):
+- Card = consensus winner + P (rounded %); skip when P <= 55 or fewer than 6 models agree.
+- Best YES ask A of the winner's `KXNBAGAME-<YYMONDD><AWAY><HOME>-<TEAM>` market picks the
+  stake: A <= P-5 -> $20, <= P -> $10, <= P+5 -> $5, above -> no bet (`KALSHI_TIERS`).
+- One limit BUY YES per game at the tier's ceiling price, count = floor(stake / price),
+  expiring at the scheduled tip-off, `client_order_id = nba-auto-<date>-<AWAY>-<HOME>`.
+  No parlays, spreads or in-game adds; a game is never bet twice (`auto_bets` table).
+- After a pre-tip re-run (injury / starting-lineup change) a flipped, skipped, failed or
+  re-priced card cancels the still-resting order (filled contracts are kept).
+- Summary lines go to `~/.whatsapp-channel/pending/nba-kalshi-*.md` (task `nba-kalshi`).
+
+| setting | default | meaning |
+|---|---|---|
+| `KALSHI_MODE` | `off` | `off` / `dry_run` (log only, never calls the order endpoint) / `live` |
+| `KALSHI_LIVE_CONFIRM` | — | must be `yes` for live orders |
+| `KALSHI_ENV` | `prod` | `demo` = `external-api.demo.kalshi.co` |
+| `KALSHI_TIERS` | `-5:20,0:10,5:5` | `offset:stake` brackets of A vs P |
+| `KALSHI_MIN_P` / `KALSHI_MIN_AGREE` | `55` / `6` | card skip rules |
+| `KALSHI_DAILY_CAP_USD` | none | optional max cost per NBA date |
+| `KALSHI_NOTIFY` | `1` | queue the 繁中 summary |
+
+Credentials come only from the macOS Keychain of the user that runs cron (on the mini).
+Create an API key on kalshi.com (RSA or Ed25519; the type is detected from the PEM), then:
+
+```bash
+security add-generic-password -U -a "$USER" -s kalshi-api-key-id -w '<KEY_ID>'
+security add-generic-password -U -a "$USER" -s kalshi-api-private-key -w "$(cat '<PATH_TO_DOWNLOADED_KEY>.key')"
+python3 -m kalshi.autobet check          # signed balance read; prints key type + balance
+rm -P '<PATH_TO_DOWNLOADED_KEY>.key'     # once check passes
+```
+
+Turn it on (the scheduler loads `.env`): `KALSHI_MODE=dry_run` to watch, or
+`KALSHI_MODE=live` plus `KALSHI_LIVE_CONFIRM=yes` to trade; `KALSHI_MODE=off` stops it.
+`python3 -m kalshi.autobet status --date 2026-12-22` lists what it did.
+
+History (`kalshi/history.py`, read-only GETs): fills (live + archive), settlements and
+archived positions since a date, NBA markets only (KXNBA* and parlays with an NBA leg), to
+`data/kalshi_history/<date>/` (git-ignored): `fills.csv`, `positions.csv`,
+`daily_summary.csv`, `excluded.csv`, `ledger_diff.md/.csv` (vs `rich-wallet.md`).
+
+```bash
+python3 -m kalshi.history --since 2026-11-01 --save-json /tmp/kalshi-raw.json
+python3 -m kalshi.history --from-json /tmp/kalshi-raw.json      # offline re-run
+```
+
 ## Known limitations
 
 - Spread/total recommendations have no probability behind them, only a buffer vs the

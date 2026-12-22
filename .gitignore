@@ -5,3 +5,4 @@ nba.db
 __pycache__/
 *.pyc
 *.db.bak*
+data/kalshi_history/

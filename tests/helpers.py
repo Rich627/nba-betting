@@ -14,7 +14,9 @@ class DatabaseTest(unittest.TestCase):
         self.addCleanup(self.contexts.close)
         # The blind (no-market) experiment is off in tests unless a test turns it on and
         # mocks models.predict.predict_all_blind: a real .env key must never be spent here.
-        self.contexts.enter_context(patch.dict(os.environ, {"NBA_BLIND_RUN": "0"}))
+        # Kalshi auto-bet is off in tests unless a test turns it on with mocked HTTP: a real
+        # .env KALSHI_MODE must never reach Kalshi from the test suite.
+        self.contexts.enter_context(patch.dict(os.environ, {"NBA_BLIND_RUN": "0", "KALSHI_MODE": "off"}))
         self.con = sqlite3.connect(":memory:")
         self.con.row_factory = sqlite3.Row
         ensure_schema(self.con)
