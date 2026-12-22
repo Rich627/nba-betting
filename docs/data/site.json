@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:00:07-07:00",
+ "generated_at": "2026-12-22T08:00:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -484,7 +484,15 @@
    "away_en": "Raptors",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-22T15:00:07Z",
+    "ml_home": 1.86,
+    "ml_away": 1.98,
+    "spread_line": -1.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -506,7 +514,15 @@
    "away_en": "Pistons",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-22T15:00:07Z",
+    "ml_home": 1.81,
+    "ml_away": 2.04,
+    "spread_line": -1.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.93
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -528,7 +544,15 @@
    "away_en": "Mavericks",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-22T15:00:07Z",
+    "ml_home": 1.66,
+    "ml_away": 2.3,
+    "spread_line": -3.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
