@@ -26,7 +26,7 @@ from data import teams as T  # noqa: E402
 from data.db import connect  # noqa: E402
 from models.predict import OPENROUTER_URL  # noqa: E402
 
-TRANSLATOR = "anthropic/claude-opus-5.5"
+TRANSLATOR = "anthropic/claude-opus-5.6"
 BATCH = 20
 SYSTEM = ("Translate NBA game analysis from English into Traditional Chinese as used in Taiwan. "
           "Keep numbers, records and player names unchanged. Use these team names: "

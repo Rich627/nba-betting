@@ -64,7 +64,7 @@ features/  lineups.py      tonight's five vs the usual starters (last 10 games, 
 features/ analysis/        player-level modules (only run when nba_api data exists;
                            injuries_rest_b2b runs live without it on data/injuries.py)
            fetch_news.py   ESPN news feed (league + per-team), last-72h headlines go into the prompt
-models/    predict.py      ONE shared prompt -> gpt-5.6-sol / claude-opus-5.5 / gemini-3.1-pro /
+models/    predict.py      ONE shared prompt -> gpt-5.6-sol / claude-opus-5.6 / gemini-3.1-pro /
                            deepseek-v4-pro-0813 / kimi-k2.6 / grok-4.7 / glm-5.3-prime (OpenRouter)
 engine/    edge.py         consensus + EV; moneyline only on the models' side, probability
                            = average of model consensus and vig-free market, EV +5%..+15%

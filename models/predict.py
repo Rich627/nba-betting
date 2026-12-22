@@ -23,12 +23,12 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 # name -> OpenRouter slug. Strongest JSON-capable model per family in the OpenRouter
 # catalog on 2026-11-05 (Rich asked for the newest; prices per 1M in/out tokens):
-#   gpt-5.6-sol $4/$20 · opus-5.5 $4/$20 · gemini-3.1-pro $2/$12 · deepseek-v4-pro-0813
+#   gpt-5.6-sol $4/$20 · opus-5.6 $4/$20 · gemini-3.1-pro $2/$12 · deepseek-v4-pro-0813
 #   $0.11/$4.6 · kimi-k2.6 $0.65/$3.41 · grok-4.7 $2/$6 · glm-5.3-prime $2.8/$8.8
 # ~600 prompt + ~250 completion tokens per call -> about $0.03-0.05 per game for all 7.
 MODELS = {
     "GPT":      "openai/gpt-5.6-sol",
-    "Claude":   "anthropic/claude-opus-5.5",
+    "Claude":   "anthropic/claude-opus-5.6",
     "Gemini":   "google/gemini-3.1-pro-preview",
     "DeepSeek": "deepseek/deepseek-v4-pro-0813",
     "Kimi":     "moonshotai/kimi-k2.6",
