@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:00:06-07:00",
+ "generated_at": "2026-12-23T13:00:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -953,6 +953,39 @@
     "total_line": 230.0,
     "over_odds": 1.92,
     "under_odds": 1.89
+   },
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-25_MIA@BOS",
+   "game_date": "2026-12-25",
+   "status": "scheduled",
+   "commence_time": "2026-12-25T19:30:00Z",
+   "tw": "12/25(五) 12:30",
+   "home": "BOS",
+   "away": "MIA",
+   "home_zh": "塞爾提克",
+   "away_zh": "熱火",
+   "home_name": "Boston Celtics",
+   "away_name": "Miami Heat",
+   "home_en": "Celtics",
+   "away_en": "Heat",
+   "home_score": null,
+   "away_score": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-23T15:00:06Z",
+    "ml_home": 1.43,
+    "ml_away": 2.91,
+    "spread_line": -6.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91,
+    "total_line": 230.5,
+    "over_odds": 1.89,
+    "under_odds": 1.92
    },
    "consensus": null,
    "models": [],
