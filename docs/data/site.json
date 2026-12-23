@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:00:07-07:00",
+ "generated_at": "2026-12-23T11:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -920,6 +920,39 @@
     "spread_line": 5.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.9
+   },
+   "consensus": null,
+   "models": [],
+   "recs": [],
+   "hits": null
+  },
+  {
+   "game_id": "2026-12-25_SAS@NYK",
+   "game_date": "2026-12-25",
+   "status": "scheduled",
+   "commence_time": "2026-12-25T17:00:00Z",
+   "tw": "12/25(五) 10:00",
+   "home": "NYK",
+   "away": "SAS",
+   "home_zh": "尼克",
+   "away_zh": "馬刺",
+   "home_name": "New York Knicks",
+   "away_name": "San Antonio Spurs",
+   "home_en": "Knicks",
+   "away_en": "Spurs",
+   "home_score": null,
+   "away_score": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-23T15:00:06Z",
+    "ml_home": 2.38,
+    "ml_away": 1.61,
+    "spread_line": 3.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91,
+    "total_line": 230.0,
+    "over_odds": 1.92,
+    "under_odds": 1.89
    },
    "consensus": null,
    "models": [],
