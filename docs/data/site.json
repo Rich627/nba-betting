@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:14:19-07:00",
+ "generated_at": "2026-12-23T16:35:55-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -494,12 +494,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 1.74,
-    "ml_away": 2.15,
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 1.71,
+    "ml_away": 2.2,
     "spread_line": -2.5,
-    "spread_home_odds": 1.92,
-    "spread_away_odds": 1.88
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.92
    },
    "consensus": {
     "home_win_prob": 0.504,
@@ -640,11 +640,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.61,
     "ml_away": 2.4,
     "spread_line": -3.5,
-    "spread_home_odds": 1.88,
+    "spread_home_odds": 1.87,
     "spread_away_odds": 1.93
    },
    "consensus": {
@@ -786,23 +786,23 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 3.78,
-    "ml_away": 1.29,
-    "spread_line": 9.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 4.3,
+    "ml_away": 1.24,
+    "spread_line": 10.0,
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.9
    },
    "consensus": {
-    "home_win_prob": 0.294,
-    "pred_margin": -7.7,
-    "pred_total": 224.9,
+    "home_win_prob": 0.249,
+    "pred_margin": -9.0,
+    "pred_total": 222.7,
     "agreement": 1.0,
     "n_models": 7,
     "fav": "CLE",
     "fav_zh": "騎士",
     "fav_en": "Cavaliers",
-    "fav_prob": 0.706
+    "fav_prob": 0.751
    },
    "models": [
     {
@@ -810,13 +810,13 @@
      "pick": "CLE",
      "pick_zh": "騎士",
      "pick_en": "Cavaliers",
-     "home_win_prob": 0.28,
-     "pred_margin": -7.0,
-     "pred_total": 229.0,
+     "home_win_prob": 0.23,
+     "pred_margin": -9.0,
+     "pred_total": 225.0,
      "confidence": "med",
-     "reasoning": "Cleveland's superior scoring profile and rest advantage outweigh Washington's home court and slight availability-weighted player edge. The Cavaliers are the more likely winner, though Davis' status keeps confidence below high.",
-     "reasoning_zh": "克里夫蘭較佳的得失分表現與休息優勢，足以抵銷華盛頓的主場優勢及些微的可出賽球員能力優勢。騎士較可能取勝，但 Anthony Davis 的出賽狀態仍有變數，因此信心未達高等級。",
-     "odds": 1.29,
+     "reasoning": "Cleveland has the stronger availability and rest profile, along with a better overall scoring differential. Washington's home court and Cleveland's poor road record create upset risk, but the matchup still favors the Cavaliers.",
+     "reasoning_zh": "克里夫蘭在人員可用性與休息條件上占優，整季得失分差也較佳。華盛頓擁有主場優勢，加上克里夫蘭客場僅4勝9敗，仍存在爆冷可能，但整體對戰條件依然偏向騎士。",
+     "odds": 1.24,
      "result": null,
      "pnl": null
     },
@@ -825,13 +825,13 @@
      "pick": "CLE",
      "pick_zh": "騎士",
      "pick_en": "Cavaliers",
-     "home_win_prob": 0.32,
-     "pred_margin": -6.0,
-     "pred_total": 224.0,
+     "home_win_prob": 0.26,
+     "pred_margin": -7.0,
+     "pred_total": 223.0,
      "confidence": "med",
-     "reasoning": "Cleveland has the rest advantage, a better point differential and stronger recent offense, while Washington is on a back-to-back with Anthony Davis questionable. However, the Cavaliers' 4-9 road record, their weak defense and near-even projected lineups point to a closer game than the 9-point spread implies.",
-     "reasoning_zh": "騎士擁有休息優勢、較佳的得失分差與近期較強的進攻火力，巫師則是背靠背出賽，且Anthony Davis出戰成疑。不過騎士客場僅4勝9敗、防守不佳，加上雙方預計先發實力相近，比賽應會比9分的讓分盤更為接近。",
-     "odds": 1.29,
+     "reasoning": "Cleveland has the rest edge, the better point differential and healthier top-end talent, with Anthony Davis out for Washington on a back-to-back. However, the Cavaliers' 4-9 road record, 4-6 last-10 form and near-even matchup metrics suggest a closer game than the 10-point spread implies.",
+     "reasoning_zh": "騎士擁有休息優勢、較佳的淨勝分，且主力陣容較為健康，而巫師背靠背出賽又缺少 Anthony Davis。不過騎士客場僅 4 勝 9 敗、近 10 場 4 勝 6 敗，加上對位數據相當接近，比賽差距可能小於 10 分的讓分盤。",
+     "odds": 1.24,
      "result": null,
      "pnl": null
     },
@@ -840,13 +840,13 @@
      "pick": "CLE",
      "pick_zh": "騎士",
      "pick_en": "Cavaliers",
-     "home_win_prob": 0.24,
-     "pred_margin": -10.0,
-     "pred_total": 222.0,
+     "home_win_prob": 0.22,
+     "pred_margin": -11.0,
+     "pred_total": 223.0,
      "confidence": "high",
-     "reasoning": "Cleveland comes in with a significant rest advantage, having two days off while Washington is on the second leg of a back-to-back. The Wizards' defense has struggled, and if Anthony Davis is limited or sits out due to his questionable status, Cleveland's star-studded lineup should comfortably control the game.",
-     "reasoning_zh": "騎士擁有明顯的休息優勢，他們休整了兩天，而巫師則處於背靠背的第二場。巫師的防守表現不佳，如果 Anthony Davis 因出戰成疑而缺陣或上場時間受限，騎士星光熠熠的陣容應能輕鬆掌控比賽。",
-     "odds": 1.29,
+     "reasoning": "Washington faces a severe disadvantage playing on the second night of a back-to-back without their defensive anchor and top scorer, Anthony Davis. Cleveland comes in well-rested and boasts a healthy, elite backcourt in Donovan Mitchell and James Harden, which should easily exploit the Wizards' fatigued defense.",
+     "reasoning_zh": "華盛頓巫師在背靠背的第二場比賽中面臨嚴峻劣勢，且缺少了防守核心與頭號得分手安東尼·戴維斯（Anthony Davis）。克里夫蘭騎士則獲得充分休息，並擁有健康的米契爾（Donovan Mitchell）與哈登（James Harden）這對頂級後場組合，預計能輕鬆突破巫師疲憊的防線。",
+     "odds": 1.24,
      "result": null,
      "pnl": null
     },
@@ -855,13 +855,13 @@
      "pick": "CLE",
      "pick_zh": "騎士",
      "pick_en": "Cavaliers",
-     "home_win_prob": 0.3,
-     "pred_margin": -9.0,
-     "pred_total": 225.0,
+     "home_win_prob": 0.2,
+     "pred_margin": -10.0,
+     "pred_total": 222.0,
      "confidence": "med",
-     "reasoning": "Cleveland has the rest and point-differential edge, and the quantitative modules lean CLE despite Washington's marginal player-ability score. Washington's back-to-back and Anthony Davis's questionable status lower their upset chances. Projected final: CLE 117, WAS 108.",
-     "reasoning_zh": "克里夫蘭擁有休息與淨效率優勢，量化模組整體略偏騎士，儘管巫師在球員能力分數上僅微幅領先。巫師背靠背出賽且 Anthony Davis 出賽存疑，降低其爆冷機會。預估比數：騎士 117、巫師 108。",
-     "odds": 1.29,
+     "reasoning": "Cleveland is fresher and far less shorthanded, while Washington is on a back-to-back and missing Anthony Davis. The data and market align on a double-digit Cleveland edge.",
+     "reasoning_zh": "克里夫蘭休息較充足且陣容較完整，華盛頓背靠背出賽且缺少 Anthony Davis，差距可能擴大。數據與盤口都指向騎士約雙位數優勢。",
+     "odds": 1.24,
      "result": null,
      "pnl": null
     },
@@ -870,13 +870,13 @@
      "pick": "CLE",
      "pick_zh": "騎士",
      "pick_en": "Cavaliers",
-     "home_win_prob": 0.26,
-     "pred_margin": -8.0,
-     "pred_total": 224.0,
+     "home_win_prob": 0.33,
+     "pred_margin": -6.0,
+     "pred_total": 220.0,
      "confidence": "med",
-     "reasoning": "Cleveland's fresh legs and superior point differential outweigh Washington's slight player-ability edge, especially with the Wizards facing a back-to-back and Anthony Davis questionable.",
-     "reasoning_zh": "騎士隊擁有較佳的體能狀態與淨勝分優勢，克服了巫師些微的球員能力優勢，尤其巫師正處於背靠背賽程且安東尼·戴維斯出賽成疑。",
-     "odds": 1.29,
+     "reasoning": "Cleveland holds a clear edge in rest and health, while Washington faces a back-to-back without Anthony Davis and key rotation pieces. However, the last-10 player-ability and efficiency data show the available rosters are closely matched, so the game should stay competitive with a modest Cleveland victory.",
+     "reasoning_zh": "克里夫蘭在休息與健康方面擁有明顯優勢，而華盛頓面臨背靠背賽程且缺少安東尼·戴維斯與重要輪替球員。然而，過去10場的球員能力與效率數據顯示雙方可上場陣容實力接近，因此比賽應會激烈，最終由騎士小勝。",
+     "odds": 1.24,
      "result": null,
      "pnl": null
     },
@@ -885,13 +885,13 @@
      "pick": "CLE",
      "pick_zh": "騎士",
      "pick_en": "Cavaliers",
-     "home_win_prob": 0.38,
-     "pred_margin": -5.0,
-     "pred_total": 227.0,
+     "home_win_prob": 0.27,
+     "pred_margin": -9.0,
+     "pred_total": 223.0,
      "confidence": "med",
-     "reasoning": "Cleveland is the slightly better team and has the clearer rest edge with Washington on a back-to-back, so the Cavaliers are the pick. Home court, Cleveland's 4-9 road record, and Anthony Davis's questionable status keep the expected margin modest rather than the market's large spread.",
-     "reasoning_zh": "騎士整體淨勝分較佳，且巫師背靠背、休息劣勢明顯，因此看好客隊小勝。主場優勢、騎士客場僅4勝9敗，以及戴維斯出賽成疑，使預期分差不宜放大到盤口那般。",
-     "odds": 1.29,
+     "reasoning": "Cleveland is the better side on net rating and rest, and Washington’s loss of Davis on a back-to-back is the clearest edge in the data. Cleveland’s 4-9 road mark keeps this from a blowout lock, but the injury and schedule gap still points to a Cavaliers win by about nine.",
+     "reasoning_zh": "騎士淨勝分與休息都優於巫師，巫師又在背靠背缺少戴維斯，這是數據裡最明確的優勢。騎士客場僅4勝9敗，因此不是穩贏大分，但傷兵與賽程差距仍支持騎士以約九分取勝。",
+     "odds": 1.24,
      "result": null,
      "pnl": null
     },
@@ -900,13 +900,13 @@
      "pick": "CLE",
      "pick_zh": "騎士",
      "pick_en": "Cavaliers",
-     "home_win_prob": 0.28,
-     "pred_margin": -9.0,
+     "home_win_prob": 0.23,
+     "pred_margin": -11.0,
      "pred_total": 223.0,
      "confidence": "med",
-     "reasoning": "Cleveland holds the rest edge (WAS on a back-to-back), the health edge (Anthony Davis questionable with back soreness on zero rest, while CLE's absentees are below-average performers), and a better overall profile (-2.0 vs -5.9 point differential) with its star backcourt fully available. Expect the Cavaliers to pull away in the second half of a road win around high-single digits.",
-     "reasoning_zh": "騎士多休一天，巫師則是背靠背出賽；安東尼·戴維斯（Anthony Davis）背傷列為出賽存疑，而騎士缺陣球員的效率值偏低、影響有限。加上騎士淨勝分（-2.0）明顯優於巫師（-5.9），後場三巨頭完整，預期騎士在下半場拉開比分，客場贏約8至10分。",
-     "odds": 1.29,
+     "reasoning": "Cleveland holds the decisive edges: Washington is on a back-to-back and is missing roughly 53 minutes of rotation including its best player (Anthony Davis, 35 mpg), while the rested Cavaliers ride a two-game win streak with only low-impact absences. Cleveland's poor 4-9 road record tempers confidence, but the combined rest, injury, and form signals point clearly to a Cavaliers win by roughly 10.",
+     "reasoning_zh": "騎士佔據明顯優勢：巫師處於背靠背賽程，且缺少約53分鐘的輪替戰力，包括陣中最佳球員安東尼·戴維斯（場均35分鐘），而以逸待勞的騎士則帶著二連勝氣勢，傷兵影響也相對輕微。騎士客場戰績4勝9敗略為扣分，但休息、傷兵與近況的綜合訊號明確指向騎士以約10分之差取勝。",
+     "odds": 1.24,
      "result": null,
      "pnl": null
     }
@@ -932,12 +932,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.22,
     "ml_away": 4.6,
-    "spread_line": -10.0,
-    "spread_home_odds": 1.88,
-    "spread_away_odds": 1.95
+    "spread_line": -10.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89
    },
    "consensus": {
     "home_win_prob": 0.847,
@@ -1078,8 +1078,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 4.9,
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 4.85,
     "ml_away": 1.2,
     "spread_line": 11.0,
     "spread_home_odds": 1.91,
@@ -1224,9 +1224,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.29,
-    "ml_away": 3.76,
+    "ml_away": 3.75,
     "spread_line": -8.5,
     "spread_home_odds": 1.87,
     "spread_away_odds": 1.95
@@ -1370,12 +1370,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 1.42,
-    "ml_away": 3.0,
-    "spread_line": -6.0,
-    "spread_home_odds": 1.9,
-    "spread_away_odds": 1.95
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 1.31,
+    "ml_away": 3.6,
+    "spread_line": -8.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.88
    },
    "consensus": {
     "home_win_prob": 0.645,
@@ -1501,12 +1501,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 2.8,
-    "ml_away": 1.48,
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 2.81,
+    "ml_away": 1.47,
     "spread_line": 5.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.9
    },
    "consensus": {
     "home_win_prob": 0.274,
@@ -1661,9 +1661,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.41,
-    "ml_away": 3.05,
+    "ml_away": 3.06,
     "spread_line": -6.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.93
@@ -1807,12 +1807,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 4.83,
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 4.94,
     "ml_away": 1.2,
     "spread_line": 11.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89
    },
    "consensus": {
     "home_win_prob": 0.17,
@@ -1953,7 +1953,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 2.2,
     "ml_away": 1.71,
     "spread_line": 2.5,
@@ -2099,12 +2099,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.8,
     "ml_away": 2.05,
     "spread_line": -1.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.93
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -2129,11 +2129,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.62,
-    "ml_away": 2.35,
+    "ml_away": 2.33,
     "spread_line": -3.5,
-    "spread_home_odds": 1.91,
+    "spread_home_odds": 1.93,
     "spread_away_odds": 1.91
    },
    "consensus": null,
@@ -2159,9 +2159,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 3.2,
-    "ml_away": 1.38,
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 3.21,
+    "ml_away": 1.37,
     "spread_line": 7.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -2189,12 +2189,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 2.48,
-    "ml_away": 1.57,
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 2.53,
+    "ml_away": 1.56,
     "spread_line": 4.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_home_odds": 1.94,
+    "spread_away_odds": 1.89
    },
    "consensus": null,
    "models": [],
@@ -2219,12 +2219,12 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-23T22:00:07Z",
-    "ml_home": 2.43,
-    "ml_away": 1.57,
+    "fetched_at": "2026-12-23T23:35:02Z",
+    "ml_home": 2.35,
+    "ml_away": 1.62,
     "spread_line": 3.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.87,
+    "spread_away_odds": 1.91,
     "total_line": 230.0,
     "over_odds": 1.92,
     "under_odds": 1.89
@@ -2252,7 +2252,7 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.43,
     "ml_away": 2.91,
     "spread_line": -6.5,
@@ -2285,7 +2285,7 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-23T22:00:07Z",
+    "fetched_at": "2026-12-23T23:35:02Z",
     "ml_home": 1.33,
     "ml_away": 3.35,
     "spread_line": -7.5,
