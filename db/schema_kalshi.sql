@@ -6,7 +6,7 @@
 --   submitting  live row written BEFORE the create-order call (crash-safe idempotency)
 --   placed      Kalshi accepted the order (order_id set)
 --   unknown     create-order timed out / 5xx: may or may not exist; never resubmitted blindly
---   blocked     live mode without KALSHI_LIVE_CONFIRM=yes or without Keychain credentials
+--   blocked     live mode without KALSHI_LIVE_CONFIRM=yes or without stored credentials
 --   canceled    the card flipped/withdrew before tip and the resting remainder was canceled
 --   error       anything else (message in `reason`)
 CREATE TABLE IF NOT EXISTS auto_bets (

@@ -24,10 +24,10 @@ already filled are kept (no selling).
 
 Modes (KALSHI_MODE): off (default, nothing happens), dry_run (writes auto_bets rows and a
 繁中 summary, never constructs an order-capable client), live (needs KALSHI_LIVE_CONFIRM=yes
-and the Keychain credentials, otherwise the row is 'blocked').
+and stored credentials, otherwise the row is 'blocked').
 
 CLI:
-  python3 -m kalshi.autobet check            # Keychain + signed GET /portfolio/balance
+  python3 -m kalshi.autobet check            # credentials + signed GET /portfolio/balance
   python3 -m kalshi.autobet status [--date YYYY-MM-DD]
 """
 import argparse
@@ -207,7 +207,7 @@ def evaluate(con, card, cfg, client=None, now=None, trader_factory=trading_clien
             trader = trader_factory(cfg)
         except (CredentialsMissing, OrdersDisabled, ValueError) as e:
             save_row(con, {**base, "status": "blocked", "reason": f"credentials: {type(e).__name__}"})
-            return f"⚠️ {matchup(card)}：Keychain 沒有可用的 Kalshi 金鑰，沒下單"
+            return f"⚠️ {matchup(card)}：找不到可用的 Kalshi 金鑰，沒下單"
     reader = trader or client or public_client(cfg)
     try:
         market = reader.get_market(ticker)
@@ -370,7 +370,7 @@ def summary(lines, cfg):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("check", help="verify Keychain credentials with a signed balance read")
+    sub.add_parser("check", help="verify stored credentials with a signed balance read")
     st = sub.add_parser("status", help="print auto_bets rows")
     st.add_argument("--date", help="ET game date YYYY-MM-DD (default: all)")
     a = ap.parse_args(argv)

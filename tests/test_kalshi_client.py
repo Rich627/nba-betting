@@ -1,7 +1,10 @@
 import base64
 import binascii
 import datetime
+import os
+import tempfile
 import unittest
+from unittest import mock
 
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ed25519, padding, rsa
@@ -63,6 +66,47 @@ class KeychainTests(unittest.TestCase):
     def setUpClass(cls):
         cls.ed = ed25519.Ed25519PrivateKey.generate()
         cls.pem = pem(cls.ed)
+
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.dir = d.name
+        p = mock.patch.object(K, "SECRETS_DIR", self.dir)
+        p.start()
+        self.addCleanup(p.stop)
+
+    def write(self, name, data, mode=0o600):
+        path = os.path.join(self.dir, name)
+        with open(path, "wb") as f:
+            f.write(data)
+        os.chmod(path, mode)
+
+    @staticmethod
+    def no_keychain(cmd, **kw):
+        class R:
+            returncode, stdout = 44, ""
+        return R()
+
+    def test_files_are_used_without_touching_the_keychain(self):
+        self.write("kalshi-api-key-id", b"file-id\n")
+        self.write("kalshi-api-private-key", self.pem)
+
+        def runner(cmd, **kw):
+            self.fail("Keychain read although both files exist")
+        key_id, key = K.load_credentials(runner)
+        self.assertEqual(key_id, "file-id")
+        self.assertEqual(pem(key), self.pem)
+
+    def test_one_file_alone_is_not_enough(self):
+        self.write("kalshi-api-private-key", self.pem)
+        with self.assertRaises(K.CredentialsMissing):
+            K.load_credentials(self.no_keychain)
+
+    def test_file_readable_by_others_is_refused(self):
+        self.write("kalshi-api-key-id", b"file-id")
+        self.write("kalshi-api-private-key", self.pem, 0o644)
+        with self.assertRaisesRegex(K.CredentialsMissing, "chmod 600"):
+            K.load_credentials(self.no_keychain)
 
     def test_pem_secret_raw_hex_and_base64(self):
         for secret in (self.pem.decode(), binascii.hexlify(self.pem).decode(), base64.b64encode(self.pem).decode()):
