@@ -19,6 +19,8 @@ auto-bet code only does that in live mode with KALSHI_LIVE_CONFIRM=yes.
 import base64
 import binascii
 import datetime
+import os
+import stat
 import subprocess
 from decimal import ROUND_HALF_UP, Decimal
 from typing import Optional
@@ -26,6 +28,8 @@ from urllib.parse import urlparse
 
 KEYCHAIN_KEY_ID = "kalshi-api-key-id"
 KEYCHAIN_PRIVATE_KEY = "kalshi-api-private-key"
+# cron runs outside the GUI login session, where the login Keychain cannot be read.
+SECRETS_DIR = os.path.expanduser("~/.config/agent-secrets")
 
 
 class KalshiError(Exception):
@@ -107,12 +111,31 @@ def keychain_get(service: str, runner=subprocess.run) -> Optional[str]:
     return (r.stdout or "").rstrip("\n") or None
 
 
-def load_credentials(runner=subprocess.run):
-    """(key_id, private_key) from the macOS Keychain, or CredentialsMissing."""
-    key_id = keychain_get(KEYCHAIN_KEY_ID, runner)
-    secret = keychain_get(KEYCHAIN_PRIVATE_KEY, runner)
+def file_get(name: str, secrets_dir: Optional[str] = None) -> Optional[str]:
+    """Contents of <secrets_dir>/<name>; None when absent. Refuses a file that other users
+    can access. Never logged."""
+    path = os.path.join(secrets_dir or SECRETS_DIR, name)
+    try:
+        with open(path, encoding="utf-8") as f:
+            if stat.S_IMODE(os.fstat(f.fileno()).st_mode) & 0o077:
+                raise CredentialsMissing(f"{path} must be chmod 600")
+            return f.read().strip() or None
+    except FileNotFoundError:
+        return None
+    except (OSError, UnicodeDecodeError) as e:
+        raise CredentialsMissing(f"cannot read {path}: {type(e).__name__}") from None
+
+
+def load_credentials(runner=subprocess.run, secrets_dir: Optional[str] = None):
+    """(key_id, private_key), both from the secret files or both from the macOS Keychain
+    (never one of each), or CredentialsMissing."""
+    key_id = file_get(KEYCHAIN_KEY_ID, secrets_dir)
+    secret = file_get(KEYCHAIN_PRIVATE_KEY, secrets_dir)
     if not key_id or not secret:
-        raise CredentialsMissing("Kalshi credentials not in Keychain "
+        key_id = keychain_get(KEYCHAIN_KEY_ID, runner)
+        secret = keychain_get(KEYCHAIN_PRIVATE_KEY, runner)
+    if not key_id or not secret:
+        raise CredentialsMissing("Kalshi credentials not in ~/.config/agent-secrets or Keychain "
                                  f"({KEYCHAIN_KEY_ID} / {KEYCHAIN_PRIVATE_KEY})")
     return key_id.strip(), load_private_key(decode_pem_secret(secret))
 

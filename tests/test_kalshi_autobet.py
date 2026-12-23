@@ -182,7 +182,7 @@ class LiveTests(DatabaseTest):
         def no_creds(cfg):
             raise CredentialsMissing("none")
         line = AB.evaluate(self.con, card(), self.cfg, None, NOW, trader_factory=no_creds)
-        self.assertIn("Keychain", line)
+        self.assertIn("Kalshi 金鑰", line)
         self.assertEqual(AB.get_row(self.con, GID, "live")["status"], "blocked")
 
     def test_real_trading_client_refused_without_confirm(self):

@@ -39,7 +39,7 @@ Each run:
   [kalshi] 2026-12-21: KALSHI_MODE=off (default) | dry_run | live. After [5] marks games
       notified, each game's card (winner, P, model agreement) goes to kalshi/autobet.py:
       dry_run logs the order it would place to auto_bets; live places one limit BUY YES per
-      game (needs KALSHI_LIVE_CONFIRM=yes + Keychain credentials). After a [7] re-run the
+      game (needs KALSHI_LIVE_CONFIRM=yes + stored credentials). After a [7] re-run the
       card is reconciled: a flipped/withdrawn card cancels a still-resting order. Any
       Kalshi failure is logged and never stops the sweep. Summary -> pending nba-kalshi-*.md.
 

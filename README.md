@@ -156,15 +156,21 @@ Auto-bet (`kalshi/autobet.py`, hooked into `run_scheduler.py`, no crontab change
 | `KALSHI_DAILY_CAP_USD` | none | optional max cost per NBA date |
 | `KALSHI_NOTIFY` | `1` | queue the 繁中 summary |
 
-Credentials come only from the macOS Keychain of the user that runs cron (on the mini).
-Create an API key on kalshi.com (RSA or Ed25519; the type is detected from the PEM), then:
+Credentials come from `~/.config/agent-secrets/kalshi-api-key-id` and `kalshi-api-private-key`
+(chmod 600) of the user that runs cron on the mini, with the macOS Keychain as fallback: background
+sessions on the mini cannot read the login Keychain.
+Generate the key pair on the mini, then create the API key on kalshi.com by pasting the public key,
+so the private key never leaves the machine. Give it only `read` and `write::trade` (no transfers).
 
 ```bash
-security add-generic-password -U -a "$USER" -s kalshi-api-key-id -w '<KEY_ID>'
-security add-generic-password -U -a "$USER" -s kalshi-api-private-key -w "$(cat '<PATH_TO_DOWNLOADED_KEY>.key')"
-python3 -m kalshi.autobet check          # signed balance read; prints key type + balance
-rm -P '<PATH_TO_DOWNLOADED_KEY>.key'     # once check passes
+umask 077; cd ~/.config/agent-secrets
+/opt/homebrew/bin/openssl genpkey -algorithm ed25519 -out kalshi-api-private-key
+/opt/homebrew/bin/openssl pkey -in kalshi-api-private-key -pubout     # paste this on kalshi.com
+echo '<KEY_ID>' > kalshi-api-key-id
+cd ~/nba-betting && /usr/bin/python3 -m kalshi.autobet check          # signed balance read
 ```
+
+Kalshi's API location verification expires after 7 days; renew it on the Account & security page.
 
 Turn it on (the scheduler loads `.env`): `KALSHI_MODE=dry_run` to watch, or
 `KALSHI_MODE=live` plus `KALSHI_LIVE_CONFIRM=yes` to trade; `KALSHI_MODE=off` stops it.
