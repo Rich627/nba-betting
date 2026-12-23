@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:05:52-07:00",
+ "generated_at": "2026-12-22T23:45:09-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -15,52 +15,52 @@
  "summary": {
   "n_predicted_games": 319,
   "n_recs": 63,
-  "recs_won": 28,
-  "recs_graded": 61,
-  "recs_pnl": -661.0
+  "recs_won": 30,
+  "recs_graded": 63,
+  "recs_pnl": -479.0
  },
  "wallet": [
   {
    "model": "Claude",
-   "bets": 310,
-   "wins": 208,
-   "pnl": -546.0
+   "bets": 313,
+   "wins": 209,
+   "pnl": -681.0
   },
   {
    "model": "DeepSeek",
-   "bets": 308,
-   "wins": 202,
-   "pnl": -996.0
+   "bets": 311,
+   "wins": 204,
+   "pnl": -936.0
   },
   {
    "model": "GPT",
-   "bets": 315,
-   "wins": 207,
-   "pnl": -1222.0
+   "bets": 318,
+   "wins": 210,
+   "pnl": -959.0
   },
   {
    "model": "Gemini",
-   "bets": 314,
-   "wins": 205,
-   "pnl": -1354.0
+   "bets": 317,
+   "wins": 208,
+   "pnl": -1091.0
   },
   {
    "model": "GLM",
-   "bets": 314,
-   "wins": 204,
-   "pnl": -1442.0
+   "bets": 317,
+   "wins": 207,
+   "pnl": -1179.0
   },
   {
    "model": "Grok",
-   "bets": 314,
-   "wins": 201,
-   "pnl": -1600.0
+   "bets": 317,
+   "wins": 204,
+   "pnl": -1337.0
   },
   {
    "model": "Kimi",
-   "bets": 314,
-   "wins": 198,
-   "pnl": -1757.0
+   "bets": 317,
+   "wins": 201,
+   "pnl": -1494.0
   }
  ],
  "wallet_history": {
@@ -165,7 +165,7 @@
     -678.0,
     -708.0,
     -546.0,
-    -546.0
+    -681.0
    ],
    "DeepSeek": [
     61.0,
@@ -216,7 +216,7 @@
     -1237.0,
     -1167.0,
     -996.0,
-    -996.0
+    -936.0
    ],
    "GLM": [
     46.0,
@@ -267,7 +267,7 @@
     -1574.0,
     -1604.0,
     -1442.0,
-    -1442.0
+    -1179.0
    ],
    "GPT": [
     61.0,
@@ -318,7 +318,7 @@
     -1354.0,
     -1384.0,
     -1222.0,
-    -1222.0
+    -959.0
    ],
    "Gemini": [
     61.0,
@@ -369,7 +369,7 @@
     -1281.0,
     -1311.0,
     -1354.0,
-    -1354.0
+    -1091.0
    ],
    "Grok": [
     61.0,
@@ -420,7 +420,7 @@
     -1558.0,
     -1588.0,
     -1600.0,
-    -1600.0
+    -1337.0
    ],
    "Kimi": [
     61.0,
@@ -471,317 +471,11 @@
     -1980.0,
     -1745.0,
     -1757.0,
-    -1757.0
+    -1494.0
    ]
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026-12-22_DET@OKC",
-   "game_date": "2026-12-22",
-   "status": "live",
-   "commence_time": "2026-12-23T01:00:00Z",
-   "tw": "12/22(二) 18:00",
-   "home": "OKC",
-   "away": "DET",
-   "home_zh": "雷霆",
-   "away_zh": "活塞",
-   "home_name": "Oklahoma City Thunder",
-   "away_name": "Detroit Pistons",
-   "home_en": "Thunder",
-   "away_en": "Pistons",
-   "home_score": 95,
-   "away_score": 104,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-23T00:35:02Z",
-    "ml_home": 1.88,
-    "ml_away": 1.95,
-    "spread_line": -1.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
-   },
-   "consensus": {
-    "home_win_prob": 0.464,
-    "pred_margin": -2.0,
-    "pred_total": 218.9,
-    "agreement": 0.86,
-    "n_models": 7,
-    "fav": "DET",
-    "fav_zh": "活塞",
-    "fav_en": "Pistons",
-    "fav_prob": 0.536
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "DET",
-     "pick_zh": "活塞",
-     "pick_en": "Pistons",
-     "home_win_prob": 0.47,
-     "pred_margin": -2.0,
-     "pred_total": 218.0,
-     "confidence": "low",
-     "reasoning": "Detroit's superior road record and much lighter injury burden narrowly outweigh Oklahoma City's home-court and recent matchup advantages. Cade Cunningham's absence limits Detroit's edge, making this a low-confidence pick.",
-     "reasoning_zh": "底特律較佳的客場戰績，加上傷兵造成的輪替損失明顯較少，略微壓過奧克拉荷馬市的主場與近期對位優勢。不過 Cade Cunningham 缺陣削弱了活塞的優勢，因此此預測信心偏低。",
-     "odds": 1.95,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "OKC",
-     "pick_zh": "雷霆",
-     "pick_en": "Thunder",
-     "home_win_prob": 0.56,
-     "pred_margin": 2.0,
-     "pred_total": 218.0,
-     "confidence": "low",
-     "reasoning": "OKC's depth is badly depleted, but Detroit loses its lead creator in Cunningham while the Thunder still have Gilgeous-Alexander, home court and a slightly better recent efficiency profile. Detroit's better season point differential, road record and healthier depth keep this close to a coin flip, so OKC gets only a narrow edge.",
-     "reasoning_zh": "雷霆輪替陣容嚴重缺兵，但活塞少了主要持球核心 Cunningham，而雷霆仍有 Gilgeous-Alexander 坐鎮，加上主場優勢與近期略佳的攻守效率。活塞整季得失分差較佳、客場戰績出色且陣容深度較完整，使這場比賽接近五五波，因此僅小幅看好雷霆。",
-     "odds": 1.88,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "DET",
-     "pick_zh": "活塞",
-     "pick_en": "Pistons",
-     "home_win_prob": 0.47,
-     "pred_margin": -3.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "Although the Thunder have Shai Gilgeous-Alexander, they are missing a staggering 146 minutes of rotation players, including Jalen Williams and Chet Holmgren. The Pistons are without Cade Cunningham, but their superior depth and strong 9-5 road record give them the edge to overcome a depleted Oklahoma City squad.",
-     "reasoning_zh": "儘管雷霆擁有 Shai Gilgeous-Alexander，但他們缺少了高達 146 分鐘的輪替球員上場時間，包含 Jalen Williams 與 Chet Holmgren。活塞雖然也少了 Cade Cunningham，但他們更完整的陣容深度與 9 勝 5 敗的優異客場戰績，讓他們有機會擊敗傷兵滿營的奧克拉荷馬大軍。",
-     "odds": 1.95,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "DET",
-     "pick_zh": "活塞",
-     "pick_en": "Pistons",
-     "home_win_prob": 0.42,
-     "pred_margin": -3.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "Detroit's injury situation is far less severe than Oklahoma City's, with the Thunder missing 146 minutes of rotation players compared to 61 for the Pistons. While OKC has a slight lineup/pace edge and home court, the massive availability gap and Detroit's strong road form (9-5) tip the balance toward the away team.",
-     "reasoning_zh": "底特律的傷病情況遠比奧克拉荷馬輕微，雷霆缺少 146 分鐘的輪替球員，而活塞僅缺 61 分鐘。雖然雷霆在主場和節奏上略有優勢，但巨大的可用性差距以及活塞客場 9 勝 5 敗的強勢表現，使天平傾向客隊。",
-     "odds": 1.95,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "DET",
-     "pick_zh": "活塞",
-     "pick_en": "Pistons",
-     "home_win_prob": 0.46,
-     "pred_margin": -2.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "Oklahoma City's injury report is catastrophic, removing nearly 146 minutes of rotation players including Jalen Williams, Chet Holmgren, and Alex Caruso. This outweighs Detroit's loss of Cade Cunningham and Jalen Duren, giving the Pistons a tangible talent and depth advantage despite playing on the road.",
-     "reasoning_zh": "雷霆的傷兵報告極為嚴重，缺陣近146分鐘的輪替球員，包括Jalen Williams、Chet Holmgren與Alex Caruso。這影響超過活塞失去Cade Cunningham與Jalen Duren的損失，使底特律即使在客場仍具備明顯的陣容深度與戰力優勢。",
-     "odds": 1.95,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "DET",
-     "pick_zh": "活塞",
-     "pick_en": "Pistons",
-     "home_win_prob": 0.44,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "low",
-     "reasoning": "Both clubs are shorthanded, but Oklahoma City is missing far more rotation minutes, including Williams and Holmgren, while Detroit’s absence of Cunningham is partly offset by fewer total minutes lost and a better road profile. Season scoring and the small OKC matchup edge point to a tight game, yet the injury signal and Detroit’s point differential support a narrow away win rather than the slight home favorite.",
-     "reasoning_zh": "兩隊都有重要傷兵，但雷霆缺席輪值時間遠多於活塞，包含Williams與Holmgren；活塞雖少了Cunningham，總缺席分鐘較少，且客場戰績與淨勝分較佳。季節得分與雷霆些微的對位優勢顯示這會是一場接近的比賽，但傷兵訊號與活塞的數據優勢支持客隊小勝，而非輕微的主場熱門。",
-     "odds": 1.95,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "DET",
-     "pick_zh": "活塞",
-     "pick_en": "Pistons",
-     "home_win_prob": 0.43,
-     "pred_margin": -3.0,
-     "pred_total": 215.0,
-     "confidence": "med",
-     "reasoning": "The decisive edge is the injury disparity: OKC is without roughly 146 minutes of rotation players including its second and third options, while Detroit's absences (61 minutes) are less severe even with Cade Cunningham out. Combined with Detroit's strong 9-5 road record and superior point differential, the Pistons should edge a close, lower-scoring game despite SGA's form and OKC's home court.",
-     "reasoning_zh": "關鍵差距在於傷兵問題：雷霆缺陣輪替約146分鐘，包括第二、第三得分點，而活塞雖失去Cade Cunningham，整體缺陣僅約61分鐘，衝擊較小。加上活塞客場戰績9勝5敗且淨勝分較佳，預期活塞能在低比分比賽中險勝，儘管SGA狀態火熱且雷霆握有主場優勢。",
-     "odds": 1.95,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [
-    {
-     "market": "spread",
-     "pick": "away +1",
-     "label": "讓分 活塞 +1",
-     "label_en": "Pistons +1",
-     "odds": 1.91,
-     "line": 1.0,
-     "edge": null,
-     "confidence": "med",
-     "why": "共識分差 -2.0 vs 盤口 -1（差 3.0 分）",
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "hits": null
-  },
-  {
-   "game_id": "2026-12-22_DAL@GSW",
-   "game_date": "2026-12-22",
-   "status": "scheduled",
-   "commence_time": "2026-12-23T03:30:00Z",
-   "tw": "12/22(二) 20:30",
-   "home": "GSW",
-   "away": "DAL",
-   "home_zh": "勇士",
-   "away_zh": "獨行俠",
-   "home_name": "Golden State Warriors",
-   "away_name": "Dallas Mavericks",
-   "home_en": "Warriors",
-   "away_en": "Mavericks",
-   "home_score": null,
-   "away_score": null,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-23T03:05:03Z",
-    "ml_home": 2.3,
-    "ml_away": 1.65,
-    "spread_line": 3.0,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.9
-   },
-   "consensus": {
-    "home_win_prob": 0.353,
-    "pred_margin": -5.7,
-    "pred_total": 221.4,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "DAL",
-    "fav_zh": "獨行俠",
-    "fav_en": "Mavericks",
-    "fav_prob": 0.647
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "DAL",
-     "pick_zh": "獨行俠",
-     "pick_en": "Mavericks",
-     "home_win_prob": 0.38,
-     "pred_margin": -6.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "Dallas has the clearer availability and recent-efficiency advantages, while Cooper Flagg enters in strong form. Golden State's excellent home record keeps the matchup competitive, but the absences of Curry, Green and multiple rotation players favor the Mavericks.",
-     "reasoning_zh": "達拉斯在人員可用性與近期攻防效率上都占有較明顯優勢，Cooper Flagg 的近況也相當出色。金州本季主場戰績優異，仍足以讓比賽保持競爭性，但 Curry、Green 與多名輪替球員缺陣，使獨行俠更值得看好。",
-     "odds": 1.65,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "DAL",
-     "pick_zh": "獨行俠",
-     "pick_en": "Mavericks",
-     "home_win_prob": 0.38,
-     "pred_margin": -4.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "Golden State is missing most of its veteran core, including Curry and Green, while Dallas has the best available player in Flagg, better recent efficiency and an extra day of rest. The Warriors' 10-2 home record and the absences of Irving and Washington keep this fairly close, so Dallas is a moderate rather than strong pick.",
-     "reasoning_zh": "勇士缺少Curry、Green等多數資深主力，獨行俠則擁有場上可出賽的最佳球員Flagg，近期攻防效率較佳，且多休息一天。不過勇士主場戰績10勝2敗，加上獨行俠也少了Irving與Washington，比分差距應不會太大，因此僅中度看好獨行俠勝出。",
-     "odds": 1.65,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "DAL",
-     "pick_zh": "獨行俠",
-     "pick_en": "Mavericks",
-     "home_win_prob": 0.35,
-     "pred_margin": -6.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "GSW has been dominant at home (10-2), but resting Stephen Curry and Draymond Green severely depletes their offensive and defensive capabilities. Although Dallas is missing Kyrie Irving, the availability of Cooper Flagg—who just dropped 48 points—and their superior recent net rating give the Mavericks a clear edge on the road.",
-     "reasoning_zh": "勇士雖然在主場擁有 10 勝 2 敗的強勢戰績，但本場比賽輪休了柯瑞 (Stephen Curry) 和格林 (Draymond Green)，攻防兩端戰力大減。儘管獨行俠也缺少了厄文 (Kyrie Irving)，但剛砍下 48 分的弗拉格 (Cooper Flagg) 狀態火熱，加上球隊近期的淨效率值佔優，客軍更有機會拿下勝利。",
-     "odds": 1.65,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "DAL",
-     "pick_zh": "獨行俠",
-     "pick_en": "Mavericks",
-     "home_win_prob": 0.32,
-     "pred_margin": -6.0,
-     "pred_total": 222.0,
-     "confidence": "med",
-     "reasoning": "Golden State is missing its top creators and defenders, while Dallas retains its best player in Flagg and has better recent efficiency. The injury and rest edges clearly favor Dallas despite the road setting.",
-     "reasoning_zh": "勇士缺少多名主力與防守核心，而獨行俠保有狀態火熱的 Flagg，近期效率也較佳。傷病與休息優勢明顯偏向獨行俠，即使客場作戰仍較被看好。",
-     "odds": 1.65,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "DAL",
-     "pick_zh": "獨行俠",
-     "pick_en": "Mavericks",
-     "home_win_prob": 0.3,
-     "pred_margin": -7.0,
-     "pred_total": 223.0,
-     "confidence": "high",
-     "reasoning": "Golden State is missing its three highest-usage veterans in Curry, Green and Horford, erasing nearly 100 minutes of core production and collapsing both its offense and defense. Dallas enters with more rest, a better net rating, and the league's hottest young star in Cooper Flagg, giving the Mavericks a clear edge despite Kyrie Irving's absence.",
-     "reasoning_zh": "勇士隊缺少 Curry、Green 與 Horford 三位核心老將，近 100 分鐘的攻防主力被抽離；獨行俠不僅休息更久、淨效率對位佔優，還有近期狀態火熱的 Cooper Flagg 坐鎮，即便缺少 Kyrie Irving 仍握有明顯優勢。",
-     "odds": 1.65,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "DAL",
-     "pick_zh": "獨行俠",
-     "pick_en": "Mavericks",
-     "home_win_prob": 0.37,
-     "pred_margin": -4.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "Dallas is the better side on the road because Golden State will be without Curry, Green, Butler, Porzingis, Horford, Melton and Moody, while the Mavericks still have Cooper Flagg in elite form. Efficiency, rest and all three modules favor Dallas, but Golden State's 10-2 home mark and Dallas's own absences keep this from a blowout.",
-     "reasoning_zh": "達拉斯即使客場作戰仍較占優，因為金州將缺少柯瑞、格林、巴特勒、波津吉斯、霍福德、梅爾頓與穆迪，獨行俠則仍有狀態正佳的弗拉格。效率、休息與三項模型都偏向達拉斯，但勇士主場10勝2敗，加上獨行俠也缺厄文、華盛頓與萊夫利，比賽不至於一面倒。",
-     "odds": 1.65,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "DAL",
-     "pick_zh": "獨行俠",
-     "pick_en": "Mavericks",
-     "home_win_prob": 0.37,
-     "pred_margin": -7.0,
-     "pred_total": 215.0,
-     "confidence": "med",
-     "reasoning": "Golden State is sitting Curry, Green, Horford and Melton (94 minutes of rotation) on the front side of a back-to-back, gutting a team whose only strong split is at home (10-2). Dallas is also shorthanded without Irving and Washington, but Flagg's recent dominance and the Mavericks' better recent net rating (+2.0 season, 6-4 L10) give them the clear edge on the road.",
-     "reasoning_zh": "勇士在背靠背前役輪休柯瑞、格林、霍福德與梅爾頓（合計約94分鐘輪值），唯一強項的主場戰力（10勝2敗）被大幅削弱。獨行俠雖少了厄文與華盛頓，但佛拉格狀態火燙（上場砍48分），且近10場淨效率較優，看好達拉斯客場取勝。",
-     "odds": 1.65,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
   {
    "game_id": "2026-12-23_DET@ATL",
    "game_date": "2026-12-23",
@@ -1187,6 +881,312 @@
  ],
  "results": [
   {
+   "game_id": "2026-12-22_DAL@GSW",
+   "game_date": "2026-12-22",
+   "status": "final",
+   "commence_time": "2026-12-23T03:30:00Z",
+   "tw": "12/22(二) 20:30",
+   "home": "GSW",
+   "away": "DAL",
+   "home_zh": "勇士",
+   "away_zh": "獨行俠",
+   "home_name": "Golden State Warriors",
+   "away_name": "Dallas Mavericks",
+   "home_en": "Warriors",
+   "away_en": "Mavericks",
+   "home_score": 118,
+   "away_score": 128,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-23T03:05:03Z",
+    "ml_home": 2.3,
+    "ml_away": 1.65,
+    "spread_line": 3.0,
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.9
+   },
+   "consensus": {
+    "home_win_prob": 0.353,
+    "pred_margin": -5.7,
+    "pred_total": 221.4,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "DAL",
+    "fav_zh": "獨行俠",
+    "fav_en": "Mavericks",
+    "fav_prob": 0.647
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.38,
+     "pred_margin": -6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Dallas has the clearer availability and recent-efficiency advantages, while Cooper Flagg enters in strong form. Golden State's excellent home record keeps the matchup competitive, but the absences of Curry, Green and multiple rotation players favor the Mavericks.",
+     "reasoning_zh": "達拉斯在人員可用性與近期攻防效率上都占有較明顯優勢，Cooper Flagg 的近況也相當出色。金州本季主場戰績優異，仍足以讓比賽保持競爭性，但 Curry、Green 與多名輪替球員缺陣，使獨行俠更值得看好。",
+     "odds": 1.65,
+     "result": "WON",
+     "pnl": 65.0
+    },
+    {
+     "name": "Claude",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.38,
+     "pred_margin": -4.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Golden State is missing most of its veteran core, including Curry and Green, while Dallas has the best available player in Flagg, better recent efficiency and an extra day of rest. The Warriors' 10-2 home record and the absences of Irving and Washington keep this fairly close, so Dallas is a moderate rather than strong pick.",
+     "reasoning_zh": "勇士缺少Curry、Green等多數資深主力，獨行俠則擁有場上可出賽的最佳球員Flagg，近期攻防效率較佳，且多休息一天。不過勇士主場戰績10勝2敗，加上獨行俠也少了Irving與Washington，比分差距應不會太大，因此僅中度看好獨行俠勝出。",
+     "odds": 1.65,
+     "result": "WON",
+     "pnl": 65.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.35,
+     "pred_margin": -6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "GSW has been dominant at home (10-2), but resting Stephen Curry and Draymond Green severely depletes their offensive and defensive capabilities. Although Dallas is missing Kyrie Irving, the availability of Cooper Flagg—who just dropped 48 points—and their superior recent net rating give the Mavericks a clear edge on the road.",
+     "reasoning_zh": "勇士雖然在主場擁有 10 勝 2 敗的強勢戰績，但本場比賽輪休了柯瑞 (Stephen Curry) 和格林 (Draymond Green)，攻防兩端戰力大減。儘管獨行俠也缺少了厄文 (Kyrie Irving)，但剛砍下 48 分的弗拉格 (Cooper Flagg) 狀態火熱，加上球隊近期的淨效率值佔優，客軍更有機會拿下勝利。",
+     "odds": 1.65,
+     "result": "WON",
+     "pnl": 65.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.32,
+     "pred_margin": -6.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Golden State is missing its top creators and defenders, while Dallas retains its best player in Flagg and has better recent efficiency. The injury and rest edges clearly favor Dallas despite the road setting.",
+     "reasoning_zh": "勇士缺少多名主力與防守核心，而獨行俠保有狀態火熱的 Flagg，近期效率也較佳。傷病與休息優勢明顯偏向獨行俠，即使客場作戰仍較被看好。",
+     "odds": 1.65,
+     "result": "WON",
+     "pnl": 65.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.3,
+     "pred_margin": -7.0,
+     "pred_total": 223.0,
+     "confidence": "high",
+     "reasoning": "Golden State is missing its three highest-usage veterans in Curry, Green and Horford, erasing nearly 100 minutes of core production and collapsing both its offense and defense. Dallas enters with more rest, a better net rating, and the league's hottest young star in Cooper Flagg, giving the Mavericks a clear edge despite Kyrie Irving's absence.",
+     "reasoning_zh": "勇士隊缺少 Curry、Green 與 Horford 三位核心老將，近 100 分鐘的攻防主力被抽離；獨行俠不僅休息更久、淨效率對位佔優，還有近期狀態火熱的 Cooper Flagg 坐鎮，即便缺少 Kyrie Irving 仍握有明顯優勢。",
+     "odds": 1.65,
+     "result": "WON",
+     "pnl": 65.0
+    },
+    {
+     "name": "Grok",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.37,
+     "pred_margin": -4.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Dallas is the better side on the road because Golden State will be without Curry, Green, Butler, Porzingis, Horford, Melton and Moody, while the Mavericks still have Cooper Flagg in elite form. Efficiency, rest and all three modules favor Dallas, but Golden State's 10-2 home mark and Dallas's own absences keep this from a blowout.",
+     "reasoning_zh": "達拉斯即使客場作戰仍較占優，因為金州將缺少柯瑞、格林、巴特勒、波津吉斯、霍福德、梅爾頓與穆迪，獨行俠則仍有狀態正佳的弗拉格。效率、休息與三項模型都偏向達拉斯，但勇士主場10勝2敗，加上獨行俠也缺厄文、華盛頓與萊夫利，比賽不至於一面倒。",
+     "odds": 1.65,
+     "result": "WON",
+     "pnl": 65.0
+    },
+    {
+     "name": "GLM",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.37,
+     "pred_margin": -7.0,
+     "pred_total": 215.0,
+     "confidence": "med",
+     "reasoning": "Golden State is sitting Curry, Green, Horford and Melton (94 minutes of rotation) on the front side of a back-to-back, gutting a team whose only strong split is at home (10-2). Dallas is also shorthanded without Irving and Washington, but Flagg's recent dominance and the Mavericks' better recent net rating (+2.0 season, 6-4 L10) give them the clear edge on the road.",
+     "reasoning_zh": "勇士在背靠背前役輪休柯瑞、格林、霍福德與梅爾頓（合計約94分鐘輪值），唯一強項的主場戰力（10勝2敗）被大幅削弱。獨行俠雖少了厄文與華盛頓，但佛拉格狀態火燙（上場砍48分），且近10場淨效率較優，看好達拉斯客場取勝。",
+     "odds": 1.65,
+     "result": "WON",
+     "pnl": 65.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
+  {
+   "game_id": "2026-12-22_DET@OKC",
+   "game_date": "2026-12-22",
+   "status": "final",
+   "commence_time": "2026-12-23T01:00:00Z",
+   "tw": "12/22(二) 18:00",
+   "home": "OKC",
+   "away": "DET",
+   "home_zh": "雷霆",
+   "away_zh": "活塞",
+   "home_name": "Oklahoma City Thunder",
+   "away_name": "Detroit Pistons",
+   "home_en": "Thunder",
+   "away_en": "Pistons",
+   "home_score": 117,
+   "away_score": 127,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-23T00:35:02Z",
+    "ml_home": 1.88,
+    "ml_away": 1.95,
+    "spread_line": -1.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
+   "consensus": {
+    "home_win_prob": 0.464,
+    "pred_margin": -2.0,
+    "pred_total": 218.9,
+    "agreement": 0.86,
+    "n_models": 7,
+    "fav": "DET",
+    "fav_zh": "活塞",
+    "fav_en": "Pistons",
+    "fav_prob": 0.536
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.47,
+     "pred_margin": -2.0,
+     "pred_total": 218.0,
+     "confidence": "low",
+     "reasoning": "Detroit's superior road record and much lighter injury burden narrowly outweigh Oklahoma City's home-court and recent matchup advantages. Cade Cunningham's absence limits Detroit's edge, making this a low-confidence pick.",
+     "reasoning_zh": "底特律較佳的客場戰績，加上傷兵造成的輪替損失明顯較少，略微壓過奧克拉荷馬市的主場與近期對位優勢。不過 Cade Cunningham 缺陣削弱了活塞的優勢，因此此預測信心偏低。",
+     "odds": 1.95,
+     "result": "WON",
+     "pnl": 95.0
+    },
+    {
+     "name": "Claude",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.56,
+     "pred_margin": 2.0,
+     "pred_total": 218.0,
+     "confidence": "low",
+     "reasoning": "OKC's depth is badly depleted, but Detroit loses its lead creator in Cunningham while the Thunder still have Gilgeous-Alexander, home court and a slightly better recent efficiency profile. Detroit's better season point differential, road record and healthier depth keep this close to a coin flip, so OKC gets only a narrow edge.",
+     "reasoning_zh": "雷霆輪替陣容嚴重缺兵，但活塞少了主要持球核心 Cunningham，而雷霆仍有 Gilgeous-Alexander 坐鎮，加上主場優勢與近期略佳的攻守效率。活塞整季得失分差較佳、客場戰績出色且陣容深度較完整，使這場比賽接近五五波，因此僅小幅看好雷霆。",
+     "odds": 1.88,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.47,
+     "pred_margin": -3.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Although the Thunder have Shai Gilgeous-Alexander, they are missing a staggering 146 minutes of rotation players, including Jalen Williams and Chet Holmgren. The Pistons are without Cade Cunningham, but their superior depth and strong 9-5 road record give them the edge to overcome a depleted Oklahoma City squad.",
+     "reasoning_zh": "儘管雷霆擁有 Shai Gilgeous-Alexander，但他們缺少了高達 146 分鐘的輪替球員上場時間，包含 Jalen Williams 與 Chet Holmgren。活塞雖然也少了 Cade Cunningham，但他們更完整的陣容深度與 9 勝 5 敗的優異客場戰績，讓他們有機會擊敗傷兵滿營的奧克拉荷馬大軍。",
+     "odds": 1.95,
+     "result": "WON",
+     "pnl": 95.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.42,
+     "pred_margin": -3.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Detroit's injury situation is far less severe than Oklahoma City's, with the Thunder missing 146 minutes of rotation players compared to 61 for the Pistons. While OKC has a slight lineup/pace edge and home court, the massive availability gap and Detroit's strong road form (9-5) tip the balance toward the away team.",
+     "reasoning_zh": "底特律的傷病情況遠比奧克拉荷馬輕微，雷霆缺少 146 分鐘的輪替球員，而活塞僅缺 61 分鐘。雖然雷霆在主場和節奏上略有優勢，但巨大的可用性差距以及活塞客場 9 勝 5 敗的強勢表現，使天平傾向客隊。",
+     "odds": 1.95,
+     "result": "WON",
+     "pnl": 95.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.46,
+     "pred_margin": -2.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Oklahoma City's injury report is catastrophic, removing nearly 146 minutes of rotation players including Jalen Williams, Chet Holmgren, and Alex Caruso. This outweighs Detroit's loss of Cade Cunningham and Jalen Duren, giving the Pistons a tangible talent and depth advantage despite playing on the road.",
+     "reasoning_zh": "雷霆的傷兵報告極為嚴重，缺陣近146分鐘的輪替球員，包括Jalen Williams、Chet Holmgren與Alex Caruso。這影響超過活塞失去Cade Cunningham與Jalen Duren的損失，使底特律即使在客場仍具備明顯的陣容深度與戰力優勢。",
+     "odds": 1.95,
+     "result": "WON",
+     "pnl": 95.0
+    },
+    {
+     "name": "Grok",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.44,
+     "pred_margin": -3.0,
+     "pred_total": 221.0,
+     "confidence": "low",
+     "reasoning": "Both clubs are shorthanded, but Oklahoma City is missing far more rotation minutes, including Williams and Holmgren, while Detroit’s absence of Cunningham is partly offset by fewer total minutes lost and a better road profile. Season scoring and the small OKC matchup edge point to a tight game, yet the injury signal and Detroit’s point differential support a narrow away win rather than the slight home favorite.",
+     "reasoning_zh": "兩隊都有重要傷兵，但雷霆缺席輪值時間遠多於活塞，包含Williams與Holmgren；活塞雖少了Cunningham，總缺席分鐘較少，且客場戰績與淨勝分較佳。季節得分與雷霆些微的對位優勢顯示這會是一場接近的比賽，但傷兵訊號與活塞的數據優勢支持客隊小勝，而非輕微的主場熱門。",
+     "odds": 1.95,
+     "result": "WON",
+     "pnl": 95.0
+    },
+    {
+     "name": "GLM",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.43,
+     "pred_margin": -3.0,
+     "pred_total": 215.0,
+     "confidence": "med",
+     "reasoning": "The decisive edge is the injury disparity: OKC is without roughly 146 minutes of rotation players including its second and third options, while Detroit's absences (61 minutes) are less severe even with Cade Cunningham out. Combined with Detroit's strong 9-5 road record and superior point differential, the Pistons should edge a close, lower-scoring game despite SGA's form and OKC's home court.",
+     "reasoning_zh": "關鍵差距在於傷兵問題：雷霆缺陣輪替約146分鐘，包括第二、第三得分點，而活塞雖失去Cade Cunningham，整體缺陣僅約61分鐘，衝擊較小。加上活塞客場戰績9勝5敗且淨勝分較佳，預期活塞能在低比分比賽中險勝，儘管SGA狀態火熱且雷霆握有主場優勢。",
+     "odds": 1.95,
+     "result": "WON",
+     "pnl": 95.0
+    }
+   ],
+   "recs": [
+    {
+     "market": "spread",
+     "pick": "away +1",
+     "label": "讓分 活塞 +1",
+     "label_en": "Pistons +1",
+     "odds": 1.91,
+     "line": 1.0,
+     "edge": null,
+     "confidence": "med",
+     "why": "共識分差 -2.0 vs 盤口 -1（差 3.0 分）",
+     "result": "WON",
+     "pnl": 91.0
+    }
+   ],
+   "hits": "6/7"
+  },
+  {
    "game_id": "2026-12-22_TOR@WAS",
    "game_date": "2026-12-22",
    "status": "final",
@@ -1235,8 +1235,8 @@
      "reasoning": "Toronto has played better recently, but the absences of Barnes and Poeltl significantly weaken its lineup. With equal rest and home court, Washington has a narrow edge in a close game.",
      "reasoning_zh": "多倫多近期表現較佳，但 Barnes 與 Poeltl 缺陣，明顯削弱球隊攻守與禁區穩定性。在休息天數相同的情況下，華盛頓憑藉主場優勢取得些微勝算。",
      "odds": 2.03,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 103.0
     },
     {
      "name": "Claude",
@@ -1250,8 +1250,8 @@
      "reasoning": "Toronto's stronger point differential and recent efficiency are largely offset by the absences of Barnes, Poeltl and Leonard, along with Washington's home court. Washington's 3-7 last 10 and weak defense keep Toronto a very slight favorite in a near coin-flip game.",
      "reasoning_zh": "暴龍的得失分差與近期攻守效率較佳，但 Barnes、Poeltl 和 Leonard 缺陣，加上巫師擁有主場優勢，大幅抵銷了這項優勢。巫師近 10 戰僅 3 勝 7 敗且防守不佳，因此在這場接近五五波的比賽中，仍極小幅看好暴龍。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1265,8 +1265,8 @@
      "reasoning": "Although Toronto has performed better overall this season, they are severely depleted by the absences of Scottie Barnes, Jakob Poeltl, and Kawhi Leonard. Washington boasts high-end talent in Anthony Davis and Trae Young, and with home-court advantage, they are well-positioned to capitalize on the Raptors' missing frontcourt and rotation depth.",
      "reasoning_zh": "儘管暴龍本季整體表現較佳，但他們因 Scottie Barnes、Jakob Poeltl 和 Kawhi Leonard 的缺陣而戰力大損。巫師擁有 Anthony Davis 和 Trae Young 等頂級球星，加上主場優勢，非常有機會利用暴龍前場與輪替深度的空缺拿下勝利。",
      "odds": 2.03,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 103.0
     },
     {
      "name": "DeepSeek",
@@ -1280,8 +1280,8 @@
      "reasoning": "Toronto's better recent net efficiency and form narrowly outweigh Washington's home-court and injury advantage, though the Raptors' missing starters make this a close game.",
      "reasoning_zh": "多倫多近期淨效率與近10場表現略優於華盛頓，雖然暴龍多名主力缺陣，但巫師整體攻守仍較差，因此預測暴龍客場小勝。",
      "odds": 1.83,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1295,8 +1295,8 @@
      "reasoning": "Toronto's superior team-efficiency ratings over the last ten games are heavily discounted by the absence of three core rotation players totaling 96 minutes per game. Washington retains its stars Anthony Davis and Trae Young, giving the Wizards a decisive availability advantage in a tight contest.",
      "reasoning_zh": "多倫多暴龍近十場的球隊效率數據雖然較佳，但三名核心輪替球員合計缺陣96分鐘，大幅削弱戰力。華盛頓巫師則保留安東尼·戴維斯與崔·楊等明星球員，在這場膠著對決中擁有決定性的陣容完整性優勢。",
      "odds": 2.03,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 103.0
     },
     {
      "name": "Grok",
@@ -1310,8 +1310,8 @@
      "reasoning": "Washington gets the home edge because Toronto is without Barnes, Poeltl, and Kawhi (about 96 rotation minutes) while the Wizards are nearly intact aside from Champagnie. Toronto’s better season efficiency and a recent win while shorthanded keep it close, but the health gap is the highest-confidence factor.",
      "reasoning_zh": "華盛頓主場占優，因多倫多缺少 Barnes、Poeltl 與 Kawhi（約 96 分鐘輪替），巫師除 Champagnie 外陣容近乎完整。暴龍賽季效率較佳，且近日缺陣仍能取勝，故分差不大，但健康差距是信心最高的因素。",
      "odds": 2.03,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 103.0
     },
     {
      "name": "GLM",
@@ -1325,8 +1325,8 @@
      "reasoning": "Toronto's better form and last-10 net rating edge is largely neutralized by massive injury absences (~96 mpg including Barnes, Poeltl and Kawhi), while Washington is nearly fully healthy and at home. With available talent rated roughly even, the healthier home side gets a slight edge in what is essentially a pick'em.",
      "reasoning_zh": "暴龍近況較佳(近10場5勝5敗、2連勝),但傷兵問題嚴重——Barnes、Poeltl、Kawhi與Jackson-Davis合計每場缺陣約96分鐘,而巫師僅缺約18分鐘且坐擁主場。在雙方可用戰力大致相當的情況下,傷兵較少的主隊在這場五五波中略佔上風。",
      "odds": 2.03,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 103.0
     }
    ],
    "recs": [
@@ -1340,11 +1340,11 @@
      "edge": null,
      "confidence": "med",
      "why": "共識分差 +1.6 vs 盤口 +1.5（差 3.1 分）",
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 91.0
     }
    ],
-   "hits": null
+   "hits": "5/7"
   },
   {
    "game_id": "2026-12-21_DEN@LAC",
