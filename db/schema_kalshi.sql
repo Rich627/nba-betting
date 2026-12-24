@@ -1,7 +1,9 @@
 -- 2026-12-21: Kalshi auto-bet log (kalshi/autobet.py). ADDITIVE, SAFE TO RE-RUN. Never drops.
 -- One row per (game, mode): at most one auto-bet per game. dry_run rows are written exactly
 -- like live rows but never reach the order endpoint. `status`:
---   skipped     card said skip, or the ask was above the top tier, or the cap was hit
+--   skipped     card said skip, the ask was above the top tier, the cap was hit, or the
+--               card was first seen after its order window (60-30 min before tip) closed
+--   deferred    card kept on the row until its order window opens (2026-12-24); no order yet
 --   dry_run     what a live run would have ordered (no order sent)
 --   submitting  live row written BEFORE the create-order call (crash-safe idempotency)
 --   placed      Kalshi accepted the order (order_id set)

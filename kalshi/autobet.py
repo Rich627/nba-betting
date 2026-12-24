@@ -17,6 +17,12 @@ scheduled tip-off, client_order_id derived from the game id. Moneyline only: no 
 no spreads, no in-game adds, at most one auto-bet per game (auto_bets primary key
 (game_id, mode) + the client_order_id; a canceled bet is never replaced).
 
+Order window (Rich approved 2026-12-24): an order is placed only when tip-off is 60..30 min
+away (KALSHI_MAX/MIN_MINUTES_BEFORE_TIP), after the final injury reports. A card evaluated
+earlier is stored as status 'deferred' (card fields kept on the row) and process_deferred()
+evaluates it on a later scheduler run once the window opens; a card first seen inside the
+last 30 min is skipped ('bet window passed'). Tiers, caps and card rules are unchanged.
+
 When the pre-tip re-check re-runs the models (injury / lineup change), reconcile() cancels a
 still-resting order if the card flipped to the other team, became a skip, could not be
 re-run, or the new P puts the order's limit above its tier's new ceiling. Contracts that
@@ -44,7 +50,7 @@ from kalshi.client import (CredentialsMissing, KalshiClient, KalshiError, Orders
 from kalshi.config import Config  # noqa: E402
 
 SERIES = "KXNBAGAME"
-RETRYABLE = ("skipped", "blocked", "error")          # no order exists; may be evaluated again
+RETRYABLE = ("skipped", "blocked", "error", "deferred")   # no order exists; may be evaluated again
 ACTIVE = ("dry_run", "placed", "submitting", "unknown")
 PENDING_TASK = "nba-kalshi"
 PENDING_PREFACE = ("NBA 系統 Kalshi 自動下單紀錄（kalshi/autobet.py）。這不是賽前卡，"
@@ -195,8 +201,17 @@ def evaluate(con, card, cfg, client=None, now=None, trader_factory=trading_clien
         save_row(con, {**base, "status": "skipped", "reason": f"card skip: {card['skip']}"})
         return None
     tip = T.parse_utc(card["tip_utc"])
-    if (tip - now).total_seconds() < cfg.min_lead_s:
+    lead_s = (tip - now).total_seconds()
+    if lead_s < cfg.min_lead_s:
         save_row(con, {**base, "status": "skipped", "reason": "too close to tip-off"})
+        return None
+    state, why = window_state(tip, now, cfg)
+    if state == "early":
+        save_row(con, {**base, "status": "deferred", "reason": why})
+        return None                                  # a later run places it (process_deferred)
+    if state == "passed":
+        print(f" [kalshi] {gid}: skipped, {why}")
+        save_row(con, {**base, "status": "skipped", "reason": why})
         return None
     trader = None
     if mode == "live":
@@ -235,6 +250,18 @@ def evaluate(con, card, cfg, client=None, now=None, trader_factory=trading_clien
         save_row(con, {**base, "status": "dry_run", "reason": None})
         return f"{tag}｜{matchup(card)} " + _fmt_order(base, tier, ask) + "，開賽自動失效"
     return _place_live(con, base, card, tier, ask, trader, tip)
+
+
+def window_state(tip, now, cfg):
+    """('early' | 'open' | 'passed', reason). Open = tip-MAX <= now <= tip-MIN (inclusive)."""
+    lo, hi = cfg.min_minutes_before_tip, cfg.max_minutes_before_tip
+    lead_min = (tip - now).total_seconds() / 60
+    opens = (tip - datetime.timedelta(minutes=hi)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if lead_min > hi:
+        return "early", f"deferred: bet window opens {opens} ({hi}-{lo} min before tip-off)"
+    if lead_min < lo:
+        return "passed", f"bet window passed: {lead_min:.0f} min before tip-off (window {hi}-{lo} min)"
+    return "open", ""
 
 
 def _transient(e):
@@ -302,7 +329,11 @@ def reconcile(con, game_id, card, cfg, client=None, now=None, trader_factory=tra
     matches the card. Never places a second bet for the same game."""
     row = get_row(con, game_id, cfg.mode)
     if not row or row["status"] in RETRYABLE:
-        return evaluate(con, card, cfg, client, now, trader_factory) if card else None
+        if card:
+            return evaluate(con, card, cfg, client, now, trader_factory)
+        if row and row["status"] == "deferred":   # withdrawn card must not be bet later
+            save_row(con, {**row, "status": "skipped", "reason": "card withdrawn before bet window"})
+        return None
     if row["status"] not in ACTIVE:
         return None
     keep, why = _still_valid(row, card, cfg)
@@ -355,6 +386,49 @@ def process(con, cards, cfg=None, recheck=False, client=None, now=None, trader_f
                     else evaluate(con, card, cfg, client, now, trader_factory) if card else None)
         except Exception as e:  # noqa: BLE001
             print(f" [kalshi] {gid} FAILED: {type(e).__name__}: {str(e)[:200]}")
+            line = None
+        if line:
+            lines.append(line)
+    return lines
+
+
+def deferred_card(con, row):
+    """Rebuild the card stored on a 'deferred' row, with the game's CURRENT tip-off time.
+    Returns (card, None) or (None, reason) when the game is no longer scheduled."""
+    g = con.execute("SELECT status, commence_time FROM games WHERE game_id=?", (row["game_id"],)).fetchone()
+    if not g or g["status"] != "scheduled" or not g["commence_time"]:
+        return None, f"game no longer scheduled ({g['status'] if g else 'missing'})"
+    _, away, home = _split_gid(row["game_id"])
+    return {"game_id": row["game_id"], "home": home, "away": away, "team": row["team"], "p": row["p"],
+            "agree_n": row["agree_n"], "n_models": row["n_models"], "tip_utc": g["commence_time"],
+            "skip": None}, None
+
+
+def process_deferred(con, cfg=None, client=None, now=None, trader_factory=trading_client):
+    """Evaluate every 'deferred' card whose order window is open (or has passed, which logs a
+    skip). Run on every scheduler pass after the regular evaluation. Returns 繁中 lines."""
+    cfg = cfg or Config.from_env()
+    if cfg.mode == "off":
+        return []
+    now = now or utcnow()
+    lines = []
+    rows = [dict(r) for r in con.execute(
+        "SELECT * FROM auto_bets WHERE mode=? AND status='deferred' ORDER BY tip_utc", (cfg.mode,))]
+    for row in rows:
+        gid = row["game_id"]
+        try:
+            card, why = deferred_card(con, row)
+            if card is None:
+                save_row(con, {**row, "status": "skipped", "reason": why})
+                continue
+            if window_state(T.parse_utc(card["tip_utc"]), now, cfg)[0] == "early":
+                if card["tip_utc"] != row.get("tip_utc"):   # tip-off moved: keep the row current
+                    save_row(con, {**row, "tip_utc": card["tip_utc"],
+                                   "reason": window_state(T.parse_utc(card["tip_utc"]), now, cfg)[1]})
+                continue
+            line = evaluate(con, card, cfg, client, now, trader_factory)
+        except Exception as e:  # noqa: BLE001
+            print(f" [kalshi] deferred {gid} FAILED: {type(e).__name__}: {str(e)[:200]}")
             line = None
         if line:
             lines.append(line)

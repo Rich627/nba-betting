@@ -42,6 +42,10 @@ Each run:
       game (needs KALSHI_LIVE_CONFIRM=yes + stored credentials). After a [7] re-run the
       card is reconciled: a flipped/withdrawn card cancels a still-resting order. Any
       Kalshi failure is logged and never stops the sweep. Summary -> pending nba-kalshi-*.md.
+      2026-12-24: orders go in only 60-30 min before tip-off (KALSHI_MAX/MIN_MINUTES_BEFORE_TIP).
+      A card evaluated earlier is stored 'deferred'; every sweep/settle/recheck run ends with
+      deferred_autobet_pass, which places it once the window is open (the :05/:20/:35/:50
+      re-check cron puts at least one run in every 30-min window up to a 21:50 MST tip).
 
 Usage:
   python3 scripts/run_scheduler.py                    # normal sweep
@@ -175,6 +179,25 @@ def autobet_pass(con, gids, dry_run, recheck=False):
                           task=AB.PENDING_TASK, preface=AB.PENDING_PREFACE)
     except Exception as e:  # noqa: BLE001
         print(f" [kalshi] FAILED (sweep unaffected): {type(e).__name__}: {str(e)[:200]}")
+
+
+def deferred_autobet_pass(con, dry_run):
+    """Place deferred cards whose 60-30 min order window is now open. Never raises."""
+    try:
+        cfg = AB.Config.from_env()
+        if cfg.mode == "off":
+            return
+        if dry_run:
+            print(f" [kalshi] scheduler --dry-run: deferred auto-bets ({cfg.mode}) not evaluated")
+            return
+        lines = AB.process_deferred(con, cfg, now=utcnow())
+        if lines:
+            print(f" [kalshi] {cfg.mode}: deferred window pass, {len(lines)} line(s)")
+        if lines and cfg.notify:
+            queue_message("Kalshi 自動下單", AB.summary(lines, cfg), False,
+                          task=AB.PENDING_TASK, preface=AB.PENDING_PREFACE)
+    except Exception as e:  # noqa: BLE001
+        print(f" [kalshi] deferred pass FAILED (run unaffected): {type(e).__name__}: {str(e)[:200]}")
 
 
 # ----------------------------------------------------------------------------- passes
@@ -607,6 +630,7 @@ def main():
             if odds_key and not skip_odds:
                 print(f" [odds] {fetch_odds.fetch_upcoming(con, markets=os.environ.get('NBA_ODDS_MARKETS', 'h2h,spreads'))[2]}")
         n = recheck_pass(con, a.dry_run, refresh_odds=refresh_odds)
+        deferred_autobet_pass(con, a.dry_run)
         for path in _PENDING_PATHS:
             print(f"\n[pending] {path}")
         return 10 if n and not a.dry_run else 0
@@ -643,6 +667,7 @@ def main():
         digest_pass(con, a.dry_run)
     else:
         notification_pass(con, a.hours_ahead, skip_models=not ok_key, dry_run=a.dry_run, limit=a.limit)
+        deferred_autobet_pass(con, a.dry_run)
 
     if _PENDING_PATHS:
         for path in _PENDING_PATHS:
