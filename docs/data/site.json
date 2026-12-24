@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:35:55-07:00",
+ "generated_at": "2026-12-23T17:03:36-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,7 +13,7 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 330,
+  "n_predicted_games": 333,
   "n_recs": 64,
   "recs_won": 30,
   "recs_graded": 63,
@@ -113,7 +113,8 @@
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "series": {
    "Claude": [
@@ -165,6 +166,7 @@
     -678.0,
     -708.0,
     -546.0,
+    -681.0,
     -681.0
    ],
    "DeepSeek": [
@@ -216,6 +218,7 @@
     -1237.0,
     -1167.0,
     -996.0,
+    -936.0,
     -936.0
    ],
    "GLM": [
@@ -267,6 +270,7 @@
     -1574.0,
     -1604.0,
     -1442.0,
+    -1179.0,
     -1179.0
    ],
    "GPT": [
@@ -318,6 +322,7 @@
     -1354.0,
     -1384.0,
     -1222.0,
+    -959.0,
     -959.0
    ],
    "Gemini": [
@@ -369,6 +374,7 @@
     -1281.0,
     -1311.0,
     -1354.0,
+    -1091.0,
     -1091.0
    ],
    "Grok": [
@@ -420,6 +426,7 @@
     -1558.0,
     -1588.0,
     -1600.0,
+    -1337.0,
     -1337.0
    ],
    "Kimi": [
@@ -471,6 +478,7 @@
     -1980.0,
     -1745.0,
     -1757.0,
+    -1494.0,
     -1494.0
    ]
   }
@@ -494,12 +502,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.71,
     "ml_away": 2.2,
     "spread_line": -2.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.92
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.504,
@@ -640,12 +648,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.61,
     "ml_away": 2.4,
-    "spread_line": -3.5,
-    "spread_home_odds": 1.87,
-    "spread_away_odds": 1.93
+    "spread_line": -4.0,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.56,
@@ -786,12 +794,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 4.3,
     "ml_away": 1.24,
     "spread_line": 10.0,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.9
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.249,
@@ -932,9 +940,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.22,
-    "ml_away": 4.6,
+    "ml_away": 4.58,
     "spread_line": -10.5,
     "spread_home_odds": 1.93,
     "spread_away_odds": 1.89
@@ -1078,8 +1086,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
-    "ml_home": 4.85,
+    "fetched_at": "2026-12-24T00:00:07Z",
+    "ml_home": 4.9,
     "ml_away": 1.2,
     "spread_line": 11.0,
     "spread_home_odds": 1.91,
@@ -1224,7 +1232,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.29,
     "ml_away": 3.75,
     "spread_line": -8.5,
@@ -1370,12 +1378,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.31,
     "ml_away": 3.6,
     "spread_line": -8.5,
     "spread_home_odds": 1.93,
-    "spread_away_odds": 1.88
+    "spread_away_odds": 1.89
    },
    "consensus": {
     "home_win_prob": 0.645,
@@ -1501,12 +1509,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
-    "ml_home": 2.81,
-    "ml_away": 1.47,
-    "spread_line": 5.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.9
+    "fetched_at": "2026-12-24T00:00:07Z",
+    "ml_home": 2.9,
+    "ml_away": 1.44,
+    "spread_line": 6.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.274,
@@ -1661,11 +1669,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.41,
-    "ml_away": 3.06,
+    "ml_away": 3.0,
     "spread_line": -6.5,
-    "spread_home_odds": 1.91,
+    "spread_home_odds": 1.9,
     "spread_away_odds": 1.93
    },
    "consensus": {
@@ -1807,8 +1815,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
-    "ml_home": 4.94,
+    "fetched_at": "2026-12-24T00:00:07Z",
+    "ml_home": 4.92,
     "ml_away": 1.2,
     "spread_line": 11.5,
     "spread_home_odds": 1.93,
@@ -1953,7 +1961,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 2.2,
     "ml_away": 1.71,
     "spread_line": 2.5,
@@ -2099,15 +2107,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.8,
     "ml_away": 2.05,
     "spread_line": -1.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.557,
+    "pred_margin": 3.0,
+    "pred_total": 225.9,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "PHX",
+    "fav_zh": "太陽",
+    "fav_en": "Suns",
+    "fav_prob": 0.557
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.55,
+     "pred_margin": 3.0,
+     "pred_total": 227.0,
+     "confidence": "low",
+     "reasoning": "Phoenix gets a narrow edge from home court, its five-game winning streak, and Indiana's heavier confirmed injury burden. Indiana's superior last-10 matchup metrics keep the projection close, while numerous questionable players limit confidence.",
+     "reasoning_zh": "鳳凰城憑藉主場優勢、五連勝近況，以及印第安納較嚴重的確定傷兵負擔而略占上風。溜馬近10場的攻防對位數據較佳，使預測維持接近，但雙方多名主力出賽成疑，因此信心偏低。",
+     "odds": 1.8,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.53,
+     "pred_margin": 1.0,
+     "pred_total": 227.0,
+     "confidence": "low",
+     "reasoning": "Season point differentials are nearly equal and Indiana has been more efficient over the last 10 games, but Haliburton's absence and a longer questionable list offset much of that edge. Home court and Devin Booker's form tilt a near coin-flip slightly to Phoenix, a little below or in line with the market's lean.",
+     "reasoning_zh": "兩隊本季得失分差幾乎相同，溜馬近10場攻守效率較佳，但Haliburton缺陣加上多名球員出賽成疑，抵銷了大部分優勢。太陽擁有主場之利且Devin Booker手感火燙，因此在這場接近五五波的比賽中略微看好太陽，與市場看法大致相符或略低。",
+     "odds": 1.8,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.58,
+     "pred_margin": 4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "With Tyrese Haliburton sidelined, the Pacers lose their primary offensive engine, making it difficult to keep pace with a surging Suns team. Phoenix is riding a five-game winning streak behind Devin Booker's elite scoring, and their healthier backcourt should exploit Indiana's depleted rotation to secure the home victory.",
+     "reasoning_zh": "溜馬缺少了主力控衛 Tyrese Haliburton，這對他們的進攻體系是巨大的打擊，難以與近況極佳的太陽抗衡。太陽目前處於五連勝，Devin Booker 手感火熱，加上後場陣容相對健康，預期能把握主場優勢擊敗傷兵滿營的溜馬。",
+     "odds": 1.8,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.57,
+     "pred_margin": 3.0,
+     "pred_total": 229.0,
+     "confidence": "med",
+     "reasoning": "Phoenix's home court, five-game win streak, and Indiana's missing Tyrese Haliburton give the Suns a narrow edge, though Indiana's pace and available player metrics keep it close.",
+     "reasoning_zh": "鳳凰城有主場優勢、五連勝氣勢，且印第安那缺少 Tyrese Haliburton，讓太陽略占上風；不過溜馬的節奏與可用球員效率讓比賽保持接近。",
+     "odds": 1.8,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.54,
+     "pred_margin": 2.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "The highest-confidence data point favors Phoenix because Indiana is missing far more critical minutes, but Indiana's superior recent efficiency and starter z-scores keep the game within a single possession.",
+     "reasoning_zh": "最高信賴度的數據顯示鳳凰城佔優，因為溜馬缺席的關鍵上場時間遠多於對手；但印第安納近期較佳的效率與先發球員評分讓勝負差距維持在一球以內。",
+     "odds": 1.8,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.56,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Phoenix is the slight pick because Indiana is more shorthanded, especially without Haliburton, while the Suns are on a five-game win streak. Indiana's stronger recent efficiency and a thin Phoenix home record keep this close, so confidence stays moderate.",
+     "reasoning_zh": "太陽略占上風，主因溜馬傷兵更多，尤其Haliburton確定缺陣，而太陽正處五連勝。溜馬近期進攻與淨效率較佳，加上太陽主場戰績僅7勝8敗，因此分差不大，信心維持中等。",
+     "odds": 1.8,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "PHX",
+     "pick_zh": "太陽",
+     "pick_en": "Suns",
+     "home_win_prob": 0.57,
+     "pred_margin": 5.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Indiana's superior recent per-possession numbers favor them on paper, but those figures were produced with Haliburton active, and the Pacers carry a much larger injury load (-96 minutes vs -56) on the road. Phoenix's five-game win streak, Booker's peak form, and home court — reinforced by the highest-confidence module (injuries/rest, +0.55) — outweigh the matchup and player-ability edges, yielding a modest Suns advantage around 57%.",
+     "reasoning_zh": "溜馬近期每百回合數據較佳，但那是哈利伯頓在陣時的成績，且傷兵負擔明顯偏重（-96分鐘 對 太陽-56分鐘）又是客場出擊。太陽挾五連勝、布克剛繳出40分的巔峰狀態加上主場優勢，配合信心最高的傷病與休息模組（+0.55），壓過對位與球員能力的劣勢，太陽約有57%的小幅勝算。",
+     "odds": 1.8,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -2129,15 +2253,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
-    "ml_home": 1.62,
+    "fetched_at": "2026-12-24T00:00:07Z",
+    "ml_home": 1.63,
     "ml_away": 2.33,
     "spread_line": -3.5,
-    "spread_home_odds": 1.93,
+    "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.653,
+    "pred_margin": 5.3,
+    "pred_total": 228.7,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "LAL",
+    "fav_zh": "湖人",
+    "fav_en": "Lakers",
+    "fav_prob": 0.653
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.64,
+     "pred_margin": 4.0,
+     "pred_total": 230.0,
+     "confidence": "med",
+     "reasoning": "LAL's superior season form, home record, and recent efficiency profile make it the more likely winner. Denver's Jokić-Murray core and respectable road record keep the matchup competitive, so confidence is moderate rather than high.",
+     "reasoning_zh": "湖人憑藉較佳的球季戰績、主場表現與近期攻守效率，更有機會取勝。丹佛仍有 Jokić 與 Murray 的核心組合，加上客場戰績不差，因此比賽應具競爭性，信心僅為中等。",
+     "odds": 1.63,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.66,
+     "pred_margin": 5.0,
+     "pred_total": 231.0,
+     "confidence": "med",
+     "reasoning": "The Lakers have the better record, point differential and recent two-way efficiency, plus home court with rest even. Denver's Jokić-Murray core and its 38-point win after the Gordon trade suggest the season numbers may understate its current level, so the edge is moderate rather than large.",
+     "reasoning_zh": "湖人在戰績、得失分差與近期攻守效率上都優於金塊，且坐擁主場優勢，雙方休息天數相同。不過金塊有 Jokić 與 Murray 坐鎮，加上 Gordon 交易後以 38 分之差大勝快艇，球季數據可能低估其目前實力，因此湖人的優勢屬中等而非懸殊。",
+     "odds": 1.63,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.65,
+     "pred_margin": 6.0,
+     "pred_total": 228.0,
+     "confidence": "high",
+     "reasoning": "The Lakers are in excellent form with a 23-6 record and a 5-game winning streak, led by Luka Doncic. Denver is adjusting to life without Aaron Gordon, and while Jokic and Murray are formidable, the Lakers' superior depth, home-court advantage, and stronger net rating give them a clear edge.",
+     "reasoning_zh": "湖人目前狀態極佳，戰績23勝6敗且處於5連勝，由 Luka Doncic 領軍。金塊剛交易走 Aaron Gordon，陣容仍在磨合，儘管擁有 Jokic 和 Murray，但湖人在主場優勢、陣容深度及淨勝分數據上都佔有明顯優勢。",
+     "odds": 1.63,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.66,
+     "pred_margin": 5.0,
+     "pred_total": 229.0,
+     "confidence": "med",
+     "reasoning": "The Lakers' superior record, home form, and current win streak plus Denver's rotation adjustment and missing bench minutes point to a Los Angeles win. The projected gap is modest but enough to cover a short spread, with LAL holding the stronger starting unit and defensive edge.",
+     "reasoning_zh": "湖人整體戰績、主場表現與近期五連勝明顯優於金塊；金塊少了Trevon Brazile且正在磨合Aaron Gordon交易後的新陣容。量化模組也全面偏向湖人，但差距僅中等，預期湖人小勝。",
+     "odds": 1.63,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.69,
+     "pred_margin": 6.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "The Lakers dominate across every quantitative metric—net rating, home form, lineup strength (+0.98 vs +0.78), and health—while the Nuggets are adjusting to a post-trade rotation without Aaron Gordon and carry a negative recent trend (4-6 in last 10).",
+     "reasoning_zh": "湖人隊在每項量化指標——淨效率、主場戰績、陣容強度（+0.98 對 +0.78）與健康狀況——均佔上風；金塊隊在交易走 Aaron Gordon 後正調整輪替，且近 10 場僅 4 勝 6 負，劣勢明顯。",
+     "odds": 1.63,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.64,
+     "pred_margin": 5.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "Lakers are the better side on record, recent form, net rating, and the +5.6 per-100 matchup edge, with rest even and only a minor questionable for LAL. Denver still has Jokic and Murray and a new Hachimura-for-Gordon frontcourt, so this projects as a moderate home win rather than a blowout.",
+     "reasoning_zh": "湖人在戰績、近期狀態、淨勝分與每百回合+5.6的對位優勢上都較佳，雙方休息相同，湖人僅有輕微出賽成疑。金塊仍有約基奇與穆雷，前場也剛以八村壘取代高登，因此預估為主場中等幅度取勝，而非大勝。",
+     "odds": 1.63,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.63,
+     "pred_margin": 6.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "All signals align with the home side: LAL's superior record, five-game win streak, and a +5.6 per-100 matchup edge over a Denver team that is 4-6 in its last 10 and reshaping its rotation after the Gordon trade. Jokić and a strong Hachimura debut keep Denver competitive, but the projected margin is around 6 points at a neutral-ish pace (~100 possessions).",
+     "reasoning_zh": "各項數據一致偏向主隊：湖人戰績、五連勝與每百回合淨勝 +5.6 的對位優勢，明顯優於近10場4勝6敗且剛交易掉Aaron Gordon、輪替仍在調整的金塊。約基奇與八村壘的亮眼表現能讓金塊保有競爭力，但預估湖人仍以約6分差在主場取勝。",
+     "odds": 1.63,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -2159,15 +2399,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
-    "ml_home": 3.21,
+    "fetched_at": "2026-12-24T00:00:07Z",
+    "ml_home": 3.2,
     "ml_away": 1.37,
     "spread_line": 7.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.284,
+    "pred_margin": -7.6,
+    "pred_total": 223.6,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "DAL",
+    "fav_zh": "獨行俠",
+    "fav_en": "Mavericks",
+    "fav_prob": 0.716
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.24,
+     "pred_margin": -8.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Dallas is the stronger team and owns a substantial recent efficiency and lineup-quality edge. Sacramento's rest advantage and Dallas' depleted back-to-back rotation create upset risk, but the Kings' weak defense and poor home record still make Dallas the more likely winner.",
+     "reasoning_zh": "達拉斯整體實力較強，近期攻防效率與先發陣容品質也有明顯優勢。沙加緬度在休息天數上占優，加上達拉斯背靠背且多人缺陣，確實提高爆冷風險；但國王防守不佳、主場戰績低迷，獨行俠仍是較可能獲勝的一方。",
+     "odds": 1.37,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.26,
+     "pred_margin": -8.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Dallas is clearly the better team on season differential and recent efficiency, and Sacramento is just 2-13 at home. The back-to-back and the absences of Irving and Washington narrow the gap, pointing to a Dallas win by about 8 points with meaningful upset risk.",
+     "reasoning_zh": "獨行俠在賽季淨勝分與近期攻守效率上明顯優於國王，且國王主場戰績僅 2 勝 13 敗。不過獨行俠背靠背出賽，又缺少 Irving 與 Washington，使差距縮小，預估獨行俠約贏 8 分，但仍有一定的爆冷風險。",
+     "odds": 1.37,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.28,
+     "pred_margin": -9.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "Despite playing on a back-to-back and missing Kyrie Irving, the Mavericks hold a massive talent and statistical advantage over a struggling Kings team that sits at 4-24. Cooper Flagg's recent dominance should be enough to exploit Sacramento's extremely weak defense.",
+     "reasoning_zh": "儘管獨行俠處於背靠背出賽且缺少厄文（Kyrie Irving），但他們在天賦與數據上仍遠勝目前僅有4勝24敗的國王。庫珀·弗拉格（Cooper Flagg）近期的統治力足以撕裂國王極度疲軟的防線。",
+     "odds": 1.37,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.28,
+     "pred_margin": -8.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Dallas is the better team by record, point differential, and lineup strength, but Sacramento's rest advantage and Dallas' back-to-back plus key injuries (Irving, Washington) narrow the gap. The model still projects a comfortable Dallas win, though not a blowout.",
+     "reasoning_zh": "達拉斯在戰績、得失分差和陣容強度上都優於沙加緬度，但國王有休息優勢，且獨行俠背靠背加上厄文、華盛頓缺陣，縮小了差距。模型仍預測達拉斯獲勝，但不會是大比分。",
+     "odds": 1.37,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.29,
+     "pred_margin": -7.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "Despite Dallas facing a back-to-back and significant injury absences, the quantitative matchup data reveals a massive per-possession efficiency advantage and a far stronger projected starting lineup anchored by Cooper Flagg, while Sacramento's 2-13 home record and recent 33-point defeat confirm the Kings remain fundamentally outmatched.",
+     "reasoning_zh": "儘管達拉斯面臨背靠背與大量傷兵缺陣，量化對位數據顯示其在每百回合效率與先發陣容強度上仍具壓倒性優勢，加上 Cooper Flagg 的頂尖表現；反觀沙加緬度主場僅 2 勝 13 負且剛吞下 33 分慘敗，休息優勢難以彌補根本的戰力落差。",
+     "odds": 1.37,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.36,
+     "pred_margin": -6.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Dallas is the clearly better side by record, net rating, and projected lineup, while Sacramento’s offense and home results are among the league’s worst. The Mavericks’ back-to-back and absences are a real drag and justify a tighter margin than the raw efficiency gap, but not enough to flip the pick.",
+     "reasoning_zh": "達拉斯在戰績、淨效率與預計先發強度上都明顯優於沙加緬度，國王進攻與主場成績都屬聯盟末段。獨行俠背靠背且缺少厄文、華盛頓與萊夫利，會壓縮分差，但仍不足以翻轉勝負。",
+     "odds": 1.37,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.28,
+     "pred_margin": -7.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Despite Dallas being on a back-to-back and missing Irving and Washington, Sacramento's historically bad form (4-24, -12.2 diff, 2-13 at home) and a ~15.6 per-100 net rating gap make Dallas a clear favorite. The rest/injury edge for Sacramento only narrows the margin, keeping Dallas around a 7-point favorite with moderate confidence.",
+     "reasoning_zh": "儘管獨行俠處於背靠背賽程且缺少厄文與華盛頓，國王本季戰績慘澹（4勝24敗、淨勝分-12.2、主場2勝13敗），加上近十場每百回合淨效率差距約15.6分，使獨行俠仍是明顯的讓分熱門。國王的體能與傷兵優勢僅能縮小分差，預估獨行俠讓約7分左右獲勝，信心程度中等。",
+     "odds": 1.37,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -2189,12 +2545,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-23T23:35:02Z",
-    "ml_home": 2.53,
+    "fetched_at": "2026-12-24T00:00:07Z",
+    "ml_home": 2.54,
     "ml_away": 1.56,
     "spread_line": 4.5,
     "spread_home_odds": 1.94,
-    "spread_away_odds": 1.89
+    "spread_away_odds": 1.88
    },
    "consensus": null,
    "models": [],
@@ -2219,7 +2575,7 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 2.35,
     "ml_away": 1.62,
     "spread_line": 3.5,
@@ -2252,12 +2608,12 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.43,
     "ml_away": 2.91,
     "spread_line": -6.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.93,
+    "spread_away_odds": 1.92,
     "total_line": 230.5,
     "over_odds": 1.89,
     "under_odds": 1.92
@@ -2285,7 +2641,7 @@
    "away_score": null,
    "odds": {
     "n_books": 7,
-    "fetched_at": "2026-12-23T23:35:02Z",
+    "fetched_at": "2026-12-24T00:00:07Z",
     "ml_home": 1.33,
     "ml_away": 3.35,
     "spread_line": -7.5,
