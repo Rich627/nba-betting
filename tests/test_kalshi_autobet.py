@@ -12,7 +12,7 @@ from tests.helpers import DatabaseTest
 from tests.kalshi_fakes import FakeSession, market
 
 NOW = datetime.datetime(2026, 12, 21, 22, tzinfo=datetime.timezone.utc)
-TIP = NOW + datetime.timedelta(hours=2)
+TIP = NOW + datetime.timedelta(minutes=45)   # inside the 60-30 min order window
 GID = "2026-12-21_PHI@PHX"
 TICKER = "KXNBAGAME-26DEC21PHIPHX-PHX"
 BASE = "https://external-api.kalshi.com/trade-api/v2"
@@ -294,7 +294,7 @@ class RecheckFlipTests(DatabaseTest):
         self.con.execute("INSERT INTO player_season_stats(player_key,player,team,gp,avg_min,avg_pts,as_of) "
                          "VALUES('jaylen brown','Jaylen Brown','BOS',8,34,25,'x')")
         scheduler._CARDS.clear()
-        self.gid = self.game(gid="2026-12-21_LAL@BOS", tip=NOW + datetime.timedelta(minutes=20))["game_id"]
+        self.gid = self.game(gid="2026-12-21_LAL@BOS", tip=NOW + datetime.timedelta(minutes=45))["game_id"]
         t = AB.market_ticker(self.gid, "BOS")
         self.session = FakeSession({("GET", f"/markets/{t}"): market(t, "0.7000")})
         self.contexts.enter_context(patch.object(AB, "public_client",
@@ -313,10 +313,170 @@ class RecheckFlipTests(DatabaseTest):
             scheduler.notification_pass(self.con, 3, False, False)
         self.assertEqual(AB.get_row(self.con, self.gid, "dry_run")["status"], "dry_run")
         self.set_status("Out")
-        with patch.object(scheduler.M, "predict_all", return_value={f"M{i}": self.FLIP for i in range(7)}):
+        later = NOW + datetime.timedelta(minutes=25)              # tip in 20 min: re-check window
+        with patch.object(scheduler.M, "predict_all", return_value={f"M{i}": self.FLIP for i in range(7)}), \
+                patch.object(scheduler, "utcnow", return_value=later):
             scheduler.recheck_pass(self.con, False, refresh_odds=lambda: None)
         row = AB.get_row(self.con, self.gid, "dry_run")
         self.assertEqual(row["status"], "canceled")
         self.assertIn("勝方翻成", row["reason"])
         self.assertEqual(self.queued.call_args_list[-1].kwargs.get("task"), "nba-kalshi")
         self.assertEqual(self.session.posts(), [])
+
+
+class OrderWindowTests(DatabaseTest):
+    """2026-12-24: orders only 60-30 min before tip-off; earlier cards are deferred."""
+    FAR_TIP = NOW + datetime.timedelta(hours=2)
+
+    def setUp(self):
+        super().setUp()
+        self.contexts.enter_context(contextlib.redirect_stdout(io.StringIO()))
+        self.cfg = Config(mode="dry_run")
+        self.session = FakeSession({("GET", f"/markets/{TICKER}"): market(TICKER, "0.5500")})
+        self.client = KalshiClient(BASE, session=self.session)
+        self.no_trader = lambda cfg: self.fail("dry_run must not build a trading client")
+
+    def at(self, minutes_before_tip, tip=None):
+        return (tip or self.FAR_TIP) - datetime.timedelta(minutes=minutes_before_tip)
+
+    def ev(self, now, tip=None, c=None):
+        return AB.evaluate(self.con, c or card(tip=tip or self.FAR_TIP), self.cfg, self.client, now,
+                           trader_factory=self.no_trader)
+
+    def deferred(self, now):
+        return AB.process_deferred(self.con, self.cfg, self.client, now, trader_factory=self.no_trader)
+
+    def test_config_defaults_env_and_invalid(self):
+        self.assertEqual((Config().min_minutes_before_tip, Config().max_minutes_before_tip), (30, 60))
+        c = Config.from_env({})
+        self.assertEqual((c.min_minutes_before_tip, c.max_minutes_before_tip), (30, 60))
+        c = Config.from_env({"KALSHI_MIN_MINUTES_BEFORE_TIP": "20", "KALSHI_MAX_MINUTES_BEFORE_TIP": "45"})
+        self.assertEqual((c.min_minutes_before_tip, c.max_minutes_before_tip), (20, 45))
+        for lo, hi in (("60", "30"), ("x", "60"), ("-5", "60"), ("30", "30")):
+            c = Config.from_env({"KALSHI_MIN_MINUTES_BEFORE_TIP": lo, "KALSHI_MAX_MINUTES_BEFORE_TIP": hi})
+            self.assertEqual((c.min_minutes_before_tip, c.max_minutes_before_tip), (30, 60), (lo, hi))
+
+    def test_window_boundaries_inclusive(self):
+        tip = self.FAR_TIP
+        for minutes, state in ((61, "early"), (60.5, "early"), (60, "open"), (45, "open"),
+                               (30, "open"), (29.5, "passed"), (5, "passed")):
+            with self.subTest(minutes=minutes):
+                now = tip - datetime.timedelta(minutes=minutes)
+                self.assertEqual(AB.window_state(tip, now, self.cfg)[0], state)
+
+    def test_early_card_is_deferred_then_placed_once_window_opens(self):
+        self.assertIsNone(self.ev(self.at(120)))                  # sweep 2h before tip
+        row = AB.get_row(self.con, GID, "dry_run")
+        self.assertEqual((row["status"], row["team"], row["p"]), ("deferred", "PHX", 62))
+        self.assertIn("bet window opens", row["reason"])
+        self.assertEqual(self.session.calls, [])                  # no market lookup while deferred
+        self.game(gid=GID, tip=self.FAR_TIP)
+        self.assertEqual(self.deferred(self.at(75)), [])          # re-check 75 min out: still early
+        self.assertEqual(AB.get_row(self.con, GID, "dry_run")["status"], "deferred")
+        lines = self.deferred(self.at(50))                        # window open
+        self.assertEqual(len(lines), 1)
+        self.assertIn("模擬", lines[0])
+        row = AB.get_row(self.con, GID, "dry_run")
+        self.assertEqual((row["status"], row["tier"], row["limit_cents"], row["count"]), ("dry_run", 1, 57, 35))
+        n_calls = len(self.session.calls)
+        self.assertEqual(self.deferred(self.at(35)), [])          # dedup: never a second bet
+        self.assertIsNone(self.ev(self.at(35)))
+        self.assertEqual(len(self.session.calls), n_calls)
+        self.assertEqual(self.con.execute("SELECT COUNT(*) FROM auto_bets").fetchone()[0], 1)
+        self.assertEqual(self.session.posts(), [])
+
+    def test_card_first_seen_after_window_is_skipped(self):
+        self.assertIsNone(self.ev(self.at(20)))
+        row = AB.get_row(self.con, GID, "dry_run")
+        self.assertEqual(row["status"], "skipped")
+        self.assertIn("bet window passed", row["reason"])
+        self.assertEqual(self.session.calls, [])
+
+    def test_deferred_missed_window_is_skipped_with_reason(self):
+        self.ev(self.at(120))
+        self.game(gid=GID, tip=self.FAR_TIP)
+        self.assertEqual(self.deferred(self.at(10)), [])
+        row = AB.get_row(self.con, GID, "dry_run")
+        self.assertEqual(row["status"], "skipped")
+        self.assertIn("bet window passed", row["reason"])
+        self.assertEqual(self.session.calls, [])
+
+    def test_deferred_follows_moved_tipoff_and_postponement(self):
+        self.ev(self.at(120))
+        later_tip = self.FAR_TIP + datetime.timedelta(hours=1)
+        self.game(gid=GID, tip=later_tip)
+        self.assertEqual(self.deferred(self.at(50)), [])          # old window, but tip moved +1h
+        row = AB.get_row(self.con, GID, "dry_run")
+        self.assertEqual((row["status"], row["tip_utc"]), ("deferred", later_tip.strftime("%Y-%m-%dT%H:%M:%SZ")))
+        self.assertEqual(len(self.deferred(self.at(50, later_tip))), 1)
+        self.con.execute("DELETE FROM auto_bets")
+        self.ev(self.at(120))
+        self.con.execute("UPDATE games SET status='postponed' WHERE game_id=?", (GID,))
+        self.assertEqual(self.deferred(self.at(50, later_tip)), [])
+        self.assertIn("no longer scheduled", AB.get_row(self.con, GID, "dry_run")["reason"])
+
+    def test_withdrawn_card_clears_deferred_row(self):
+        self.ev(self.at(120))
+        self.assertIsNone(AB.reconcile(self.con, GID, None, self.cfg, self.client, self.at(100)))
+        row = AB.get_row(self.con, GID, "dry_run")
+        self.assertEqual(row["status"], "skipped")
+        self.game(gid=GID, tip=self.FAR_TIP)
+        self.assertEqual(self.deferred(self.at(50)), [])          # nothing left to place
+
+    def test_rerun_card_replaces_deferred_card(self):
+        self.ev(self.at(120))
+        AB.reconcile(self.con, GID, card(team="PHI", p=58, tip=self.FAR_TIP), self.cfg, self.client, self.at(100))
+        row = AB.get_row(self.con, GID, "dry_run")
+        self.assertEqual((row["status"], row["team"], row["p"]), ("deferred", "PHI", 58))
+
+    def test_live_deferred_order_expires_at_tip(self):
+        cfg = Config(mode="live", live_confirm=True)
+        trader = FakeTrader()
+        AB.evaluate(self.con, card(tip=self.FAR_TIP), cfg, None, self.at(120), trader_factory=lambda c: trader)
+        self.assertEqual(trader.created, [])
+        self.game(gid=GID, tip=self.FAR_TIP)
+        lines = AB.process_deferred(self.con, cfg, None, self.at(40), trader_factory=lambda c: trader)
+        self.assertIn("已下單", lines[0])
+        self.assertEqual(trader.created, [(TICKER, 62, 16, "nba-auto-20261221-PHI-PHX", int(self.FAR_TIP.timestamp()))])
+        self.assertEqual(AB.process_deferred(self.con, cfg, None, self.at(35), trader_factory=lambda c: trader), [])
+        self.assertEqual(len(trader.created), 1)
+
+    def test_off_mode_does_nothing(self):
+        self.assertEqual(AB.process_deferred(self.con, Config(), self.client, NOW), [])
+
+
+class SchedulerDeferredTests(DatabaseTest):
+    GOOD = SchedulerHookTests.GOOD
+
+    def setUp(self):
+        super().setUp()
+        self.contexts.enter_context(contextlib.redirect_stdout(io.StringIO()))
+        self.queued = self.contexts.enter_context(patch.object(scheduler, "queue_message"))
+        scheduler._CARDS.clear()
+
+    def test_sweep_defers_and_later_run_places(self):
+        tip = NOW + datetime.timedelta(hours=2)
+        gid = self.game(gid="2026-12-21_LAL@BOS", tip=tip)["game_id"]
+        t = AB.market_ticker(gid, "BOS")
+        session = FakeSession({("GET", f"/markets/{t}"): market(t, "0.7000")})
+        client = KalshiClient(BASE, session=session)
+        with patch.dict(os.environ, {"KALSHI_MODE": "dry_run"}), \
+                patch.object(AB, "public_client", return_value=client), \
+                patch.object(scheduler.M, "predict_all", return_value={f"M{i}": self.GOOD for i in range(7)}):
+            with patch.object(scheduler, "utcnow", return_value=NOW):
+                scheduler.notification_pass(self.con, 3, False, False)
+                scheduler.deferred_autobet_pass(self.con, False)
+            self.assertEqual(AB.get_row(self.con, gid, "dry_run")["status"], "deferred")
+            sections = [c.args[0] for c in self.queued.call_args_list]
+            self.assertEqual(sections, ["賽前分析"])               # pre-game card unchanged, no Kalshi line yet
+            with patch.object(scheduler, "utcnow", return_value=tip - datetime.timedelta(minutes=55)):
+                scheduler.deferred_autobet_pass(self.con, False)
+        row = AB.get_row(self.con, gid, "dry_run")
+        self.assertEqual((row["status"], row["team"], row["limit_cents"]), ("dry_run", "BOS", 75))
+        self.assertEqual(self.queued.call_args_list[-1].kwargs["task"], "nba-kalshi")
+        self.assertEqual(session.posts(), [])
+
+    def test_scheduler_dry_run_flag_never_evaluates_deferred(self):
+        with patch.dict(os.environ, {"KALSHI_MODE": "dry_run"}), \
+                patch.object(AB, "process_deferred", side_effect=AssertionError("not with --dry-run")):
+            scheduler.deferred_autobet_pass(self.con, True)
