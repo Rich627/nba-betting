@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:01:02-07:00",
+ "generated_at": "2026-12-25T13:01:21-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,24 +13,24 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 336,
-  "n_recs": 65,
-  "recs_won": 31,
-  "recs_graded": 64,
-  "recs_pnl": -388.0
+  "n_predicted_games": 337,
+  "n_recs": 67,
+  "recs_won": 32,
+  "recs_graded": 65,
+  "recs_pnl": -299.0
  },
  "wallet": [
   {
    "model": "Claude",
-   "bets": 328,
-   "wins": 218,
-   "pnl": -933.0
+   "bets": 329,
+   "wins": 219,
+   "pnl": -879.0
   },
   {
    "model": "GPT",
-   "bets": 333,
-   "wins": 219,
-   "pnl": -1175.0
+   "bets": 334,
+   "wins": 220,
+   "pnl": -1121.0
   },
   {
    "model": "DeepSeek",
@@ -40,27 +40,27 @@
   },
   {
    "model": "Grok",
-   "bets": 332,
-   "wins": 214,
-   "pnl": -1313.0
+   "bets": 333,
+   "wins": 215,
+   "pnl": -1259.0
   },
   {
    "model": "Gemini",
-   "bets": 332,
-   "wins": 217,
-   "pnl": -1343.0
+   "bets": 333,
+   "wins": 218,
+   "pnl": -1289.0
   },
   {
    "model": "GLM",
-   "bets": 332,
-   "wins": 215,
-   "pnl": -1605.0
+   "bets": 333,
+   "wins": 216,
+   "pnl": -1551.0
   },
   {
    "model": "Kimi",
-   "bets": 332,
-   "wins": 210,
-   "pnl": -1641.0
+   "bets": 333,
+   "wins": 211,
+   "pnl": -1587.0
   }
  ],
  "wallet_history": {
@@ -169,7 +169,7 @@
     -546.0,
     -681.0,
     -933.0,
-    -933.0
+    -879.0
    ],
    "DeepSeek": [
     61.0,
@@ -275,7 +275,7 @@
     -1442.0,
     -1179.0,
     -1605.0,
-    -1605.0
+    -1551.0
    ],
    "GPT": [
     61.0,
@@ -328,7 +328,7 @@
     -1222.0,
     -959.0,
     -1175.0,
-    -1175.0
+    -1121.0
    ],
    "Gemini": [
     61.0,
@@ -381,7 +381,7 @@
     -1354.0,
     -1091.0,
     -1343.0,
-    -1343.0
+    -1289.0
    ],
    "Grok": [
     61.0,
@@ -434,7 +434,7 @@
     -1600.0,
     -1337.0,
     -1313.0,
-    -1313.0
+    -1259.0
    ],
    "Kimi": [
     61.0,
@@ -487,163 +487,15 @@
     -1757.0,
     -1494.0,
     -1641.0,
-    -1641.0
+    -1587.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-12-25_SAS@NYK",
-   "game_date": "2026-12-25",
-   "status": "live",
-   "commence_time": "2026-12-25T17:00:00Z",
-   "tw": "12/25(五) 10:00",
-   "home": "NYK",
-   "away": "SAS",
-   "home_zh": "尼克",
-   "away_zh": "馬刺",
-   "home_name": "New York Knicks",
-   "away_name": "San Antonio Spurs",
-   "home_en": "Knicks",
-   "away_en": "Spurs",
-   "home_score": 33,
-   "away_score": 45,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-25T16:00:05Z",
-    "ml_home": 2.6,
-    "ml_away": 1.54,
-    "spread_line": 4.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91,
-    "total_line": 230.0,
-    "over_odds": 1.92,
-    "under_odds": 1.89
-   },
-   "consensus": {
-    "home_win_prob": 0.332,
-    "pred_margin": -6.5,
-    "pred_total": 221.5,
-    "agreement": 1.0,
-    "n_models": 6,
-    "fav": "SAS",
-    "fav_zh": "馬刺",
-    "fav_en": "Spurs",
-    "fav_prob": 0.668
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.35,
-     "pred_margin": -6.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's superior form, road record, defense, and projected lineup strength outweigh New York's home-court advantage. The Spurs' missing backcourt scoring lowers the margin and keeps confidence at medium.",
-     "reasoning_zh": "聖安東尼奧近期狀態、客場戰績、防守表現與預計先發強度都更出色，足以壓過紐約的主場優勢。不過馬刺後場得分主力缺陣會縮小勝分差，因此信心評為中等。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.34,
-     "pred_margin": -5.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "San Antonio has the clearly better season differential, recent form and defense, and its 14-2 road record reduces concern about playing in New York. Home court, the Knicks' intact usual starting five and the absences of Fox and Johnson keep this competitive, so the Spurs are favored by about five in a game that projects under the market total given a pace near 98 and both teams' modest recent offense.",
-     "reasoning_zh": "馬刺在賽季淨勝分、近期狀態與防守端都明顯優於尼克，客場14勝2敗的戰績也降低了作客紐約的疑慮。不過尼克擁有主場優勢且慣用先發五人完整，加上馬刺缺少Fox與Johnson，比賽仍具競爭性，因此看好馬刺約贏5分；考量節奏約98且兩隊近期進攻效率普通，總分預估低於盤口。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.35,
-     "pred_margin": -6.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "Despite missing De'Aaron Fox, the Spurs have been dominant on the road and boast an elite defense anchored by Victor Wembanyama. The Knicks are currently in a slump, losing three straight and struggling defensively, which gives San Antonio a clear edge in this Christmas Day matchup.",
-     "reasoning_zh": "儘管缺少了 De'Aaron Fox，馬刺在客場的表現依然極具統治力，且擁有由 Victor Wembanyama 坐鎮的頂級防守。尼克近期陷入低潮，苦吞三連敗且防守端漏洞百出，這讓聖安東尼奧在這場聖誕大戰中佔據明顯優勢。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.27,
-     "pred_margin": -9.0,
-     "pred_total": 217.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's dominant road play and elite recent defense (104.1 DRTG) contrast sharply with New York's three-game skid and porous defense (114.1 DRTG), giving the Spurs a sizeable per-possession net advantage that projects to a clear road victory on Christmas Day.",
-     "reasoning_zh": "馬刺本季客場戰績強勢且近10戰防守效率極佳（104.1），反觀尼克正處3連敗且同期防守效率低迷（114.1）；數據模型顯示馬刺在陣容對位與節奏上擁有顯著淨效率優勢，預期能在聖誕大戰客場擊敗尼克。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.34,
-     "pred_margin": -6.0,
-     "pred_total": 224.0,
-     "confidence": "med",
-     "reasoning": "San Antonio is the stronger side on record, road form, defense, and recent lineup strength, enough to offset New York's home court. Both teams are missing rotation minutes and the Knicks' stars are available, so this is a clear but not overwhelming Spurs edge.",
-     "reasoning_zh": "馬刺在戰績、客場表現、防守與近期先發強度都明顯優於尼克，足以抵銷主場優勢。雙方都有輪替缺陣，且尼克主力仍可出賽，因此馬刺優勢明確，但不至於一面倒。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.34,
-     "pred_margin": -7.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's superior season form (26-6, 14-2 road, +9.9 differential) and last-10 per-100 matchup edge (-9.1) outweigh New York's home court and the roughly even injury losses on both sides. Wembanyama's dominance plus the Knicks' 3-7 slump and three-game skid point to a Spurs road win by about 7 in a moderate-paced game.",
-     "reasoning_zh": "馬刺本季戰績 26 勝 6 敗、客場 14 勝 2 敗、淨勝分 +9.9,加上近十場對位每百回合 -9.1 的優勢,壓過尼克的主場因素與雙方大致持平的傷兵影響。溫班亞馬的宰制力,加上尼克近十場 3 勝 7 敗且三連敗的低迷近況,顯示馬刺將以約 7 分之差在客場取勝。",
-     "odds": 1.54,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [
-    {
-     "market": "total",
-     "pick": "under",
-     "label": "總分 小 230",
-     "label_en": "Under 230",
-     "odds": 1.89,
-     "line": 230.0,
-     "edge": null,
-     "confidence": "med",
-     "why": "共識總分 222 vs 盤口 230",
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "hits": null
-  },
-  {
    "game_id": "2026-12-25_MIA@BOS",
    "game_date": "2026-12-25",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-25T19:30:00Z",
    "tw": "12/25(五) 12:30",
    "home": "BOS",
@@ -654,8 +506,8 @@
    "away_name": "Miami Heat",
    "home_en": "Celtics",
    "away_en": "Heat",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 14,
+   "away_score": 7,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-25T18:00:06Z",
@@ -807,19 +659,147 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-25T18:00:06Z",
-    "ml_home": 1.89,
-    "ml_away": 1.95,
-    "spread_line": -0.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91,
+    "fetched_at": "2026-12-25T20:00:07Z",
+    "ml_home": 1.87,
+    "ml_away": 1.98,
+    "spread_line": -1.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89,
     "total_line": 234.0,
     "over_odds": 1.89,
     "under_odds": 1.92
    },
-   "consensus": null,
-   "models": [],
-   "recs": [],
+   "consensus": {
+    "home_win_prob": 0.59,
+    "pred_margin": 4.7,
+    "pred_total": 226.7,
+    "agreement": 1.0,
+    "n_models": 6,
+    "fav": "LAL",
+    "fav_zh": "湖人",
+    "fav_en": "Lakers",
+    "fav_prob": 0.59
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.59,
+     "pred_margin": 6.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "LAL's recent two-way efficiency, stronger form, and home court provide the clearest edges despite Doncic's absence. Philadelphia's poor last-10 defense and Embiid's absence make the Lakers the more likely winner, but the comparable injury impact keeps confidence moderate.",
+     "reasoning_zh": "儘管唐西奇缺陣，湖人近期的攻守效率、整體狀態與主場優勢仍較為明顯。費城近10場防守不佳，加上恩比德缺陣，使湖人成為較可能獲勝的一方；但雙方傷病影響相近，因此信心僅為中等。",
+     "odds": 1.87,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.57,
+     "pred_margin": 3.0,
+     "pred_total": 229.0,
+     "confidence": "low",
+     "reasoning": "LAL has the stronger season profile, better recent efficiency and home court, while PHI has slumped to 3-7 in its last 10. Doncic's absence costs LAL more than Embiid's costs PHI and much of LAL's form was built with him, so the edge is modest and close to the market view.",
+     "reasoning_zh": "湖人整季表現較佳、近期攻守效率較好，又有主場優勢，而76人近10戰僅3勝7敗。不過Doncic缺陣對湖人的影響大於Embiid缺陣對76人的影響，且湖人的好成績多半是在他出賽時打出來的，因此優勢有限，與市場看法接近。",
+     "odds": 1.87,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.54,
+     "pred_margin": 3.0,
+     "pred_total": 231.0,
+     "confidence": "med",
+     "reasoning": "Both teams are missing their primary superstars in Luka Doncic and Joel Embiid, making this a battle of depth. The Lakers have been in much better form recently, boasting a 7-3 record over their last 10 games, while the 76ers have slumped to 3-7 with a porous 117.7 defensive rating. With home-court advantage and a more cohesive recent performance, Los Angeles is positioned to edge out Philadelphia in a close matchup.",
+     "reasoning_zh": "兩隊皆缺少當家球星（湖人的 Doncic 和 76人的 Embiid），這將是一場考驗陣容深度的對決。湖人近況明顯較佳，過去10場取得7勝3敗，而76人則陷入3勝7敗的低潮，且防守效率值高達117.7。憑藉主場優勢與較穩定的近期表現，預期洛杉磯能在這場拉鋸戰中險勝費城。",
+     "odds": 1.87,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.65,
+     "pred_margin": 8.0,
+     "pred_total": 230.0,
+     "confidence": "med",
+     "reasoning": "The Lakers' last-10 efficiency data indicates a massive +11.1 net rating per 100 possessions against the 76ers' slumping offense and defense, and their stronger record, home court, and better recent form provide a clear edge despite Doncic's absence.",
+     "reasoning_zh": "湖人近10場的效率數據顯示，對上76人低迷的攻守有每100回合+11.1的淨勝分，加上更佳的戰績、主場優勢與近況，即便缺少Doncic仍明顯佔優。",
+     "odds": 1.87,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.56,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Both clubs lose a star, so the injury edge is basically a wash, but Lakers still hold the better record, recent form, and a large per-100 matchup gap. Philadelphia’s slump and weak offense limit the upset case even with LeBron probable, so this is a modest home lean rather than a blowout.",
+     "reasoning_zh": "雙方都缺核心球星，傷兵影響大致互抵，但湖人戰績、近況與每百回合對位淨效率仍明顯較佳。76人近況低迷且進攻效率差，即使詹姆斯有望出賽也難完全翻盤，因此僅小幅看好主場湖人，不是大勝盤。",
+     "odds": 1.87,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.63,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "LAL holds decisive edges in recent form, net rating, and last-10 per-100 matchup (+11.1 net), and while Doncic's absence is a major loss, PHI is equally depleted without Embiid and arrives on a 2-game skid with a struggling defense. Expect the Lakers to control a moderately paced game at home and win by roughly five points, with the total landing below the market number given both stars are out.",
+     "reasoning_zh": "湖人近況明顯較佳（近10場7勝3敗、淨勝分+4.7），對上近10場僅3勝7敗且二連敗的76人；雖然湖人缺少唐西奇，但76人也少了恩比德，傷病影響大致抵銷。加上76人近期防守不佳（每百回合失117.7分），預期湖人主場以約5分之差取勝，且雙方主力缺陣下總分偏向低於盤口。",
+     "odds": 1.87,
+     "result": null,
+     "pnl": null
+    }
+   ],
+   "recs": [
+    {
+     "market": "spread",
+     "pick": "home -1.5",
+     "label": "讓分 湖人 -1.5",
+     "label_en": "Lakers -1.5",
+     "odds": 1.93,
+     "line": -1.5,
+     "edge": null,
+     "confidence": "med",
+     "why": "共識分差 +4.7 vs 盤口 -1.5（差 3.2 分）",
+     "result": null,
+     "pnl": null
+    },
+    {
+     "market": "total",
+     "pick": "under",
+     "label": "總分 小 234",
+     "label_en": "Under 234",
+     "odds": 1.92,
+     "line": 234.0,
+     "edge": null,
+     "confidence": "med",
+     "why": "共識總分 227 vs 盤口 234",
+     "result": null,
+     "pnl": null
+    }
+   ],
    "hits": null
   },
   {
@@ -840,8 +820,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-25T18:00:06Z",
-    "ml_home": 1.54,
+    "fetched_at": "2026-12-25T20:00:07Z",
+    "ml_home": 1.55,
     "ml_away": 2.55,
     "spread_line": -4.5,
     "spread_home_odds": 1.91,
@@ -870,7 +850,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-25T18:00:06Z",
+    "fetched_at": "2026-12-25T20:00:07Z",
     "ml_home": 2.55,
     "ml_away": 1.54,
     "spread_line": 4.5,
@@ -1063,6 +1043,154 @@
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-25_SAS@NYK",
+   "game_date": "2026-12-25",
+   "status": "final",
+   "commence_time": "2026-12-25T17:00:00Z",
+   "tw": "12/25(五) 10:00",
+   "home": "NYK",
+   "away": "SAS",
+   "home_zh": "尼克",
+   "away_zh": "馬刺",
+   "home_name": "New York Knicks",
+   "away_name": "San Antonio Spurs",
+   "home_en": "Knicks",
+   "away_en": "Spurs",
+   "home_score": 91,
+   "away_score": 93,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-25T16:00:05Z",
+    "ml_home": 2.6,
+    "ml_away": 1.54,
+    "spread_line": 4.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91,
+    "total_line": 230.0,
+    "over_odds": 1.92,
+    "under_odds": 1.89
+   },
+   "consensus": {
+    "home_win_prob": 0.332,
+    "pred_margin": -6.5,
+    "pred_total": 221.5,
+    "agreement": 1.0,
+    "n_models": 6,
+    "fav": "SAS",
+    "fav_zh": "馬刺",
+    "fav_en": "Spurs",
+    "fav_prob": 0.668
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.35,
+     "pred_margin": -6.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's superior form, road record, defense, and projected lineup strength outweigh New York's home-court advantage. The Spurs' missing backcourt scoring lowers the margin and keeps confidence at medium.",
+     "reasoning_zh": "聖安東尼奧近期狀態、客場戰績、防守表現與預計先發強度都更出色，足以壓過紐約的主場優勢。不過馬刺後場得分主力缺陣會縮小勝分差，因此信心評為中等。",
+     "odds": 1.54,
+     "result": "WON",
+     "pnl": 54.0
+    },
+    {
+     "name": "Claude",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.34,
+     "pred_margin": -5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "San Antonio has the clearly better season differential, recent form and defense, and its 14-2 road record reduces concern about playing in New York. Home court, the Knicks' intact usual starting five and the absences of Fox and Johnson keep this competitive, so the Spurs are favored by about five in a game that projects under the market total given a pace near 98 and both teams' modest recent offense.",
+     "reasoning_zh": "馬刺在賽季淨勝分、近期狀態與防守端都明顯優於尼克，客場14勝2敗的戰績也降低了作客紐約的疑慮。不過尼克擁有主場優勢且慣用先發五人完整，加上馬刺缺少Fox與Johnson，比賽仍具競爭性，因此看好馬刺約贏5分；考量節奏約98且兩隊近期進攻效率普通，總分預估低於盤口。",
+     "odds": 1.54,
+     "result": "WON",
+     "pnl": 54.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.35,
+     "pred_margin": -6.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Despite missing De'Aaron Fox, the Spurs have been dominant on the road and boast an elite defense anchored by Victor Wembanyama. The Knicks are currently in a slump, losing three straight and struggling defensively, which gives San Antonio a clear edge in this Christmas Day matchup.",
+     "reasoning_zh": "儘管缺少了 De'Aaron Fox，馬刺在客場的表現依然極具統治力，且擁有由 Victor Wembanyama 坐鎮的頂級防守。尼克近期陷入低潮，苦吞三連敗且防守端漏洞百出，這讓聖安東尼奧在這場聖誕大戰中佔據明顯優勢。",
+     "odds": 1.54,
+     "result": "WON",
+     "pnl": 54.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.27,
+     "pred_margin": -9.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's dominant road play and elite recent defense (104.1 DRTG) contrast sharply with New York's three-game skid and porous defense (114.1 DRTG), giving the Spurs a sizeable per-possession net advantage that projects to a clear road victory on Christmas Day.",
+     "reasoning_zh": "馬刺本季客場戰績強勢且近10戰防守效率極佳（104.1），反觀尼克正處3連敗且同期防守效率低迷（114.1）；數據模型顯示馬刺在陣容對位與節奏上擁有顯著淨效率優勢，預期能在聖誕大戰客場擊敗尼克。",
+     "odds": 1.54,
+     "result": "WON",
+     "pnl": 54.0
+    },
+    {
+     "name": "Grok",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.34,
+     "pred_margin": -6.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "San Antonio is the stronger side on record, road form, defense, and recent lineup strength, enough to offset New York's home court. Both teams are missing rotation minutes and the Knicks' stars are available, so this is a clear but not overwhelming Spurs edge.",
+     "reasoning_zh": "馬刺在戰績、客場表現、防守與近期先發強度都明顯優於尼克，足以抵銷主場優勢。雙方都有輪替缺陣，且尼克主力仍可出賽，因此馬刺優勢明確，但不至於一面倒。",
+     "odds": 1.54,
+     "result": "WON",
+     "pnl": 54.0
+    },
+    {
+     "name": "GLM",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.34,
+     "pred_margin": -7.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's superior season form (26-6, 14-2 road, +9.9 differential) and last-10 per-100 matchup edge (-9.1) outweigh New York's home court and the roughly even injury losses on both sides. Wembanyama's dominance plus the Knicks' 3-7 slump and three-game skid point to a Spurs road win by about 7 in a moderate-paced game.",
+     "reasoning_zh": "馬刺本季戰績 26 勝 6 敗、客場 14 勝 2 敗、淨勝分 +9.9,加上近十場對位每百回合 -9.1 的優勢,壓過尼克的主場因素與雙方大致持平的傷兵影響。溫班亞馬的宰制力,加上尼克近十場 3 勝 7 敗且三連敗的低迷近況,顯示馬刺將以約 7 分之差在客場取勝。",
+     "odds": 1.54,
+     "result": "WON",
+     "pnl": 54.0
+    }
+   ],
+   "recs": [
+    {
+     "market": "total",
+     "pick": "under",
+     "label": "總分 小 230",
+     "label_en": "Under 230",
+     "odds": 1.89,
+     "line": 230.0,
+     "edge": null,
+     "confidence": "med",
+     "why": "共識總分 222 vs 盤口 230",
+     "result": "WON",
+     "pnl": 89.0
+    }
+   ],
+   "hits": "6/6"
+  },
   {
    "game_id": "2026-12-23_GSW@LAC",
    "game_date": "2026-12-23",
