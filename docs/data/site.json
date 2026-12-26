@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:00:07-07:00",
+ "generated_at": "2026-12-25T19:01:50-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,24 +13,18 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 338,
+  "n_predicted_games": 339,
   "n_recs": 67,
-  "recs_won": 32,
-  "recs_graded": 65,
-  "recs_pnl": -299.0
+  "recs_won": 33,
+  "recs_graded": 67,
+  "recs_pnl": -307.0
  },
  "wallet": [
   {
    "model": "Claude",
-   "bets": 330,
+   "bets": 331,
    "wins": 220,
-   "pnl": -835.0
-  },
-  {
-   "model": "GPT",
-   "bets": 335,
-   "wins": 221,
-   "pnl": -1077.0
+   "pnl": -935.0
   },
   {
    "model": "DeepSeek",
@@ -39,28 +33,34 @@
    "pnl": -1144.0
   },
   {
+   "model": "GPT",
+   "bets": 336,
+   "wins": 221,
+   "pnl": -1177.0
+  },
+  {
    "model": "Grok",
-   "bets": 334,
+   "bets": 335,
    "wins": 216,
-   "pnl": -1215.0
+   "pnl": -1315.0
   },
   {
    "model": "Gemini",
-   "bets": 334,
+   "bets": 335,
    "wins": 219,
-   "pnl": -1245.0
+   "pnl": -1345.0
   },
   {
    "model": "GLM",
-   "bets": 334,
+   "bets": 335,
    "wins": 217,
-   "pnl": -1507.0
+   "pnl": -1607.0
   },
   {
    "model": "Kimi",
-   "bets": 334,
+   "bets": 335,
    "wins": 212,
-   "pnl": -1543.0
+   "pnl": -1643.0
   }
  ],
  "wallet_history": {
@@ -171,7 +171,7 @@
     -681.0,
     -933.0,
     -879.0,
-    -835.0
+    -935.0
    ],
    "DeepSeek": [
     61.0,
@@ -279,7 +279,7 @@
     -1179.0,
     -1605.0,
     -1551.0,
-    -1507.0
+    -1607.0
    ],
    "GPT": [
     61.0,
@@ -333,7 +333,7 @@
     -959.0,
     -1175.0,
     -1121.0,
-    -1077.0
+    -1177.0
    ],
    "Gemini": [
     61.0,
@@ -387,7 +387,7 @@
     -1091.0,
     -1343.0,
     -1289.0,
-    -1245.0
+    -1345.0
    ],
    "Grok": [
     61.0,
@@ -441,7 +441,7 @@
     -1337.0,
     -1313.0,
     -1259.0,
-    -1215.0
+    -1315.0
    ],
    "Kimi": [
     61.0,
@@ -495,176 +495,15 @@
     -1494.0,
     -1641.0,
     -1587.0,
-    -1543.0
+    -1643.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-12-25_PHI@LAL",
-   "game_date": "2026-12-25",
-   "status": "live",
-   "commence_time": "2026-12-25T22:00:00Z",
-   "tw": "12/25(五) 15:00",
-   "home": "LAL",
-   "away": "PHI",
-   "home_zh": "湖人",
-   "away_zh": "76人",
-   "home_name": "Los Angeles Lakers",
-   "away_name": "Philadelphia 76ers",
-   "home_en": "Lakers",
-   "away_en": "76ers",
-   "home_score": 79,
-   "away_score": 84,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-25T20:00:07Z",
-    "ml_home": 1.87,
-    "ml_away": 1.98,
-    "spread_line": -1.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.89,
-    "total_line": 234.0,
-    "over_odds": 1.89,
-    "under_odds": 1.92
-   },
-   "consensus": {
-    "home_win_prob": 0.59,
-    "pred_margin": 4.7,
-    "pred_total": 226.7,
-    "agreement": 1.0,
-    "n_models": 6,
-    "fav": "LAL",
-    "fav_zh": "湖人",
-    "fav_en": "Lakers",
-    "fav_prob": 0.59
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "LAL",
-     "pick_zh": "湖人",
-     "pick_en": "Lakers",
-     "home_win_prob": 0.59,
-     "pred_margin": 6.0,
-     "pred_total": 226.0,
-     "confidence": "med",
-     "reasoning": "LAL's recent two-way efficiency, stronger form, and home court provide the clearest edges despite Doncic's absence. Philadelphia's poor last-10 defense and Embiid's absence make the Lakers the more likely winner, but the comparable injury impact keeps confidence moderate.",
-     "reasoning_zh": "儘管唐西奇缺陣，湖人近期的攻守效率、整體狀態與主場優勢仍較為明顯。費城近10場防守不佳，加上恩比德缺陣，使湖人成為較可能獲勝的一方；但雙方傷病影響相近，因此信心僅為中等。",
-     "odds": 1.87,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "LAL",
-     "pick_zh": "湖人",
-     "pick_en": "Lakers",
-     "home_win_prob": 0.57,
-     "pred_margin": 3.0,
-     "pred_total": 229.0,
-     "confidence": "low",
-     "reasoning": "LAL has the stronger season profile, better recent efficiency and home court, while PHI has slumped to 3-7 in its last 10. Doncic's absence costs LAL more than Embiid's costs PHI and much of LAL's form was built with him, so the edge is modest and close to the market view.",
-     "reasoning_zh": "湖人整季表現較佳、近期攻守效率較好，又有主場優勢，而76人近10戰僅3勝7敗。不過Doncic缺陣對湖人的影響大於Embiid缺陣對76人的影響，且湖人的好成績多半是在他出賽時打出來的，因此優勢有限，與市場看法接近。",
-     "odds": 1.87,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "LAL",
-     "pick_zh": "湖人",
-     "pick_en": "Lakers",
-     "home_win_prob": 0.54,
-     "pred_margin": 3.0,
-     "pred_total": 231.0,
-     "confidence": "med",
-     "reasoning": "Both teams are missing their primary superstars in Luka Doncic and Joel Embiid, making this a battle of depth. The Lakers have been in much better form recently, boasting a 7-3 record over their last 10 games, while the 76ers have slumped to 3-7 with a porous 117.7 defensive rating. With home-court advantage and a more cohesive recent performance, Los Angeles is positioned to edge out Philadelphia in a close matchup.",
-     "reasoning_zh": "兩隊皆缺少當家球星（湖人的 Doncic 和 76人的 Embiid），這將是一場考驗陣容深度的對決。湖人近況明顯較佳，過去10場取得7勝3敗，而76人則陷入3勝7敗的低潮，且防守效率值高達117.7。憑藉主場優勢與較穩定的近期表現，預期洛杉磯能在這場拉鋸戰中險勝費城。",
-     "odds": 1.87,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "LAL",
-     "pick_zh": "湖人",
-     "pick_en": "Lakers",
-     "home_win_prob": 0.65,
-     "pred_margin": 8.0,
-     "pred_total": 230.0,
-     "confidence": "med",
-     "reasoning": "The Lakers' last-10 efficiency data indicates a massive +11.1 net rating per 100 possessions against the 76ers' slumping offense and defense, and their stronger record, home court, and better recent form provide a clear edge despite Doncic's absence.",
-     "reasoning_zh": "湖人近10場的效率數據顯示，對上76人低迷的攻守有每100回合+11.1的淨勝分，加上更佳的戰績、主場優勢與近況，即便缺少Doncic仍明顯佔優。",
-     "odds": 1.87,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "LAL",
-     "pick_zh": "湖人",
-     "pick_en": "Lakers",
-     "home_win_prob": 0.56,
-     "pred_margin": 3.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "Both clubs lose a star, so the injury edge is basically a wash, but Lakers still hold the better record, recent form, and a large per-100 matchup gap. Philadelphia’s slump and weak offense limit the upset case even with LeBron probable, so this is a modest home lean rather than a blowout.",
-     "reasoning_zh": "雙方都缺核心球星，傷兵影響大致互抵，但湖人戰績、近況與每百回合對位淨效率仍明顯較佳。76人近況低迷且進攻效率差，即使詹姆斯有望出賽也難完全翻盤，因此僅小幅看好主場湖人，不是大勝盤。",
-     "odds": 1.87,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "LAL",
-     "pick_zh": "湖人",
-     "pick_en": "Lakers",
-     "home_win_prob": 0.63,
-     "pred_margin": 5.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "LAL holds decisive edges in recent form, net rating, and last-10 per-100 matchup (+11.1 net), and while Doncic's absence is a major loss, PHI is equally depleted without Embiid and arrives on a 2-game skid with a struggling defense. Expect the Lakers to control a moderately paced game at home and win by roughly five points, with the total landing below the market number given both stars are out.",
-     "reasoning_zh": "湖人近況明顯較佳（近10場7勝3敗、淨勝分+4.7），對上近10場僅3勝7敗且二連敗的76人；雖然湖人缺少唐西奇，但76人也少了恩比德，傷病影響大致抵銷。加上76人近期防守不佳（每百回合失117.7分），預期湖人主場以約5分之差取勝，且雙方主力缺陣下總分偏向低於盤口。",
-     "odds": 1.87,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [
-    {
-     "market": "spread",
-     "pick": "home -1.5",
-     "label": "讓分 湖人 -1.5",
-     "label_en": "Lakers -1.5",
-     "odds": 1.93,
-     "line": -1.5,
-     "edge": null,
-     "confidence": "med",
-     "why": "共識分差 +4.7 vs 盤口 -1.5（差 3.2 分）",
-     "result": null,
-     "pnl": null
-    },
-    {
-     "market": "total",
-     "pick": "under",
-     "label": "總分 小 234",
-     "label_en": "Under 234",
-     "odds": 1.92,
-     "line": 234.0,
-     "edge": null,
-     "confidence": "med",
-     "why": "共識總分 227 vs 盤口 234",
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "hits": null
-  },
-  {
    "game_id": "2026-12-25_OKC@MIN",
    "game_date": "2026-12-25",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-26T01:00:00Z",
    "tw": "12/25(五) 18:00",
    "home": "MIN",
@@ -675,8 +514,8 @@
    "away_name": "Oklahoma City Thunder",
    "home_en": "Timberwolves",
    "away_en": "Thunder",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 47,
+   "away_score": 42,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-25T22:00:06Z",
@@ -825,18 +664,119 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-25T22:00:06Z",
-    "ml_home": 2.59,
-    "ml_away": 1.54,
-    "spread_line": 4.5,
+    "fetched_at": "2026-12-26T02:00:05Z",
+    "ml_home": 2.38,
+    "ml_away": 1.62,
+    "spread_line": 3.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.92,
+    "spread_away_odds": 1.91,
     "total_line": 234.5,
     "over_odds": 1.89,
     "under_odds": 1.92
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.458,
+    "pred_margin": -1.3,
+    "pred_total": 230.7,
+    "agreement": 0.67,
+    "n_models": 6,
+    "fav": "DEN",
+    "fav_zh": "金塊",
+    "fav_en": "Nuggets",
+    "fav_prob": 0.542
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.41,
+     "pred_margin": -4.0,
+     "pred_total": 232.0,
+     "confidence": "med",
+     "reasoning": "Denver's superior projected lineup, positive scoring differential, and road performance narrowly outweigh Golden State's strong home record and injury-minute advantage. Curry's uncertain availability keeps the forecast relatively close.",
+     "reasoning_zh": "丹佛較強的預計先發陣容、正得失分差與優異客場表現，略勝金州的主場優勢及傷病缺陣時間優勢。柯瑞能否出賽仍不確定，因此預測差距不大。",
+     "odds": 1.62,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.44,
+     "pred_margin": -2.0,
+     "pred_total": 230.0,
+     "confidence": "low",
+     "reasoning": "Denver's Jokic-Murray core, better point differential and stronger recent defense give it a slight edge, especially with Curry questionable. Golden State's 10-3 home record and Denver's depleted forward rotation keep this close to a coin flip, so the lean is smaller than the market's.",
+     "reasoning_zh": "金塊擁有約基奇與穆雷的核心組合，得失分差較佳，近期防守也較穩，加上柯瑞出賽成疑，因此略占上風。不過勇士主場戰績10勝3敗，金塊鋒線輪替又因缺陣而吃緊，比賽接近五五波，因此對金塊的看好程度低於市場。",
+     "odds": 1.62,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.38,
+     "pred_margin": -5.0,
+     "pred_total": 231.0,
+     "confidence": "med",
+     "reasoning": "While the Warriors have been formidable at home, their depth is severely compromised by injuries, and Stephen Curry is dealing with an elbow issue. The Nuggets boast a stellar road record and have their superstar duo of Jokic and Murray fully available, giving them a distinct edge in top-end talent and overall efficiency.",
+     "reasoning_zh": "儘管勇士隊在主場表現強勢，但他們的陣容深度因傷病受到嚴重影響，且柯瑞（Stephen Curry）手肘有傷出戰成疑。金塊隊擁有出色的客場戰績，且當家球星約基奇（Nikola Jokic）與莫瑞（Jamal Murray）皆可健康出賽，在頂級天賦與整體效率上佔據明顯優勢。",
+     "odds": 1.62,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.54,
+     "pred_margin": 3.0,
+     "pred_total": 233.0,
+     "confidence": "med",
+     "reasoning": "Golden State's dominant 10-3 home record and the high-confidence injury/rest edge—Denver is missing far more rotation minutes—outweigh the Nuggets' slight lineup and player-ability advantages, which are projected with low confidence. Expect a close contest where Denver's depth issues on the road prove decisive.",
+     "reasoning_zh": "勇士10勝3負的主場戰績與高信心的傷病/休賽優勢——金塊缺陣的輪換時間遠多於對手——抵銷了金塊在陣容強度與球員能力上微弱的領先，而這些項目的信心度偏低。預期這將是一場激戰，丹佛的客場深度不足會成為關鍵。",
+     "odds": 2.38,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "DEN",
+     "pick_zh": "金塊",
+     "pick_en": "Nuggets",
+     "home_win_prob": 0.43,
+     "pred_margin": -3.0,
+     "pred_total": 231.0,
+     "confidence": "med",
+     "reasoning": "Denver's stronger projected starting five and Jokic-Murray talent edge, plus a modest efficiency matchup advantage, support a narrow road win. Golden State's 10-3 home mark and a high-confidence injury-minutes edge keep the margin small, with Curry's questionable status the main swing factor.",
+     "reasoning_zh": "金塊先發五人組較強，約基奇與穆雷的即戰力加上效率對位小幅優勢，支持客隊險勝。勇士主場10勝3敗，且傷兵分鐘數模組高信心利好主隊，使分差不大；柯瑞出賽成疑是最大變數。",
+     "odds": 1.62,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "GSW",
+     "pick_zh": "勇士",
+     "pick_en": "Warriors",
+     "home_win_prob": 0.55,
+     "pred_margin": 3.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "Denver's available talent and recent per-100 numbers are better, but the Nuggets are missing roughly 85 minutes of rotation while Golden State only loses Melton with Curry projected to play through his questionable tag; combined with GSW's strong 10-3 home record and even rest, the injuries/rest module (+0.55, highest confidence) outweighs Denver's modest matchup and ability edges. Expect a tight, slightly lower-scoring game given both teams' absences and moderate pace.",
+     "reasoning_zh": "金塊可用陣容與近期每百回合數據較佳，但缺陣輪替約85分鐘（八村壘、德羅展、Brazile、Jones），勇士僅缺梅爾頓，且柯瑞雖列為出賽存疑仍預期先發上場；加上勇士主場10勝3敗的強勢戰績與雙方休息天數相同，傷兵與休息模組（+0.55，信心最高）壓過金塊在對位與球員能力的些微優勢。考量雙方傷兵與中等的比賽節奏，預期是一場比分接近、總分略偏低的比賽。",
+     "odds": 2.38,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1018,6 +958,167 @@
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-25_PHI@LAL",
+   "game_date": "2026-12-25",
+   "status": "final",
+   "commence_time": "2026-12-25T22:00:00Z",
+   "tw": "12/25(五) 15:00",
+   "home": "LAL",
+   "away": "PHI",
+   "home_zh": "湖人",
+   "away_zh": "76人",
+   "home_name": "Los Angeles Lakers",
+   "away_name": "Philadelphia 76ers",
+   "home_en": "Lakers",
+   "away_en": "76ers",
+   "home_score": 104,
+   "away_score": 126,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-25T20:00:07Z",
+    "ml_home": 1.87,
+    "ml_away": 1.98,
+    "spread_line": -1.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89,
+    "total_line": 234.0,
+    "over_odds": 1.89,
+    "under_odds": 1.92
+   },
+   "consensus": {
+    "home_win_prob": 0.59,
+    "pred_margin": 4.7,
+    "pred_total": 226.7,
+    "agreement": 1.0,
+    "n_models": 6,
+    "fav": "LAL",
+    "fav_zh": "湖人",
+    "fav_en": "Lakers",
+    "fav_prob": 0.59
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.59,
+     "pred_margin": 6.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "LAL's recent two-way efficiency, stronger form, and home court provide the clearest edges despite Doncic's absence. Philadelphia's poor last-10 defense and Embiid's absence make the Lakers the more likely winner, but the comparable injury impact keeps confidence moderate.",
+     "reasoning_zh": "儘管唐西奇缺陣，湖人近期的攻守效率、整體狀態與主場優勢仍較為明顯。費城近10場防守不佳，加上恩比德缺陣，使湖人成為較可能獲勝的一方；但雙方傷病影響相近，因此信心僅為中等。",
+     "odds": 1.87,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Claude",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.57,
+     "pred_margin": 3.0,
+     "pred_total": 229.0,
+     "confidence": "low",
+     "reasoning": "LAL has the stronger season profile, better recent efficiency and home court, while PHI has slumped to 3-7 in its last 10. Doncic's absence costs LAL more than Embiid's costs PHI and much of LAL's form was built with him, so the edge is modest and close to the market view.",
+     "reasoning_zh": "湖人整季表現較佳、近期攻守效率較好，又有主場優勢，而76人近10戰僅3勝7敗。不過Doncic缺陣對湖人的影響大於Embiid缺陣對76人的影響，且湖人的好成績多半是在他出賽時打出來的，因此優勢有限，與市場看法接近。",
+     "odds": 1.87,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.54,
+     "pred_margin": 3.0,
+     "pred_total": 231.0,
+     "confidence": "med",
+     "reasoning": "Both teams are missing their primary superstars in Luka Doncic and Joel Embiid, making this a battle of depth. The Lakers have been in much better form recently, boasting a 7-3 record over their last 10 games, while the 76ers have slumped to 3-7 with a porous 117.7 defensive rating. With home-court advantage and a more cohesive recent performance, Los Angeles is positioned to edge out Philadelphia in a close matchup.",
+     "reasoning_zh": "兩隊皆缺少當家球星（湖人的 Doncic 和 76人的 Embiid），這將是一場考驗陣容深度的對決。湖人近況明顯較佳，過去10場取得7勝3敗，而76人則陷入3勝7敗的低潮，且防守效率值高達117.7。憑藉主場優勢與較穩定的近期表現，預期洛杉磯能在這場拉鋸戰中險勝費城。",
+     "odds": 1.87,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.65,
+     "pred_margin": 8.0,
+     "pred_total": 230.0,
+     "confidence": "med",
+     "reasoning": "The Lakers' last-10 efficiency data indicates a massive +11.1 net rating per 100 possessions against the 76ers' slumping offense and defense, and their stronger record, home court, and better recent form provide a clear edge despite Doncic's absence.",
+     "reasoning_zh": "湖人近10場的效率數據顯示，對上76人低迷的攻守有每100回合+11.1的淨勝分，加上更佳的戰績、主場優勢與近況，即便缺少Doncic仍明顯佔優。",
+     "odds": 1.87,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "Grok",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.56,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Both clubs lose a star, so the injury edge is basically a wash, but Lakers still hold the better record, recent form, and a large per-100 matchup gap. Philadelphia’s slump and weak offense limit the upset case even with LeBron probable, so this is a modest home lean rather than a blowout.",
+     "reasoning_zh": "雙方都缺核心球星，傷兵影響大致互抵，但湖人戰績、近況與每百回合對位淨效率仍明顯較佳。76人近況低迷且進攻效率差，即使詹姆斯有望出賽也難完全翻盤，因此僅小幅看好主場湖人，不是大勝盤。",
+     "odds": 1.87,
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "name": "GLM",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.63,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "LAL holds decisive edges in recent form, net rating, and last-10 per-100 matchup (+11.1 net), and while Doncic's absence is a major loss, PHI is equally depleted without Embiid and arrives on a 2-game skid with a struggling defense. Expect the Lakers to control a moderately paced game at home and win by roughly five points, with the total landing below the market number given both stars are out.",
+     "reasoning_zh": "湖人近況明顯較佳（近10場7勝3敗、淨勝分+4.7），對上近10場僅3勝7敗且二連敗的76人；雖然湖人缺少唐西奇，但76人也少了恩比德，傷病影響大致抵銷。加上76人近期防守不佳（每百回合失117.7分），預期湖人主場以約5分之差取勝，且雙方主力缺陣下總分偏向低於盤口。",
+     "odds": 1.87,
+     "result": "LOST",
+     "pnl": -100.0
+    }
+   ],
+   "recs": [
+    {
+     "market": "spread",
+     "pick": "home -1.5",
+     "label": "讓分 湖人 -1.5",
+     "label_en": "Lakers -1.5",
+     "odds": 1.93,
+     "line": -1.5,
+     "edge": null,
+     "confidence": "med",
+     "why": "共識分差 +4.7 vs 盤口 -1.5（差 3.2 分）",
+     "result": "LOST",
+     "pnl": -100.0
+    },
+    {
+     "market": "total",
+     "pick": "under",
+     "label": "總分 小 234",
+     "label_en": "Under 234",
+     "odds": 1.92,
+     "line": 234.0,
+     "edge": null,
+     "confidence": "med",
+     "why": "共識總分 227 vs 盤口 234",
+     "result": "WON",
+     "pnl": 92.0
+    }
+   ],
+   "hits": "0/6"
+  },
   {
    "game_id": "2026-12-25_MIA@BOS",
    "game_date": "2026-12-25",
