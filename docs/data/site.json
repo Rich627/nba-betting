@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:35:58-07:00",
+ "generated_at": "2026-12-26T11:02:24-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,7 +13,7 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 340,
+  "n_predicted_games": 341,
   "n_recs": 68,
   "recs_won": 33,
   "recs_graded": 68,
@@ -518,12 +518,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
-    "ml_home": 3.41,
-    "ml_away": 1.33,
-    "spread_line": 7.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "fetched_at": "2026-12-26T18:00:07Z",
+    "ml_home": 3.45,
+    "ml_away": 1.34,
+    "spread_line": 8.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": {
     "home_win_prob": 0.26,
@@ -664,15 +664,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
-    "ml_home": 1.47,
-    "ml_away": 2.81,
+    "fetched_at": "2026-12-26T18:00:07Z",
+    "ml_home": 1.48,
+    "ml_away": 2.75,
     "spread_line": -5.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.93
+    "spread_home_odds": 1.94,
+    "spread_away_odds": 1.88
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.617,
+    "pred_margin": 4.9,
+    "pred_total": 218.3,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "ATL",
+    "fav_zh": "老鷹",
+    "fav_en": "Hawks",
+    "fav_prob": 0.617
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "ATL",
+     "pick_zh": "老鷹",
+     "pick_en": "Hawks",
+     "home_win_prob": 0.62,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Atlanta's superior overall performance, home court, and stronger available lineup give it the edge. However, the Hawks' four rotation-level absences and Charlotte's 6-4 recent form make a close game more likely than the season records alone suggest.",
+     "reasoning_zh": "亞特蘭大憑藉較佳的整季表現、主場優勢與較強的現有陣容而略占上風。不過，老鷹有四名輪替球員缺陣，加上夏洛特近10場取得6勝4敗，因此比起單看戰績，這場比賽更可能維持接近。",
+     "odds": 1.48,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "ATL",
+     "pick_zh": "老鷹",
+     "pick_en": "Hawks",
+     "home_win_prob": 0.64,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Atlanta has the stronger season profile, home court and a better availability-weighted talent rating, while Charlotte has struggled on the road at 3-9. However, Atlanta's heavier injury losses and Charlotte's improved recent form keep this closer than the season records suggest, pointing to a modest Hawks win.",
+     "reasoning_zh": "老鷹整季表現較佳，又有主場優勢，計入傷兵後的球員能力評分也較高，而黃蜂客場僅3勝9敗。不過老鷹傷兵損失較重，加上黃蜂近況回升，雙方差距比整季戰績所顯示的更小，預估老鷹小勝。",
+     "odds": 1.48,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "ATL",
+     "pick_zh": "老鷹",
+     "pick_en": "Hawks",
+     "home_win_prob": 0.65,
+     "pred_margin": 7.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Although both teams are dealing with significant injuries to key starters, Atlanta's remaining core of Daniels, Dort, and Okongwu provides better two-way stability. Charlotte's poor road record and reliance on inexperienced starters give the Hawks the edge at home.",
+     "reasoning_zh": "儘管兩隊都面臨主力球員缺陣的嚴重傷病問題，老鷹剩下的核心陣容（Daniels、Dort 和 Okongwu）在攻防兩端提供了更好的穩定性。黃蜂糟糕的客場戰績以及對缺乏經驗的先發球員的依賴，讓老鷹在主場佔據優勢。",
+     "odds": 1.48,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "ATL",
+     "pick_zh": "老鷹",
+     "pick_en": "Hawks",
+     "home_win_prob": 0.62,
+     "pred_margin": 6.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "Atlanta's home-court edge and superior season-long form outweigh Charlotte's recent streak and slightly better injury-adjusted matchup. Both teams are short-handed, but ATL's remaining rotation is stronger and more reliable, especially at home.",
+     "reasoning_zh": "亞特蘭大的主場優勢與整季較佳的狀態，勝過夏洛特近期的連勝與傷兵影響上微幅的優勢。兩隊都缺兵少將，但老鷹剩餘輪替更穩定且主場表現較可靠。",
+     "odds": 1.48,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "ATL",
+     "pick_zh": "老鷹",
+     "pick_en": "Hawks",
+     "home_win_prob": 0.59,
+     "pred_margin": 3.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "Atlanta's heavier injury losses and Charlotte's stronger recent form make this tighter than the market, but the Hawks' superior available talent and home floor give them a narrow edge.",
+     "reasoning_zh": "亞特蘭大較嚴重的傷兵損失與夏洛特較佳的近況讓這場比市場預期更接近，但老鷹較優的可用戰力與主場優勢仍帶來微幅領先。",
+     "odds": 1.48,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "ATL",
+     "pick_zh": "老鷹",
+     "pick_en": "Hawks",
+     "home_win_prob": 0.62,
+     "pred_margin": 4.0,
+     "pred_total": 218.0,
+     "confidence": "med",
+     "reasoning": "Atlanta remains the better available side: a +2.8 season differential, higher same-position grades, and home court against a Hornets team that is 3-9 on the road. Charlotte's injury-minute edge and 6-4 last ten narrow the gap versus the market number, but not enough to flip the pick.",
+     "reasoning_zh": "老鷹整季淨勝分與現有對位能力仍優於黃蜂，又有主場優勢，對手客場僅3勝9敗。黃蜂缺陣分鐘較少、近十場較熱，會把差距縮得比盤口更近，但還不足以翻盤。",
+     "odds": 1.48,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "ATL",
+     "pick_zh": "老鷹",
+     "pick_en": "Hawks",
+     "home_win_prob": 0.58,
+     "pred_margin": 4.0,
+     "pred_total": 216.0,
+     "confidence": "med",
+     "reasoning": "Atlanta's better season differential, home court and still-superior available talent (Daniels, Okongwu) outweigh their lengthy injury report, though Jalen Johnson's and McCollum's absences cut the margin well below the market's -5.5. Charlotte arrives hot (W2, 6-4 L10, Miller's 35-point outburst) against a depleted Hawks roster, but their 3-9 road record and -3.9 differential keep them slight underdogs in a closer-than-market game.",
+     "reasoning_zh": "老鷹全季淨勝分較佳（+2.8 對 -3.9）且擁有主場優勢，即使傷兵名單冗長（Jalen Johnson、McCollum、Wiggins 皆缺陣），經可用性加權後的戰力仍由 Daniels 與 Okongwu 領軍偏向老鷹，只是讓分優勢明顯縮水。黃蜂近期火燙（2連勝、近10場6勝4敗、Miller 單場35分）且對手傷兵多，但客場僅3勝9敗、整體淨勝分較差，預期是一場比市場盤口（-5.5）更接近的比賽。",
+     "odds": 1.48,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -694,12 +810,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
+    "fetched_at": "2026-12-26T18:00:07Z",
     "ml_home": 2.25,
-    "ml_away": 1.69,
+    "ml_away": 1.68,
     "spread_line": 2.5,
-    "spread_home_odds": 1.92,
-    "spread_away_odds": 1.85
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
    },
    "consensus": null,
    "models": [],
@@ -724,7 +840,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
+    "fetched_at": "2026-12-26T18:00:07Z",
     "ml_home": 1.74,
     "ml_away": 2.14,
     "spread_line": -2.0,
@@ -754,9 +870,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
+    "fetched_at": "2026-12-26T18:00:07Z",
     "ml_home": 1.62,
-    "ml_away": 2.37,
+    "ml_away": 2.38,
     "spread_line": -3.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -784,11 +900,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
-    "ml_home": 2.56,
-    "ml_away": 1.54,
+    "fetched_at": "2026-12-26T18:00:07Z",
+    "ml_home": 2.55,
+    "ml_away": 1.55,
     "spread_line": 4.5,
-    "spread_home_odds": 1.93,
+    "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
    "consensus": null,
@@ -814,12 +930,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
+    "fetched_at": "2026-12-26T18:00:07Z",
     "ml_home": 1.71,
-    "ml_away": 2.19,
+    "ml_away": 2.2,
     "spread_line": -2.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.89
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -844,9 +960,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T17:35:02Z",
-    "ml_home": 3.8,
-    "ml_away": 1.28,
+    "fetched_at": "2026-12-26T18:00:07Z",
+    "ml_home": 3.9,
+    "ml_away": 1.27,
     "spread_line": 9.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
