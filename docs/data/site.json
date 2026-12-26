@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:35:43-07:00",
+ "generated_at": "2026-12-26T15:04:32-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,7 +13,7 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 343,
+  "n_predicted_games": 346,
   "n_recs": 69,
   "recs_won": 33,
   "recs_graded": 68,
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 333,
+   "bets": 334,
    "wins": 221,
-   "pnl": -973.0
+   "pnl": -1073.0
   },
   {
    "model": "DeepSeek",
-   "bets": 329,
+   "bets": 330,
    "wins": 214,
-   "pnl": -1344.0
+   "pnl": -1444.0
   },
   {
    "model": "GPT",
-   "bets": 338,
+   "bets": 339,
    "wins": 221,
-   "pnl": -1377.0
+   "pnl": -1477.0
   },
   {
    "model": "Gemini",
-   "bets": 337,
+   "bets": 338,
    "wins": 220,
-   "pnl": -1383.0
+   "pnl": -1483.0
   },
   {
    "model": "Grok",
-   "bets": 337,
+   "bets": 338,
    "wins": 216,
-   "pnl": -1515.0
+   "pnl": -1615.0
   },
   {
    "model": "GLM",
-   "bets": 337,
+   "bets": 338,
    "wins": 218,
-   "pnl": -1555.0
+   "pnl": -1655.0
   },
   {
    "model": "Kimi",
-   "bets": 337,
+   "bets": 338,
    "wins": 213,
-   "pnl": -1591.0
+   "pnl": -1691.0
   }
  ],
  "wallet_history": {
@@ -171,7 +171,7 @@
     -681.0,
     -933.0,
     -879.0,
-    -973.0
+    -1073.0
    ],
    "DeepSeek": [
     61.0,
@@ -225,7 +225,7 @@
     -936.0,
     -1188.0,
     -1188.0,
-    -1344.0
+    -1444.0
    ],
    "GLM": [
     46.0,
@@ -279,7 +279,7 @@
     -1179.0,
     -1605.0,
     -1551.0,
-    -1555.0
+    -1655.0
    ],
    "GPT": [
     61.0,
@@ -333,7 +333,7 @@
     -959.0,
     -1175.0,
     -1121.0,
-    -1377.0
+    -1477.0
    ],
    "Gemini": [
     61.0,
@@ -387,7 +387,7 @@
     -1091.0,
     -1343.0,
     -1289.0,
-    -1383.0
+    -1483.0
    ],
    "Grok": [
     61.0,
@@ -441,7 +441,7 @@
     -1337.0,
     -1313.0,
     -1259.0,
-    -1515.0
+    -1615.0
    ],
    "Kimi": [
     61.0,
@@ -495,7 +495,7 @@
     -1494.0,
     -1641.0,
     -1587.0,
-    -1591.0
+    -1691.0
    ]
   }
  },
@@ -514,8 +514,8 @@
    "away_name": "Charlotte Hornets",
    "home_en": "Hawks",
    "away_en": "Hornets",
-   "home_score": 66,
-   "away_score": 62,
+   "home_score": 71,
+   "away_score": 74,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-26T20:05:02Z",
@@ -664,9 +664,9 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T21:35:03Z",
-    "ml_home": 2.14,
-    "ml_away": 1.75,
+    "fetched_at": "2026-12-26T22:00:07Z",
+    "ml_home": 2.1,
+    "ml_away": 1.77,
     "spread_line": 2.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
@@ -824,12 +824,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T21:35:03Z",
-    "ml_home": 1.77,
-    "ml_away": 2.1,
-    "spread_line": -2.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-26T22:00:07Z",
+    "ml_home": 1.78,
+    "ml_away": 2.09,
+    "spread_line": -1.5,
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
    },
    "consensus": {
     "home_win_prob": 0.576,
@@ -970,15 +970,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T21:35:03Z",
+    "fetched_at": "2026-12-26T22:00:07Z",
     "ml_home": 1.61,
-    "ml_away": 2.42,
+    "ml_away": 2.4,
     "spread_line": -3.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.93
+    "spread_home_odds": 1.9,
+    "spread_away_odds": 1.95
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.604,
+    "pred_margin": 4.1,
+    "pred_total": 220.1,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "ORL",
+    "fav_zh": "魔術",
+    "fav_en": "Magic",
+    "fav_prob": 0.604
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "ORL",
+     "pick_zh": "魔術",
+     "pick_en": "Magic",
+     "home_win_prob": 0.62,
+     "pred_margin": 5.0,
+     "pred_total": 219.0,
+     "confidence": "med",
+     "reasoning": "Orlando has the better recent two-way profile and projected lineup despite major absences, while Toronto is 5-10 on the road and missing Scottie Barnes. Orlando's poor 3-9 home record and its own injury burden keep the forecast relatively close.",
+     "reasoning_zh": "儘管主力傷缺嚴重，奧蘭多近期攻守效率與預計先發陣容仍較占優勢，而多倫多客場僅5勝10敗，且少了Scottie Barnes。魔術主場戰績只有3勝9敗，加上自身傷兵眾多，因此預測分差不會太大。",
+     "odds": 1.61,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "ORL",
+     "pick_zh": "魔術",
+     "pick_en": "Magic",
+     "home_win_prob": 0.59,
+     "pred_margin": 3.0,
+     "pred_total": 219.0,
+     "confidence": "low",
+     "reasoning": "Orlando has the better recent two-way efficiency and a more intact projected lineup led by Bane and Suggs, while Toronto is without Barnes and Leonard and has struggled on the road. Orlando's 3-9 home record and the absences of Wagner and Banchero keep this a narrow lean, with a margin around a single possession.",
+     "reasoning_zh": "魔術近況攻守效率較佳，預計先發陣容在 Bane 與 Suggs 領軍下也相對完整；暴龍則缺少 Barnes 與 Leonard，且客場表現不佳。不過魔術主場僅 3 勝 9 敗，又少了 Wagner 與 Banchero，因此只是小幅看好，預估分差約在一個球權左右。",
+     "odds": 1.61,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "ORL",
+     "pick_zh": "魔術",
+     "pick_en": "Magic",
+     "home_win_prob": 0.61,
+     "pred_margin": 5.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Despite Orlando missing their two best forwards in Banchero and Wagner, Toronto is equally depleted without Barnes and Leonard. The Magic still feature a capable starting lineup with Bane, Suggs, and Vucevic, which should be enough to exploit a Raptors defense that recently surrendered 141 points. Orlando's superior overall net rating and defensive structure give them the edge at home.",
+     "reasoning_zh": "儘管魔術缺少了班切羅和華格納兩名主力前鋒，暴龍同樣也少了巴恩斯和雷納德。魔術剩餘的先發陣容（貝恩、薩格斯和武切維奇）依然具備競爭力，足以突破暴龍近期狂失141分的脆弱防線。憑藉較佳的整體淨勝分與防守體系，魔術有望在主場拿下勝利。",
+     "odds": 1.61,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "ORL",
+     "pick_zh": "魔術",
+     "pick_en": "Magic",
+     "home_win_prob": 0.62,
+     "pred_margin": 4.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "Orlando's projected lineup has a clear net rating edge over Toronto, and the Raptors have been poor on the road. While both teams are missing stars, Orlando's available players grade out better and they are at home, giving them a moderate edge.",
+     "reasoning_zh": "奧蘭多預測陣容的淨效率明顯優於多倫多，且暴龍客場戰績不佳。雖然兩隊都缺少主力，但魔術可用球員的評級較高且擁有主場優勢，因此略佔上風。",
+     "odds": 1.61,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "ORL",
+     "pick_zh": "魔術",
+     "pick_en": "Magic",
+     "home_win_prob": 0.6,
+     "pred_margin": 4.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Orlando retains more offensive structure and defensive efficiency in its remaining rotation, giving it a per-possession edge that Toronto's injury-depleted lineup struggles to match. However, Orlando's stark home struggles and slightly larger injury load prevent a blowout and keep the game competitive.",
+     "reasoning_zh": "魔術隊剩餘輪替的進攻結構與防守效率仍優於暴龍，在傷兵滿營的情況下保有每回合優勢；但魔術極端的主場劣勢與較高的傷病總分鐘數讓比賽難以拉開，勝負將在個位數分差內決定。",
+     "odds": 1.61,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "ORL",
+     "pick_zh": "魔術",
+     "pick_en": "Magic",
+     "home_win_prob": 0.58,
+     "pred_margin": 3.0,
+     "pred_total": 219.0,
+     "confidence": "low",
+     "reasoning": "Orlando’s remaining lineup and last-10 efficiency edge outweigh a slightly heavier injury-minute loss, so the Magic are a small favorite. A 3-9 home record, the absences of Banchero and Wagner, and a depleted but still competitive Toronto group keep the win probability only modestly above a coin flip.",
+     "reasoning_zh": "魔術剩餘先發與近十場效率優勢，足以蓋過稍多的傷兵分鐘損失，因此小幅看好主隊。不過主場僅3勝9敗，班凱羅與華格納缺陣，暴龍陣容雖下滑仍有一戰之力，勝率只略高於五五波。",
+     "odds": 1.61,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "ORL",
+     "pick_zh": "魔術",
+     "pick_en": "Magic",
+     "home_win_prob": 0.61,
+     "pred_margin": 5.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Even without Wagner and Banchero, Orlando's remaining core of Bane, Suggs and Vučević carries a +7.5 per-100 matchup edge over a Toronto team missing Barnes and Leonard, whose projected lineup strength falls from +0.55 to +0.06. However, Orlando's poor 3-9 home record, its recent home loss to a short-handed Charlotte squad, and Toronto's slightly lighter injury burden keep confidence at medium rather than high.",
+     "reasoning_zh": "即使缺少 Wagner 與 Banchero，魔術剩餘的核心 Bane、Suggs 與 Vučević 在每百回合對位上仍領先暴龍 +7.5；暴龍缺少 Barnes 與 Leonard，先發五人戰力從 +0.55 崩落至 +0.06。不過魔術主場僅 3 勝 9 敗、近期又在家輸給傷兵累累的黃蜂，加上暴龍傷勢負擔略輕，因此信心度僅為中等。",
+     "odds": 1.61,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1000,15 +1116,116 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T21:35:03Z",
-    "ml_home": 2.53,
+    "fetched_at": "2026-12-26T22:00:07Z",
+    "ml_home": 2.52,
     "ml_away": 1.56,
     "spread_line": 4.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.49,
+    "pred_margin": 0.3,
+    "pred_total": 225.7,
+    "agreement": 0.5,
+    "n_models": 6,
+    "fav": "DET",
+    "fav_zh": "活塞",
+    "fav_en": "Pistons",
+    "fav_prob": 0.51
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.44,
+     "pred_margin": -3.0,
+     "pred_total": 227.0,
+     "confidence": "low",
+     "reasoning": "Detroit's superior point differential, road performance, and projected lineup strength give it a narrow edge. However, the absences of Cunningham and Duren, along with Chicago's slight matchup advantage, make this close and low-confidence.",
+     "reasoning_zh": "底特律在得失分差、客場表現與預計先發陣容強度上較占優勢，因此僅以些微差距看好活塞。不過 Cunningham 與 Duren 缺陣，加上芝加哥在近期對位分析上略有優勢，使本場勝負接近、信心偏低。",
+     "odds": 1.56,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.47,
+     "pred_margin": -1.0,
+     "pred_total": 227.0,
+     "confidence": "low",
+     "reasoning": "Detroit's season-long quality and road record are better, but Cunningham's and Duren's absences plus a 4-6 last-10 stretch erase most of that edge. With recent efficiency nearly even and Chicago at home, this projects as close to a coin flip, with Detroit a slight favorite by less than the market implies.",
+     "reasoning_zh": "活塞整季實力與客場戰績較佳，但 Cunningham 與 Duren 缺陣，加上近 10 場僅 4 勝 6 敗，優勢大幅縮小。兩隊近期攻守效率相當，公牛又有主場之利，因此本場接近五五波，活塞僅小幅看好，且優勢低於市場預期。",
+     "odds": 1.56,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "DET",
+     "pick_zh": "活塞",
+     "pick_en": "Pistons",
+     "home_win_prob": 0.4,
+     "pred_margin": -4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Despite missing Cade Cunningham, the Pistons have been excellent on the road this season (10-6) and maintain a superior overall point differential. The Bulls struggle at home and will miss key frontcourt pieces in Jalen Smith and Patrick Williams, allowing Detroit's remaining core to control the game.",
+     "reasoning_zh": "儘管活塞缺少了主力控衛 Cade Cunningham，但他們本季在客場表現優異（10勝6敗），且整體的淨勝分仍佔優勢。公牛在主場表現掙扎，加上前場缺少 Jalen Smith 和 Patrick Williams，這將讓活塞的陣容得以掌控比賽節奏並拿下勝利。",
+     "odds": 1.56,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "CHI",
+     "pick_zh": "公牛",
+     "pick_en": "Bulls",
+     "home_win_prob": 0.52,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Although Detroit owns the superior season-long record and road mark, the loss of Cade Cunningham neutralizes that edge, while Chicago's favorable per-100 matchup metrics, home pace control, and sharper recent form point to a narrow Bulls victory.",
+     "reasoning_zh": "儘管活塞本季戰績與客場表現較佳，但Cade Cunningham的缺陣抵消了這項優勢；公牛在百回合淨效率、主場節奏掌控與近期狀態上佔優，預計將以微弱分差勝出。",
+     "odds": 2.52,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "CHI",
+     "pick_zh": "公牛",
+     "pick_en": "Bulls",
+     "home_win_prob": 0.54,
+     "pred_margin": 3.0,
+     "pred_total": 223.0,
+     "confidence": "low",
+     "reasoning": "Detroit's better record and net rating are offset by the absences of Cunningham and Duren, which the injury module rates as the strongest edge for Chicago. With rest even and only a modest lineup/pace lean to the Bulls, this is a narrow home lean rather than a clear side.",
+     "reasoning_zh": "活塞的戰績與淨效率仍較佳，但坎寧安與杜倫缺陣，傷兵模組將此視為對公牛最有利的因素。雙方休息天數相同，陣容與節奏僅小幅偏向主隊，因此這是狹幅的主場傾向，而非明顯的一邊倒。",
+     "odds": 2.52,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "CHI",
+     "pick_zh": "公牛",
+     "pick_en": "Bulls",
+     "home_win_prob": 0.57,
+     "pred_margin": 4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Detroit's superior season record is heavily Cade Cunningham-dependent, and with him and Duren out the Pistons lose their offensive engine and rim protection while coming off a blowout loss. Chicago is rested at home, just dropped 143 on Miami, and the quantitative modules net +0.17 toward the Bulls, making them the objective pick despite the market leaning Detroit.",
+     "reasoning_zh": "活塞較佳的戰績高度依賴Cade Cunningham，他與Jalen Duren雙雙缺陣後，球隊失去進攻發動機與護框核心，且上一場才遭老鷹大比分痛宰。公牛以逸待勞、主場作戰，剛以143分轟垮熱火士氣正盛，量化模組淨值也偏向公牛，因此客觀上應看好公牛勝出。",
+     "odds": 2.52,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1030,15 +1247,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T21:35:03Z",
-    "ml_home": 1.71,
+    "fetched_at": "2026-12-26T22:00:07Z",
+    "ml_home": 1.7,
     "ml_away": 2.2,
     "spread_line": -2.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.93
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.594,
+    "pred_margin": 3.9,
+    "pred_total": 225.0,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "DAL",
+    "fav_zh": "獨行俠",
+    "fav_en": "Mavericks",
+    "fav_prob": 0.594
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.58,
+     "pred_margin": 4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Dallas has the better recent two-way profile and home-court advantage, while Cooper Flagg's form helps offset its significant absences. Phoenix's lighter injury burden keeps this competitive, but the matchup data gives Dallas a modest edge.",
+     "reasoning_zh": "達拉斯近期攻守效率較佳，並握有主場優勢，而 Cooper Flagg 的出色狀態有助於彌補多名主力缺陣。鳳凰城的傷兵負擔較輕，因此比賽仍可能膠著，但對戰數據讓達拉斯略占上風。",
+     "odds": 1.7,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.61,
+     "pred_margin": 4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Dallas has the stronger point differential, better recent efficiency on both ends, home court and the best player in current form in Flagg. The absences of Irving and Washington cost more minutes than Phoenix's injuries, and the Suns had won five straight before their last loss, so the edge is moderate and close to the market price.",
+     "reasoning_zh": "獨行俠的得失分差較佳，近期攻防效率也都優於對手，加上主場優勢以及狀態火熱的Flagg，整體占上風。不過Irving與Washington缺陣，損失的上場時間多於太陽的傷兵，且太陽上一場落敗前曾拿下五連勝，因此優勢僅屬中等，與市場盤口相近。",
+     "odds": 1.7,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.58,
+     "pred_margin": 4.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Despite missing Kyrie Irving and P.J. Washington, the Mavericks have leaned heavily on Cooper Flagg, who is coming off a massive 39-point, 15-assist performance. The Suns are struggling with consistency, evidenced by their recent blowout loss to the Pacers, and Dallas's superior offensive efficiency at home should allow them to secure the win.",
+     "reasoning_zh": "儘管獨行俠缺少了 Kyrie Irving 和 P.J. Washington 兩名主力，但 Cooper Flagg 近期表現極具統治力（上一場狂砍39分15助攻）。太陽的狀態起伏不定，剛遭遇溜馬29分的慘案，獨行俠憑藉主場優勢與更佳的進攻效率，有望順利拿下勝利並過盤。",
+     "odds": 1.7,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.62,
+     "pred_margin": 5.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Dallas holds a clear edge in lineup/pace matchup and player ability, despite missing Kyrie Irving and P.J. Washington. Phoenix's recent blowout loss and key absences make an upset less likely, though the injury gap slightly favors the Suns.",
+     "reasoning_zh": "達拉斯在陣容/節奏對位與球員能力上佔有明顯優勢，即使缺少 Kyrie Irving 和 P.J. Washington。鳳凰城近期慘敗且主力缺陣，爆冷機會較低，但傷兵差距略有利於太陽。",
+     "odds": 1.7,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.59,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Despite Dallas missing Kyrie Irving and P.J. Washington, their home efficiency margin and Cooper Flagg's elite play give them a slight edge over a Phoenix team also dealing with key absences and coming off a blowout loss. The injury impact favors the Suns, but Dallas's stronger lineup/pace matchup and available player ability project a narrow home victory. Expect a close game with Dallas covering a small spread.",
+     "reasoning_zh": "儘管獨行俠缺少凱里·厄文與P.J.華盛頓，主場效率優勢與庫珀·弗拉格的頂尖表現仍讓他們在太陽同樣缺兵少將、剛慘敗的背景下佔據小幅上風。傷病影響雖偏向太陽，但獨行俠更強的陣容/節奏對位與可用球員能力預期能帶來一場險勝。",
+     "odds": 1.7,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.57,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Dallas is the better team at home and the efficiency matchup favors them, while Cooper Flagg's recent form keeps the projected five strong despite Kyrie and Washington being out. Phoenix loses fewer rotation minutes, but Brooks is out and the Suns just got blown out. The modules conflict, so this is a modest Mavericks edge rather than a comfortable favorite call.",
+     "reasoning_zh": "達拉斯主場戰績與攻防效率較佳，Flagg 近期狀態也讓預計先發仍具競爭力，部分抵銷 Irving 與 Washington 缺陣。太陽少掉的輪替分鐘較少，但 Brooks 缺席且剛遭大比分潰敗。各模組方向不一，因此較客觀的判斷是獨行俠小幅優勢，而非穩贏。",
+     "odds": 1.7,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "DAL",
+     "pick_zh": "獨行俠",
+     "pick_en": "Mavericks",
+     "home_win_prob": 0.61,
+     "pred_margin": 4.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "Dallas is favored by home form, a superior last-10 net rating matchup, and a projected lineup barely weakened by absences, while Phoenix enters off a blowout loss with a more downgraded starting five. However, Dallas missing Irving and Washington (-71 minutes) keeps the margin modest, so this is a medium-confidence narrow home win.",
+     "reasoning_zh": "獨行俠憑藉主場戰績、近十場更佳的淨效率對位，以及在傷兵缺席下先發陣容強度幾乎不受影響而佔優；太陽隊則是剛遭大比分慘敗、先發陣容折損較多。不過獨行俠少了厄文與華盛頓（合計約71分鐘上場時間），讓分差維持在小範圍，因此屬中等信心的主場小勝預測。",
+     "odds": 1.7,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1060,7 +1393,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-26T21:35:03Z",
+    "fetched_at": "2026-12-26T22:00:07Z",
     "ml_home": 3.9,
     "ml_away": 1.27,
     "spread_line": 9.0,
@@ -1088,7 +1421,15 @@
    "away_en": "Thunder",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 3,
+    "fetched_at": "2026-12-26T22:00:07Z",
+    "ml_home": 1.36,
+    "ml_away": 3.25,
+    "spread_line": -7.5,
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1387,8 +1728,8 @@
      "reasoning": "Portland has the better overall performance, road record, and availability profile. Washington's absences, particularly Anthony Davis and Kyshawn George, weaken an already negative point-differential team despite equal rest.",
      "reasoning_zh": "波特蘭在整體戰績、客場表現與可用陣容方面都較占優勢。雙方休息天數相同，但華盛頓缺少 Anthony Davis 與 Kyshawn George，讓原本得失分差已為負值的球隊更加吃虧。",
      "odds": 1.33,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Claude",
@@ -1402,8 +1743,8 @@
      "reasoning": "Portland has the better season profile and road record, and Washington is missing two key starters in Davis and George. Portland's 3-7 slide, weak recent offense and Lillard's absence, plus Washington's home court, keep the expected margin to about 6 points and leave real upset risk.",
      "reasoning_zh": "拓荒者整季表現與客場戰績較佳，且巫師缺少 Davis 與 George 兩名主力。不過拓荒者近 10 戰僅 3 勝 7 敗、近期進攻低迷，加上 Lillard 缺陣與巫師的主場優勢，預期分差約 6 分，仍有一定的爆冷風險。",
      "odds": 1.33,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Gemini",
@@ -1417,8 +1758,8 @@
      "reasoning": "The Wizards are severely compromised by the absence of Anthony Davis and Kyshawn George, losing crucial interior defense and scoring. Although the Trail Blazers are missing Damian Lillard, the availability of Ja Morant gives them enough firepower to exploit Washington's weak defense. Portland's solid road record and superior overall metrics make them clear favorites.",
      "reasoning_zh": "巫師因 Anthony Davis 和 Kyshawn George 缺陣而受到重創，失去了關鍵的內線防守與得分火力。儘管拓荒者缺少了 Damian Lillard，但 Ja Morant 的上陣足以讓他們有足夠的進攻火力來突破巫師薄弱的防線。拓荒者穩健的客場戰績與整體數據優勢使他們成為明顯的熱門。",
      "odds": 1.33,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "DeepSeek",
@@ -1432,8 +1773,8 @@
      "reasoning": "Washington is severely shorthanded without Davis and George, while Portland's core remains mostly intact despite Lillard out. Portland's better road performance and superior net rating give them a clear edge, though their recent 3-7 stretch keeps confidence from being higher.",
      "reasoning_zh": "巫師少了戴維斯與喬治，陣容嚴重短缺，而拓荒者雖缺李拉德但整體仍較完整。拓荒者客場戰績較佳且淨效率值較高，因此明顯佔優，但近期3勝7敗的狀態讓信心度無法更高。",
      "odds": 1.33,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Kimi",
@@ -1447,8 +1788,8 @@
      "reasoning": "Portland is significantly healthier and retains more core talent, while Washington is depleted by the absence of Anthony Davis and other rotation players. The quantitative modules unanimously favor the Trail Blazers, who also hold superior season-long efficiency and road records. Washington's weak home defense and negative point differential further cement Portland's objective advantage.",
      "reasoning_zh": "波特蘭在健康狀況與核心戰力上明顯佔優，華盛頓則因安東尼·戴維斯等多名輪替球員缺陣而戰力大損。所有量化模型皆看好拓荒者，且其賽季效率與客場戰績均優於巫師。華盛頓薄弱的主場防守與負分差不利的局面，進一步鞏固了波特蘭的客觀優勢。",
      "odds": 1.33,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "Grok",
@@ -1462,8 +1803,8 @@
      "reasoning": "Portland is the better team by net rating and road record, while Washington is missing Anthony Davis and Kyshawn George (about 86 rotation minutes versus Portland's 40). Even rest and Portland's 3-7 last-10 slump, plus Lillard's absence, argue against a blowout, but the injury and talent gap still point to a Portland win by about eight.",
      "reasoning_zh": "拓荒者淨效率與客場戰績都優於巫師，巫師又缺少Anthony Davis與Kyshawn George，輪替時間缺口約86分鐘，對上拓荒者約40分鐘。雙方都休息3天，且拓荒者近10場3勝7敗、Lillard缺陣，因此不會是大勝，但傷兵與實力差距仍指向拓荒者約以8分取勝。",
      "odds": 1.33,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     },
     {
      "name": "GLM",
@@ -1477,12 +1818,12 @@
      "reasoning": "Portland is the better team on both form and efficiency, and Washington is severely depleted without Anthony Davis and Kyshawn George (roughly 86 missing minutes), while Portland's absences are partially offset by Ja Morant's availability. All three quantitative modules favor the Blazers, and their recent losses (OT vs a red-hot Boston) are less concerning than Washington's 13-point home defeat to Cleveland. Expect Portland to win by high single digits, around 113-104.",
      "reasoning_zh": "拓荒者整體戰績與效率皆優於巫師，而巫師傷兵嚴重，Anthony Davis 與 Kyshawn George 合計缺陣約 86 分鐘，反觀拓荒者雖少了 Lillard，但 Ja Morant 可出賽。三項數據模組都偏向拓荒者，且拓荒者近期敗仗（延長賽不敵十連勝的塞爾提克）比巫師主場輸騎士 13 分來得不用擔心。預期拓荒者以約 113 比 104 贏下高個位數分差。",
      "odds": 1.33,
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "0/7"
   },
   {
    "game_id": "2026-12-25_DEN@GSW",
