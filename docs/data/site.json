@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:01:44-07:00",
+ "generated_at": "2026-12-25T17:00:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 329,
-   "wins": 219,
-   "pnl": -879.0
+   "bets": 330,
+   "wins": 220,
+   "pnl": -835.0
   },
   {
    "model": "GPT",
-   "bets": 334,
-   "wins": 220,
-   "pnl": -1121.0
+   "bets": 335,
+   "wins": 221,
+   "pnl": -1077.0
   },
   {
    "model": "DeepSeek",
-   "bets": 326,
-   "wins": 213,
-   "pnl": -1188.0
+   "bets": 327,
+   "wins": 214,
+   "pnl": -1144.0
   },
   {
    "model": "Grok",
-   "bets": 333,
-   "wins": 215,
-   "pnl": -1259.0
+   "bets": 334,
+   "wins": 216,
+   "pnl": -1215.0
   },
   {
    "model": "Gemini",
-   "bets": 333,
-   "wins": 218,
-   "pnl": -1289.0
+   "bets": 334,
+   "wins": 219,
+   "pnl": -1245.0
   },
   {
    "model": "GLM",
-   "bets": 333,
-   "wins": 216,
-   "pnl": -1551.0
+   "bets": 334,
+   "wins": 217,
+   "pnl": -1507.0
   },
   {
    "model": "Kimi",
-   "bets": 333,
-   "wins": 211,
-   "pnl": -1587.0
+   "bets": 334,
+   "wins": 212,
+   "pnl": -1543.0
   }
  ],
  "wallet_history": {
@@ -115,7 +115,8 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "series": {
    "Claude": [
@@ -169,7 +170,8 @@
     -546.0,
     -681.0,
     -933.0,
-    -879.0
+    -879.0,
+    -835.0
    ],
    "DeepSeek": [
     61.0,
@@ -222,7 +224,8 @@
     -996.0,
     -936.0,
     -1188.0,
-    -1188.0
+    -1188.0,
+    -1144.0
    ],
    "GLM": [
     46.0,
@@ -275,7 +278,8 @@
     -1442.0,
     -1179.0,
     -1605.0,
-    -1551.0
+    -1551.0,
+    -1507.0
    ],
    "GPT": [
     61.0,
@@ -328,7 +332,8 @@
     -1222.0,
     -959.0,
     -1175.0,
-    -1121.0
+    -1121.0,
+    -1077.0
    ],
    "Gemini": [
     61.0,
@@ -381,7 +386,8 @@
     -1354.0,
     -1091.0,
     -1343.0,
-    -1289.0
+    -1289.0,
+    -1245.0
    ],
    "Grok": [
     61.0,
@@ -434,7 +440,8 @@
     -1600.0,
     -1337.0,
     -1313.0,
-    -1259.0
+    -1259.0,
+    -1215.0
    ],
    "Kimi": [
     61.0,
@@ -487,164 +494,16 @@
     -1757.0,
     -1494.0,
     -1641.0,
-    -1587.0
+    -1587.0,
+    -1543.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-12-25_MIA@BOS",
-   "game_date": "2026-12-25",
-   "status": "live",
-   "commence_time": "2026-12-25T19:30:00Z",
-   "tw": "12/25(五) 12:30",
-   "home": "BOS",
-   "away": "MIA",
-   "home_zh": "塞爾提克",
-   "away_zh": "熱火",
-   "home_name": "Boston Celtics",
-   "away_name": "Miami Heat",
-   "home_en": "Celtics",
-   "away_en": "Heat",
-   "home_score": 129,
-   "away_score": 82,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-25T18:00:06Z",
-    "ml_home": 1.44,
-    "ml_away": 2.9,
-    "spread_line": -6.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91,
-    "total_line": 230.5,
-    "over_odds": 1.89,
-    "under_odds": 1.92
-   },
-   "consensus": {
-    "home_win_prob": 0.703,
-    "pred_margin": 7.1,
-    "pred_total": 226.3,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "BOS",
-    "fav_zh": "塞爾提克",
-    "fav_en": "Celtics",
-    "fav_prob": 0.703
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.71,
-     "pred_margin": 7.0,
-     "pred_total": 227.0,
-     "confidence": "med",
-     "reasoning": "Boston's stronger defense, dominant recent form, and home-court performance outweigh Miami's higher scoring average and healthy projected lineup. Miami's star talent keeps the matchup competitive, but Boston has the clearer two-way edge.",
-     "reasoning_zh": "波士頓更強的防守、近期10連勝氣勢與主場表現，足以壓過邁阿密較高的場均得分及健康的預計先發陣容。熱火的球星戰力可讓比賽維持競爭性，但塞爾提克在攻守兩端仍具較明顯優勢。",
-     "odds": 1.44,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.71,
-     "pred_margin": 7.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "Boston's elite defense, dominant home record and much stronger point differential outweigh Miami's comparable starting-five talent. Miami's faster pace and Giannis-Adebayo frontcourt keep an upset realistic, but Boston should control the tempo enough to win by around seven, with a total slightly under the market line.",
-     "reasoning_zh": "塞爾提克防守頂尖、主場戰績強勢，且得失分差遠優於熱火，足以抵銷雙方先發五人實力相近的情況。熱火節奏較快，加上字母哥與阿德巴約的前場組合，仍有爆冷機會，但塞爾提克應能控制節奏，以約7分差獲勝，總分略低於盤口。",
-     "odds": 1.44,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.71,
-     "pred_margin": 9.0,
-     "pred_total": 227.0,
-     "confidence": "high",
-     "reasoning": "Boston enters this Christmas Day matchup on a 10-game winning streak, backed by a stifling defense and a dominant 12-2 home record. Miami's fast pace and high-scoring offense will be tested against the Celtics, but the Heat's leaky defense will likely be their downfall against Boston's efficient attack.",
-     "reasoning_zh": "波士頓帶著 10 連勝的氣勢迎接這場聖誕大戰，他們擁有堅不可摧的防守以及 12 勝 2 敗的強勢主場戰績。邁阿密雖然節奏快且得分能力強，但他們場均失分高達 116.8 分的防守漏洞，很可能會被塞爾提克高效的進攻給徹底擊潰。",
-     "odds": 1.44,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.68,
-     "pred_margin": 6.0,
-     "pred_total": 226.0,
-     "confidence": "med",
-     "reasoning": "Boston's superior net rating, home dominance, and 10-game win streak give them a clear edge, though Miami's pace and star power keep it competitive. The market line of -6.5 aligns with a moderate Celtics win probability.",
-     "reasoning_zh": "波士頓在近十場的淨效率值、主場優勢及十連勝氣勢上明顯佔優，但邁阿密的節奏與球星能力讓比賽仍具競爭力。讓分盤 -6.5 與中等偏高的塞爾提克勝率相符。",
-     "odds": 1.44,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.74,
-     "pred_margin": 7.0,
-     "pred_total": 231.0,
-     "confidence": "high",
-     "reasoning": "Boston enters on a 10-game winning streak with dominant home form, while the lineup matchup model projects a +7.5 net rating per 100 possessions in the Celtics' favor. Miami's inferior road defense and slower-adjusting pace are unlikely to keep up with Boston's two-way efficiency at home.",
-     "reasoning_zh": "塞爾提克帶著十連勝與強勢主場戰績進入比賽，而陣容對位模型預估綠衫軍每百回合有 +7.5 的淨效率優勢。熱火較差的客場防守與節奏適配性，難以在塞爾提克的主場與其攻守效率抗衡。",
-     "odds": 1.44,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.67,
-     "pred_margin": 7.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "Boston's elite defense and perfect recent form outweigh Miami's higher raw scoring. With rest even and starting-five strength essentially tied, the +7.5 per-100 matchup edge plus home court supports a Celtics win by about a possession-plus, near the market spread but not a blowout.",
-     "reasoning_zh": "塞爾提克防守效率明顯較佳，近十場全勝且主場12勝2敗，足以壓過熱火較高的得分火力。雙方休息天數相同、先發強度幾乎持平，每百回合對位淨優勢約7.5分，加上主場應可小勝，幅度接近讓分、並非大勝。",
-     "odds": 1.44,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "BOS",
-     "pick_zh": "塞爾提克",
-     "pick_en": "Celtics",
-     "home_win_prob": 0.7,
-     "pred_margin": 7.0,
-     "pred_total": 223.0,
-     "confidence": "med",
-     "reasoning": "Boston's 10-game win streak, elite last-10 defense (105.1 DRTG) and 12-2 home record create a clear per-100 matchup edge (+7.5) over a Miami side whose +1.7 net rating is dragged down by a leaky defense. Giannis and Adebayo's star power plus even rest and negligible injuries keep Miami within range, but the data supports a comfortable Boston win around 7-9 points with a total slightly under the market number.",
-     "reasoning_zh": "塞爾提克帶著10連勝、近10場頂級防守（DRTG 105.1）與12勝2敗的主場戰績，每100回合對位淨勝約7.5分，明顯優於淨勝分僅+1.7且防守平庸的熱火。熱火有字母哥與Adebayo壓陣、雙方休息天數與傷停影響都相近，能維持競爭力，但數據顯示波士頓應能以約7-9分差距穩定取勝，總分略低於盤口。",
-     "odds": 1.44,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
    "game_id": "2026-12-25_PHI@LAL",
    "game_date": "2026-12-25",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-25T22:00:00Z",
    "tw": "12/25(五) 15:00",
    "home": "LAL",
@@ -655,8 +514,8 @@
    "away_name": "Philadelphia 76ers",
    "home_en": "Lakers",
    "away_en": "76ers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 79,
+   "away_score": 84,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-25T20:00:07Z",
@@ -1159,6 +1018,155 @@
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-25_MIA@BOS",
+   "game_date": "2026-12-25",
+   "status": "final",
+   "commence_time": "2026-12-25T19:30:00Z",
+   "tw": "12/25(五) 12:30",
+   "home": "BOS",
+   "away": "MIA",
+   "home_zh": "塞爾提克",
+   "away_zh": "熱火",
+   "home_name": "Boston Celtics",
+   "away_name": "Miami Heat",
+   "home_en": "Celtics",
+   "away_en": "Heat",
+   "home_score": 131,
+   "away_score": 85,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-25T18:00:06Z",
+    "ml_home": 1.44,
+    "ml_away": 2.9,
+    "spread_line": -6.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91,
+    "total_line": 230.5,
+    "over_odds": 1.89,
+    "under_odds": 1.92
+   },
+   "consensus": {
+    "home_win_prob": 0.703,
+    "pred_margin": 7.1,
+    "pred_total": 226.3,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "BOS",
+    "fav_zh": "塞爾提克",
+    "fav_en": "Celtics",
+    "fav_prob": 0.703
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.71,
+     "pred_margin": 7.0,
+     "pred_total": 227.0,
+     "confidence": "med",
+     "reasoning": "Boston's stronger defense, dominant recent form, and home-court performance outweigh Miami's higher scoring average and healthy projected lineup. Miami's star talent keeps the matchup competitive, but Boston has the clearer two-way edge.",
+     "reasoning_zh": "波士頓更強的防守、近期10連勝氣勢與主場表現，足以壓過邁阿密較高的場均得分及健康的預計先發陣容。熱火的球星戰力可讓比賽維持競爭性，但塞爾提克在攻守兩端仍具較明顯優勢。",
+     "odds": 1.44,
+     "result": "WON",
+     "pnl": 44.0
+    },
+    {
+     "name": "Claude",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.71,
+     "pred_margin": 7.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Boston's elite defense, dominant home record and much stronger point differential outweigh Miami's comparable starting-five talent. Miami's faster pace and Giannis-Adebayo frontcourt keep an upset realistic, but Boston should control the tempo enough to win by around seven, with a total slightly under the market line.",
+     "reasoning_zh": "塞爾提克防守頂尖、主場戰績強勢，且得失分差遠優於熱火，足以抵銷雙方先發五人實力相近的情況。熱火節奏較快，加上字母哥與阿德巴約的前場組合，仍有爆冷機會，但塞爾提克應能控制節奏，以約7分差獲勝，總分略低於盤口。",
+     "odds": 1.44,
+     "result": "WON",
+     "pnl": 44.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.71,
+     "pred_margin": 9.0,
+     "pred_total": 227.0,
+     "confidence": "high",
+     "reasoning": "Boston enters this Christmas Day matchup on a 10-game winning streak, backed by a stifling defense and a dominant 12-2 home record. Miami's fast pace and high-scoring offense will be tested against the Celtics, but the Heat's leaky defense will likely be their downfall against Boston's efficient attack.",
+     "reasoning_zh": "波士頓帶著 10 連勝的氣勢迎接這場聖誕大戰，他們擁有堅不可摧的防守以及 12 勝 2 敗的強勢主場戰績。邁阿密雖然節奏快且得分能力強，但他們場均失分高達 116.8 分的防守漏洞，很可能會被塞爾提克高效的進攻給徹底擊潰。",
+     "odds": 1.44,
+     "result": "WON",
+     "pnl": 44.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.68,
+     "pred_margin": 6.0,
+     "pred_total": 226.0,
+     "confidence": "med",
+     "reasoning": "Boston's superior net rating, home dominance, and 10-game win streak give them a clear edge, though Miami's pace and star power keep it competitive. The market line of -6.5 aligns with a moderate Celtics win probability.",
+     "reasoning_zh": "波士頓在近十場的淨效率值、主場優勢及十連勝氣勢上明顯佔優，但邁阿密的節奏與球星能力讓比賽仍具競爭力。讓分盤 -6.5 與中等偏高的塞爾提克勝率相符。",
+     "odds": 1.44,
+     "result": "WON",
+     "pnl": 44.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.74,
+     "pred_margin": 7.0,
+     "pred_total": 231.0,
+     "confidence": "high",
+     "reasoning": "Boston enters on a 10-game winning streak with dominant home form, while the lineup matchup model projects a +7.5 net rating per 100 possessions in the Celtics' favor. Miami's inferior road defense and slower-adjusting pace are unlikely to keep up with Boston's two-way efficiency at home.",
+     "reasoning_zh": "塞爾提克帶著十連勝與強勢主場戰績進入比賽，而陣容對位模型預估綠衫軍每百回合有 +7.5 的淨效率優勢。熱火較差的客場防守與節奏適配性，難以在塞爾提克的主場與其攻守效率抗衡。",
+     "odds": 1.44,
+     "result": "WON",
+     "pnl": 44.0
+    },
+    {
+     "name": "Grok",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.67,
+     "pred_margin": 7.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Boston's elite defense and perfect recent form outweigh Miami's higher raw scoring. With rest even and starting-five strength essentially tied, the +7.5 per-100 matchup edge plus home court supports a Celtics win by about a possession-plus, near the market spread but not a blowout.",
+     "reasoning_zh": "塞爾提克防守效率明顯較佳，近十場全勝且主場12勝2敗，足以壓過熱火較高的得分火力。雙方休息天數相同、先發強度幾乎持平，每百回合對位淨優勢約7.5分，加上主場應可小勝，幅度接近讓分、並非大勝。",
+     "odds": 1.44,
+     "result": "WON",
+     "pnl": 44.0
+    },
+    {
+     "name": "GLM",
+     "pick": "BOS",
+     "pick_zh": "塞爾提克",
+     "pick_en": "Celtics",
+     "home_win_prob": 0.7,
+     "pred_margin": 7.0,
+     "pred_total": 223.0,
+     "confidence": "med",
+     "reasoning": "Boston's 10-game win streak, elite last-10 defense (105.1 DRTG) and 12-2 home record create a clear per-100 matchup edge (+7.5) over a Miami side whose +1.7 net rating is dragged down by a leaky defense. Giannis and Adebayo's star power plus even rest and negligible injuries keep Miami within range, but the data supports a comfortable Boston win around 7-9 points with a total slightly under the market number.",
+     "reasoning_zh": "塞爾提克帶著10連勝、近10場頂級防守（DRTG 105.1）與12勝2敗的主場戰績，每100回合對位淨勝約7.5分，明顯優於淨勝分僅+1.7且防守平庸的熱火。熱火有字母哥與Adebayo壓陣、雙方休息天數與傷停影響都相近，能維持競爭力，但數據顯示波士頓應能以約7-9分差距穩定取勝，總分略低於盤口。",
+     "odds": 1.44,
+     "result": "WON",
+     "pnl": 44.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-25_SAS@NYK",
    "game_date": "2026-12-25",
@@ -15616,137 +15624,6 @@
    ],
    "recs": [],
    "hits": "7/7"
-  },
-  {
-   "game_id": "2026-12-11_SAS@BOS",
-   "game_date": "2026-12-11",
-   "status": "final",
-   "commence_time": "2026-12-12T01:00:00Z",
-   "tw": "12/11(五) 18:00",
-   "home": "BOS",
-   "away": "SAS",
-   "home_zh": "塞爾提克",
-   "away_zh": "馬刺",
-   "home_name": "Boston Celtics",
-   "away_name": "San Antonio Spurs",
-   "home_en": "Celtics",
-   "away_en": "Spurs",
-   "home_score": 94,
-   "away_score": 84,
-   "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-12T00:35:17Z",
-    "ml_home": 2.24,
-    "ml_away": 1.69,
-    "spread_line": 2.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.89
-   },
-   "consensus": {
-    "home_win_prob": 0.423,
-    "pred_margin": -3.3,
-    "pred_total": 220.0,
-    "agreement": 1.0,
-    "n_models": 6,
-    "fav": "SAS",
-    "fav_zh": "馬刺",
-    "fav_en": "Spurs",
-    "fav_prob": 0.577
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.42,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's 10-2 road record, +10.6 scoring differential, and superior recent offense give it a narrow edge. Boston's home court, stronger recent defense, and cleaner injury report should keep the game close.",
-     "reasoning_zh": "聖安東尼奧憑藉客場10勝2敗、+10.6得失分差及較出色的近期進攻，取得些微優勢。不過，波士頓擁有主場優勢、近期防守較佳且傷兵名單更完整，因此比賽預計相當接近。",
-     "odds": 1.69,
-     "result": "LOST",
-     "pnl": -100.0
-    },
-    {
-     "name": "Claude",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.43,
-     "pred_margin": -4.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "With the Cup Final at a neutral venue, Boston's listed home edge largely disappears. San Antonio's superior record, recent offensive efficiency and Wembanyama-led star power outweigh its frontcourt and wing depth losses. Boston's stingy defense and full health keep this close.",
-     "reasoning_zh": "NBA盃決賽在中立場地舉行，塞爾提克名義上的主場優勢幾乎消失。馬刺戰績較佳，近期進攻效率也較高，加上溫班亞瑪領軍的球星實力，足以抵銷鋒線與側翼的輪替傷兵。不過塞爾提克防守紮實、陣容完整，比賽預料會相當接近。",
-     "odds": 1.69,
-     "result": "LOST",
-     "pnl": -100.0
-    },
-    {
-     "name": "Gemini",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.4,
-     "pred_margin": -4.0,
-     "pred_total": 218.0,
-     "confidence": "med",
-     "reasoning": "Although the Celtics are fully healthy and the Spurs are missing Keldon Johnson, San Antonio's dominant form (20-5, +10.6 point differential) and Victor Wembanyama's elite production give them a clear edge. In a neutral-site NBA Cup Final, the Spurs' superior offensive efficiency and pace should be enough to overcome Boston's defense.",
-     "reasoning_zh": "雖然塞爾提克全員健康，而馬刺缺少了 Keldon Johnson，但聖安東尼奧近期的統治力（20勝5敗，淨勝分高達 +10.6）以及 Victor Wembanyama 的頂級發揮讓他們佔據優勢。在這場中立場地舉行的季中錦標賽決賽中，馬刺更出色的進攻效率與節奏應能突破波士頓的防線。",
-     "odds": 1.69,
-     "result": "LOST",
-     "pnl": -100.0
-    },
-    {
-     "name": "Kimi",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.44,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's elite road record, higher point differential and superior available player ability—led by Wembanyama and Castle—outweigh Boston's health advantage, projecting a narrow Spurs victory in a high-stakes final.",
-     "reasoning_zh": "聖安東尼奧憑藉頂級的客場戰績、更高的淨勝分與更出色的可用球員戰力——由溫班亞馬與卡斯爾領銜——壓過波士頓的健康優勢，預計在這場高張力決賽中以微弱差距勝出。",
-     "odds": 1.69,
-     "result": "LOST",
-     "pnl": -100.0
-    },
-    {
-     "name": "Grok",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.43,
-     "pred_margin": -3.0,
-     "pred_total": 219.0,
-     "confidence": "med",
-     "reasoning": "San Antonio is the stronger side by record, point differential, recent form, and availability-weighted talent with Wembanyama active, while the Cup final setting reduces any true home-court boost for Boston. Missing roughly 38 rotation minutes trims that edge, so this projects as a close Spurs win rather than a comfortable one.",
-     "reasoning_zh": "馬刺在戰績、淨勝分、近況與加權球員能力上都優於塞爾提克，文班亞馬可出賽，且NBA盃決賽中立場地削弱波士頓的主場優勢。馬刺約少38分鐘輪換時間，優勢因此收窄，預期是一場接近的客隊小勝。",
-     "odds": 1.69,
-     "result": "LOST",
-     "pnl": -100.0
-    },
-    {
-     "name": "GLM",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.42,
-     "pred_margin": -3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's clearly stronger season-long form, elite road record, and Wembanyama's availability give them a ~3-point edge on a neutral Cup Final floor, only partially offset by their depth injuries against a fully healthy Boston roster. Expect a tight, high-intensity final with the Spurs winning narrowly.",
-     "reasoning_zh": "馬刺本季戰績（20勝5敗）、淨勝分與客場戰績（10勝2敗）皆明顯優於塞爾提克，溫班亞瑪與卡斯爾均可出賽，且冠軍賽於中立場地舉行，削弱塞爾提克名義上的主場優勢；雖然馬刺缺少約38分鐘的輪替戰力（Keldon Johnson、Kornet等）而塞爾提克陣容完整，預期仍是一場膠著的比賽，馬刺約以3分小勝。",
-     "odds": 1.69,
-     "result": "LOST",
-     "pnl": -100.0
-    }
-   ],
-   "recs": [],
-   "hits": "0/6"
   }
  ]
 }
