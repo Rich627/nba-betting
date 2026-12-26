@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:00:06-07:00",
+ "generated_at": "2026-12-26T08:00:07-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -517,13 +517,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-26T03:05:03Z",
-    "ml_home": 2.86,
-    "ml_away": 1.44,
-    "spread_line": 5.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.87
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
+    "ml_home": 2.9,
+    "ml_away": 1.43,
+    "spread_line": 6.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -547,13 +547,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-26T03:05:03Z",
-    "ml_home": 1.54,
-    "ml_away": 2.55,
-    "spread_line": -4.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
+    "ml_home": 1.46,
+    "ml_away": 2.83,
+    "spread_line": -5.5,
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.94
    },
    "consensus": null,
    "models": [],
@@ -577,13 +577,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 7,
-    "fetched_at": "2026-12-26T03:05:03Z",
-    "ml_home": 2.28,
-    "ml_away": 1.67,
-    "spread_line": 3.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
+    "ml_home": 2.25,
+    "ml_away": 1.68,
+    "spread_line": 2.5,
+    "spread_home_odds": 1.96,
+    "spread_away_odds": 1.85
    },
    "consensus": null,
    "models": [],
@@ -607,13 +607,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 7,
-    "fetched_at": "2026-12-26T03:05:03Z",
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
     "ml_home": 1.74,
-    "ml_away": 2.12,
+    "ml_away": 2.15,
     "spread_line": -2.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.89
+    "spread_home_odds": 1.94,
+    "spread_away_odds": 1.87
    },
    "consensus": null,
    "models": [],
@@ -637,13 +637,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-26T03:05:03Z",
-    "ml_home": 1.62,
-    "ml_away": 2.3,
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
+    "ml_home": 1.61,
+    "ml_away": 2.4,
     "spread_line": -3.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -666,7 +666,15 @@
    "away_en": "Pistons",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
+    "ml_home": 2.48,
+    "ml_away": 1.57,
+    "spread_line": 4.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -689,13 +697,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-26T03:05:03Z",
-    "ml_home": 1.61,
-    "ml_away": 2.38,
-    "spread_line": -3.5,
-    "spread_home_odds": 1.89,
-    "spread_away_odds": 1.93
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
+    "ml_home": 1.66,
+    "ml_away": 2.3,
+    "spread_line": -3.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -719,13 +727,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 7,
-    "fetched_at": "2026-12-26T03:05:03Z",
-    "ml_home": 3.74,
+    "n_books": 9,
+    "fetched_at": "2026-12-26T15:00:07Z",
+    "ml_home": 3.8,
     "ml_away": 1.29,
     "spread_line": 8.5,
-    "spread_home_odds": 1.93,
-    "spread_away_odds": 1.9
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
    },
    "consensus": null,
    "models": [],
