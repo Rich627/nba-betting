@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:00:06-07:00",
+ "generated_at": "2026-12-27T11:01:12-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,8 +13,8 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 347,
-  "n_recs": 69,
+  "n_predicted_games": 348,
+  "n_recs": 70,
   "recs_won": 34,
   "recs_graded": 69,
   "recs_pnl": -316.0
@@ -526,16 +526,146 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
+    "fetched_at": "2026-12-27T18:00:06Z",
     "ml_home": 1.08,
-    "ml_away": 8.33,
-    "spread_line": -16.5,
+    "ml_away": 9.1,
+    "spread_line": -17.0,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.93
    },
-   "consensus": null,
-   "models": [],
-   "recs": [],
+   "consensus": {
+    "home_win_prob": 0.929,
+    "pred_margin": 20.3,
+    "pred_total": 222.6,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "HOU",
+    "fav_zh": "火箭",
+    "fav_en": "Rockets",
+    "fav_prob": 0.929
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.93,
+     "pred_margin": 19.0,
+     "pred_total": 225.0,
+     "confidence": "high",
+     "reasoning": "Houston has a decisive availability advantage against an OKC lineup missing most of its core and rotation. The Rockets also own superior recent efficiency, dominant home form, and extra rest, making them likely to control the game at both ends.",
+     "reasoning_zh": "休士頓在人員完整度上占有壓倒性優勢，雷霆缺少 Shai Gilgeous-Alexander、Jalen Williams、Chet Holmgren 與多名主要輪替球員。火箭近期攻防效率較佳、主場表現強勢且休息時間更多，因此更可能在攻守兩端掌控比賽。",
+     "odds": 1.08,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.93,
+     "pred_margin": 17.0,
+     "pred_total": 223.0,
+     "confidence": "high",
+     "reasoning": "Houston is elite at home, rested and near full strength, while Oklahoma City is without its top star and most of its rotation, leaving Jared McCain to carry a makeshift lineup. A comfortable Rockets win is the most likely outcome, though garbage time makes the 17-point spread close to a coin flip.",
+     "reasoning_zh": "火箭主場戰績14勝2敗，休息充足且陣容接近完整；雷霆則缺少頭號球星與大部分輪替球員，只能靠Jared McCain帶領臨時拼湊的陣容。火箭輕鬆取勝的可能性最高，但垃圾時間因素讓17分的讓分盤接近五五波。",
+     "odds": 1.08,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.95,
+     "pred_margin": 20.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "OKC is missing virtually their entire rotation, including MVP candidate Shai Gilgeous-Alexander, Jalen Williams, and Chet Holmgren, forcing them to start deep bench players and rookies. Houston is well-rested with four days off, boasts a dominant 14-2 home record, and fields a fully healthy starting five that should easily overpower Oklahoma City's depleted roster.",
+     "reasoning_zh": "雷霆幾乎缺少了整個主力輪替陣容，包含 SGA、Jalen Williams 與 Chet Holmgren 等核心球員，被迫派出板凳末端與新秀先發。火箭則擁有四天的充分休息，主場戰績高達 14勝2敗，且先發五人健康出賽，預計能輕鬆擊潰陣容殘缺的奧克拉荷馬。",
+     "odds": 1.08,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.94,
+     "pred_margin": 19.0,
+     "pred_total": 225.0,
+     "confidence": "high",
+     "reasoning": "Houston is nearly at full strength, has a dominant home record, and faces an OKC team missing its top eight rotation players. The injury and rest advantages strongly favor the Rockets, and the projected lineup gap is severe. Expect a comfortable Houston win.",
+     "reasoning_zh": "休士頓幾乎全員健康，主場戰績強勢，而雷霆缺少八名主要輪替球員。傷病與休息優勢明顯偏向火箭，且預測先發陣容差距極大，預期火箭輕鬆取勝。",
+     "odds": 1.08,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.93,
+     "pred_margin": 24.0,
+     "pred_total": 214.0,
+     "confidence": "high",
+     "reasoning": "Oklahoma City is missing its entire core rotation, forcing deep-reserve starters with a lineup strength of only +0.24, while Houston brings a near-full-strength +1.04 unit with four days rest and a dominant 14-2 home record; every quantitative module strongly favors the Rockets.",
+     "reasoning_zh": "雷霆全數核心輪替缺陣，被迫以陣容強度僅 +0.24 的深層替補應戰；反觀火箭以近乎完整、強度 +1.04 的陣容，搭配四天休息與 14 勝 2 敗的主場戰績，各項量化模型皆大幅傾向休士頓。",
+     "odds": 1.08,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.9,
+     "pred_margin": 18.0,
+     "pred_total": 228.0,
+     "confidence": "high",
+     "reasoning": "Houston should win comfortably at home. Oklahoma City is without essentially its whole rotation, while the Rockets’ projected starters stay intact and they are the fresher, higher-rated team (home 14-2, net +9.2). The minutes and talent gap points to a high-teens Houston win, with some variance around the exact margin.",
+     "reasoning_zh": "休士頓應能在主場輕鬆取勝。奧克拉荷馬雷霆幾乎整條輪值都缺陣，火箭預計先發則維持完整，且休息較充足、淨效率也較高（主場14勝2敗、淨勝分+9.2）。上場時間與人才落差指向火箭以十餘分勝出，實際分差仍會有波動。",
+     "odds": 1.08,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "HOU",
+     "pick_zh": "火箭",
+     "pick_en": "Rockets",
+     "home_win_prob": 0.92,
+     "pred_margin": 25.0,
+     "pred_total": 219.0,
+     "confidence": "high",
+     "reasoning": "Oklahoma City is missing essentially its entire rotation (roughly 208 minutes per game, including SGA's 34 mpg) and must start a makeshift five, while fully healthy Houston is 14-2 at home with a +9.2 differential and four days of rest. All three quantitative modules favor Houston, pointing to a comfortable blowout around a 20-25 point margin.",
+     "reasoning_zh": "雷霆幾乎損失全部主力輪替（約 208 分鐘，含 SGA 的場均 34 分鐘），只能以臨時先發五人應戰；反觀火箭陣容完整、主場 14 勝 2 敗、淨勝分 +9.2，且休息 4 天體能充足。三項量化模組全數偏向火箭，預期主隊將以約 20 至 25 分差距輕鬆取勝。",
+     "odds": 1.08,
+     "result": null,
+     "pnl": null
+    }
+   ],
+   "recs": [
+    {
+     "market": "spread",
+     "pick": "home -17",
+     "label": "讓分 火箭 -17",
+     "label_en": "Rockets -17",
+     "odds": 1.91,
+     "line": -17.0,
+     "edge": null,
+     "confidence": "med",
+     "why": "共識分差 +20.3 vs 盤口 -17（差 3.3 分）",
+     "result": null,
+     "pnl": null
+    }
+   ],
    "hits": null
   },
   {
@@ -556,12 +686,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 1.2,
-    "ml_away": 4.9,
-    "spread_line": -11.5,
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 1.25,
+    "ml_away": 4.13,
+    "spread_line": -10.0,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.93
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -586,8 +716,8 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 1.25,
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 1.26,
     "ml_away": 4.05,
     "spread_line": -9.5,
     "spread_home_odds": 1.91,
@@ -616,12 +746,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 1.19,
-    "ml_away": 4.96,
-    "spread_line": -11.5,
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 1.22,
+    "ml_away": 4.43,
+    "spread_line": -10.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.92
    },
    "consensus": null,
    "models": [],
@@ -646,7 +776,7 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
+    "fetched_at": "2026-12-27T18:00:06Z",
     "ml_home": 1.29,
     "ml_away": 3.8,
     "spread_line": -9.0,
@@ -676,11 +806,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 2.12,
-    "ml_away": 1.76,
-    "spread_line": 2.0,
-    "spread_home_odds": 1.91,
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 2.2,
+    "ml_away": 1.71,
+    "spread_line": 2.5,
+    "spread_home_odds": 1.93,
     "spread_away_odds": 1.91
    },
    "consensus": null,
@@ -706,12 +836,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 1.66,
-    "ml_away": 2.3,
-    "spread_line": -3.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 1.74,
+    "ml_away": 2.15,
+    "spread_line": -2.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -736,12 +866,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
+    "fetched_at": "2026-12-27T18:00:06Z",
     "ml_home": 1.44,
-    "ml_away": 2.87,
+    "ml_away": 2.88,
     "spread_line": -5.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -766,12 +896,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 1.24,
-    "ml_away": 4.21,
-    "spread_line": -10.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 1.23,
+    "ml_away": 4.4,
+    "spread_line": -10.5,
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -796,12 +926,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 2.0,
-    "ml_away": 1.83,
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 1.99,
+    "ml_away": 1.85,
     "spread_line": 1.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -826,10 +956,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
-    "ml_home": 3.8,
-    "ml_away": 1.29,
-    "spread_line": 8.5,
+    "fetched_at": "2026-12-27T18:00:06Z",
+    "ml_home": 4.1,
+    "ml_away": 1.26,
+    "spread_line": 9.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -856,11 +986,11 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T15:00:06Z",
+    "fetched_at": "2026-12-27T18:00:06Z",
     "ml_home": 1.74,
     "ml_away": 2.15,
     "spread_line": -2.5,
-    "spread_home_odds": 1.91,
+    "spread_home_odds": 1.92,
     "spread_away_odds": 1.91
    },
    "consensus": null,
