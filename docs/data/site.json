@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:00:13-07:00",
+ "generated_at": "2026-12-27T08:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -526,12 +526,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 1.09,
-    "ml_away": 7.0,
-    "spread_line": -14.5,
-    "spread_home_odds": 1.87,
-    "spread_away_odds": 1.95
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 1.08,
+    "ml_away": 8.33,
+    "spread_line": -16.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -556,12 +556,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 1.19,
-    "ml_away": 4.8,
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 1.2,
+    "ml_away": 4.9,
     "spread_line": -11.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.89
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -586,12 +586,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 1.24,
-    "ml_away": 4.11,
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 1.25,
+    "ml_away": 4.05,
     "spread_line": -9.5,
     "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_away_odds": 1.92
    },
    "consensus": null,
    "models": [],
@@ -616,10 +616,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
+    "fetched_at": "2026-12-27T15:00:06Z",
     "ml_home": 1.19,
-    "ml_away": 4.7,
-    "spread_line": -11.0,
+    "ml_away": 4.96,
+    "spread_line": -11.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -646,10 +646,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 1.32,
-    "ml_away": 3.44,
-    "spread_line": -8.0,
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 1.29,
+    "ml_away": 3.8,
+    "spread_line": -9.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -676,10 +676,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 2.18,
-    "ml_away": 1.71,
-    "spread_line": 2.5,
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 2.12,
+    "ml_away": 1.76,
+    "spread_line": 2.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -706,12 +706,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
+    "fetched_at": "2026-12-27T15:00:06Z",
     "ml_home": 1.66,
-    "ml_away": 2.28,
+    "ml_away": 2.3,
     "spread_line": -3.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.88
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
    },
    "consensus": null,
    "models": [],
@@ -736,12 +736,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 1.42,
-    "ml_away": 2.92,
-    "spread_line": -6.0,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.9
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 1.44,
+    "ml_away": 2.87,
+    "spread_line": -5.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -766,10 +766,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
+    "fetched_at": "2026-12-27T15:00:06Z",
     "ml_home": 1.24,
-    "ml_away": 4.06,
-    "spread_line": -9.5,
+    "ml_away": 4.21,
+    "spread_line": -10.0,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -796,10 +796,10 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 2.09,
-    "ml_away": 1.77,
-    "spread_line": 2.0,
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 2.0,
+    "ml_away": 1.83,
+    "spread_line": 1.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -825,13 +825,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 8,
-    "fetched_at": "2026-12-27T03:05:03Z",
-    "ml_home": 3.91,
-    "ml_away": 1.27,
+    "n_books": 9,
+    "fetched_at": "2026-12-27T15:00:06Z",
+    "ml_home": 3.8,
+    "ml_away": 1.29,
     "spread_line": 8.5,
-    "spread_home_odds": 1.89,
-    "spread_away_odds": 1.95
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -855,13 +855,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 7,
-    "fetched_at": "2026-12-27T03:05:03Z",
+    "n_books": 9,
+    "fetched_at": "2026-12-27T15:00:06Z",
     "ml_home": 1.74,
-    "ml_away": 2.11,
+    "ml_away": 2.15,
     "spread_line": -2.5,
-    "spread_home_odds": 1.92,
-    "spread_away_odds": 1.9
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
