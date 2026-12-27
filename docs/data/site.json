@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T17:36:54-07:00",
+ "generated_at": "2026-12-26T19:01:08-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,54 +13,54 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 346,
+  "n_predicted_games": 347,
   "n_recs": 69,
-  "recs_won": 33,
-  "recs_graded": 68,
-  "recs_pnl": -407.0
+  "recs_won": 34,
+  "recs_graded": 69,
+  "recs_pnl": -316.0
  },
  "wallet": [
   {
    "model": "Claude",
-   "bets": 335,
-   "wins": 221,
-   "pnl": -1173.0
+   "bets": 337,
+   "wins": 223,
+   "pnl": -1021.0
   },
   {
    "model": "DeepSeek",
-   "bets": 331,
-   "wins": 214,
-   "pnl": -1544.0
+   "bets": 333,
+   "wins": 216,
+   "pnl": -1392.0
   },
   {
    "model": "GPT",
-   "bets": 340,
-   "wins": 221,
-   "pnl": -1577.0
+   "bets": 342,
+   "wins": 223,
+   "pnl": -1425.0
   },
   {
    "model": "Gemini",
-   "bets": 339,
-   "wins": 220,
-   "pnl": -1583.0
+   "bets": 341,
+   "wins": 222,
+   "pnl": -1431.0
   },
   {
    "model": "Grok",
-   "bets": 339,
-   "wins": 216,
-   "pnl": -1715.0
+   "bets": 341,
+   "wins": 218,
+   "pnl": -1563.0
   },
   {
    "model": "GLM",
-   "bets": 339,
-   "wins": 218,
-   "pnl": -1755.0
+   "bets": 341,
+   "wins": 220,
+   "pnl": -1603.0
   },
   {
    "model": "Kimi",
-   "bets": 339,
-   "wins": 213,
-   "pnl": -1791.0
+   "bets": 341,
+   "wins": 215,
+   "pnl": -1639.0
   }
  ],
  "wallet_history": {
@@ -173,7 +173,7 @@
     -933.0,
     -879.0,
     -1073.0,
-    -1173.0
+    -1021.0
    ],
    "DeepSeek": [
     61.0,
@@ -228,7 +228,7 @@
     -1188.0,
     -1188.0,
     -1444.0,
-    -1544.0
+    -1392.0
    ],
    "GLM": [
     46.0,
@@ -283,7 +283,7 @@
     -1605.0,
     -1551.0,
     -1655.0,
-    -1755.0
+    -1603.0
    ],
    "GPT": [
     61.0,
@@ -338,7 +338,7 @@
     -1175.0,
     -1121.0,
     -1477.0,
-    -1577.0
+    -1425.0
    ],
    "Gemini": [
     61.0,
@@ -393,7 +393,7 @@
     -1343.0,
     -1289.0,
     -1483.0,
-    -1583.0
+    -1431.0
    ],
    "Grok": [
     61.0,
@@ -448,7 +448,7 @@
     -1313.0,
     -1259.0,
     -1615.0,
-    -1715.0
+    -1563.0
    ],
    "Kimi": [
     61.0,
@@ -503,157 +503,11 @@
     -1641.0,
     -1587.0,
     -1691.0,
-    -1791.0
+    -1639.0
    ]
   }
  },
  "upcoming": [
-  {
-   "game_id": "2026-12-26_NOP@BKN",
-   "game_date": "2026-12-26",
-   "status": "live",
-   "commence_time": "2026-12-26T23:00:00Z",
-   "tw": "12/26(六) 16:00",
-   "home": "BKN",
-   "away": "NOP",
-   "home_zh": "籃網",
-   "away_zh": "鵜鶘",
-   "home_name": "Brooklyn Nets",
-   "away_name": "New Orleans Pelicans",
-   "home_en": "Nets",
-   "away_en": "Pelicans",
-   "home_score": 67,
-   "away_score": 68,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-26T22:00:07Z",
-    "ml_home": 1.78,
-    "ml_away": 2.09,
-    "spread_line": -1.5,
-    "spread_home_odds": 1.89,
-    "spread_away_odds": 1.93
-   },
-   "consensus": {
-    "home_win_prob": 0.576,
-    "pred_margin": 3.3,
-    "pred_total": 221.0,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "BKN",
-    "fav_zh": "籃網",
-    "fav_en": "Nets",
-    "fav_prob": 0.576
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "BKN",
-     "pick_zh": "籃網",
-     "pick_en": "Nets",
-     "home_win_prob": 0.58,
-     "pred_margin": 3.0,
-     "pred_total": 225.0,
-     "confidence": "med",
-     "reasoning": "Brooklyn's better recent form, home court, and stronger projected starting five give it a modest edge. New Orleans' healthier availability and Brooklyn's poor 4-11 home record make this a competitive game rather than a strong favorite spot.",
-     "reasoning_zh": "布魯克林近期狀態較佳，加上主場優勢與較強的預計先發陣容，因此略占上風。不過紐奧良的人員健康度較完整，而籃網主場戰績僅4勝11敗，預期仍會是一場差距不大的比賽。",
-     "odds": 1.77,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "BKN",
-     "pick_zh": "籃網",
-     "pick_en": "Nets",
-     "home_win_prob": 0.59,
-     "pred_margin": 3.0,
-     "pred_total": 221.0,
-     "confidence": "low",
-     "reasoning": "Brooklyn has the better recent form, a stronger season point differential (-4.4 vs -6.3) and a clear last-10 efficiency edge, with rest even. However, its 4-11 home record, Traore's absence and Zion Williamson's projected return keep this close, so Brooklyn is only a modest favorite.",
-     "reasoning_zh": "籃網近況較佳，賽季淨勝分（-4.4 對 -6.3）與近10場攻守效率均優於鵜鶘，且雙方休息天數相同。不過籃網主場僅4勝11敗、Traore缺陣，加上Zion Williamson預計回歸先發，比賽應相當接近，因此僅小幅看好籃網。",
-     "odds": 1.77,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "BKN",
-     "pick_zh": "籃網",
-     "pick_en": "Nets",
-     "home_win_prob": 0.56,
-     "pred_margin": 4.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "The Nets have shown better recent form, going 6-4 in their last 10 games, while the Pelicans are struggling through a 6-game losing streak with a dismal 1-9 recent record. Brooklyn's superior offensive efficiency and New Orleans' porous defense give the home team a slight edge despite their own poor home record.",
-     "reasoning_zh": "籃網近期的狀態明顯較佳（近10場6勝4敗），而鵜鶘則深陷6連敗的泥淖（近10場僅1勝9敗）。儘管籃網主場戰績不佳，但他們較好的進攻效率以及鵜鶘破洞百出的防守，讓主隊在這場對決中佔有微幅優勢。",
-     "odds": 1.77,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "BKN",
-     "pick_zh": "籃網",
-     "pick_en": "Nets",
-     "home_win_prob": 0.58,
-     "pred_margin": 4.0,
-     "pred_total": 220.0,
-     "confidence": "low",
-     "reasoning": "Brooklyn's stronger recent form and lineup efficiency edge outweigh New Orleans' slight rest advantage, though NOP's injury advantage and Zion Williamson's presence keep this close. The Nets' home-court edge and better net rating in the last 10 games suggest a narrow home win.",
-     "reasoning_zh": "布魯克林近期狀態較佳且陣容效率略勝一籌，雖然紐奧良在傷兵與休息上稍有優勢，但鵜鶘近況極差且客場戰績不佳。籃網主場作戰與近十場淨效率較高，預期小勝。",
-     "odds": 1.77,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "BKN",
-     "pick_zh": "籃網",
-     "pick_en": "Nets",
-     "home_win_prob": 0.59,
-     "pred_margin": 2.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "Brooklyn's superior lineup strength and recent form offset the injury-minute loss to Traore, while New Orleans enters in a deep slump with poor defensive efficiency.",
-     "reasoning_zh": "籃網的陣容強度與近期狀態彌補了Traore缺陣的損失，而鵜鶘正處於深度低潮且防守效率不佳，使籃網成為小幅看好的一方。",
-     "odds": 1.77,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "BKN",
-     "pick_zh": "籃網",
-     "pick_en": "Nets",
-     "home_win_prob": 0.56,
-     "pred_margin": 3.0,
-     "pred_total": 221.0,
-     "confidence": "med",
-     "reasoning": "Brooklyn’s better recent form and a roughly +5 per-100 efficiency edge outweigh New Orleans’ injury advantage from Traore’s absence. Even rest and Brooklyn’s poor 4-11 home record keep the lean narrow, so this is a small home win rather than a rout.",
-     "reasoning_zh": "籃網近期狀態較佳，效率對位約每百回合淨勝5分，足以壓過鵜鶘因特拉奧雷缺陣取得的傷兵優勢。兩隊休息相同，且籃網主場僅4勝11敗，因此只是小幅看好主隊小勝，而非大勝。",
-     "odds": 1.77,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "BKN",
-     "pick_zh": "籃網",
-     "pick_en": "Nets",
-     "home_win_prob": 0.57,
-     "pred_margin": 4.0,
-     "pred_total": 220.0,
-     "confidence": "med",
-     "reasoning": "BKN's clearly superior recent form (6-4 vs 1-9) and per-100 matchup edge (+5.0) outweigh the injury swing toward NOP (Traore out, Zion returning). However, BKN's poor home record (4-11) and Zion's return keep this close, so a modest home edge around 57% with a narrow 4-point margin is warranted.",
-     "reasoning_zh": "籃網近10場6勝4敗，明顯優於1勝9敗且六連敗的鵜鶘，對位每100回合淨效率也高出約5.0分；雖然籃網少了Traore、鵜鶘迎回Zion，傷病面偏向鵜鶘，但整體數據仍支持主場籃網小勝。考量籃網主場戰績不佳（4勝11敗）且Zion回歸，比分應相當接近，預估籃網約57%勝率、小勝4分。",
-     "odds": 1.77,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
   {
    "game_id": "2026-12-26_TOR@ORL",
    "game_date": "2026-12-26",
@@ -668,8 +522,8 @@
    "away_name": "Toronto Raptors",
    "home_en": "Magic",
    "away_en": "Raptors",
-   "home_score": 24,
-   "away_score": 14,
+   "home_score": 73,
+   "away_score": 70,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-26T23:35:03Z",
@@ -803,7 +657,7 @@
   {
    "game_id": "2026-12-26_DET@CHI",
    "game_date": "2026-12-26",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-27T01:00:00Z",
    "tw": "12/26(六) 18:00",
    "home": "CHI",
@@ -814,8 +668,8 @@
    "away_name": "Detroit Pistons",
    "home_en": "Bulls",
    "away_en": "Pistons",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 50,
+   "away_score": 50,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-27T00:35:03Z",
@@ -934,7 +788,7 @@
   {
    "game_id": "2026-12-26_PHX@DAL",
    "game_date": "2026-12-26",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-27T01:00:00Z",
    "tw": "12/26(六) 18:00",
    "home": "DAL",
@@ -945,8 +799,8 @@
    "away_name": "Phoenix Suns",
    "home_en": "Mavericks",
    "away_en": "Suns",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 41,
+   "away_score": 46,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-27T00:35:03Z",
@@ -1095,15 +949,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-27T00:35:03Z",
+    "fetched_at": "2026-12-27T02:00:06Z",
     "ml_home": 4.1,
     "ml_away": 1.25,
     "spread_line": 9.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.92
+    "spread_home_odds": 1.9,
+    "spread_away_odds": 1.93
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.179,
+    "pred_margin": -10.9,
+    "pred_total": 222.3,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "MEM",
+    "fav_zh": "灰熊",
+    "fav_en": "Grizzlies",
+    "fav_prob": 0.821
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "MEM",
+     "pick_zh": "灰熊",
+     "pick_en": "Grizzlies",
+     "home_win_prob": 0.21,
+     "pred_margin": -10.0,
+     "pred_total": 222.0,
+     "confidence": "high",
+     "reasoning": "Memphis has the clear edge in season performance, road form, recent efficiency and projected lineup quality. Equal rest limits situational variance, while the Clippers' weakened rotation makes it difficult for them to exploit home court.",
+     "reasoning_zh": "曼菲斯在本季戰績、客場表現、近期攻防效率與預計先發強度上都明顯占優。雙方休息天數相同，降低了賽程因素的變數，而快艇輪替陣容受損，也讓主場優勢較難發揮。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "MEM",
+     "pick_zh": "灰熊",
+     "pick_en": "Grizzlies",
+     "home_win_prob": 0.19,
+     "pred_margin": -10.0,
+     "pred_total": 222.0,
+     "confidence": "high",
+     "reasoning": "Memphis has a clear edge in season point differential, recent efficiency and road record, and its usual starting five is projected intact while the Clippers miss Garland. Home court and the Clippers' recent win over the Warriors narrow the gap slightly, but a Memphis win by around 10 is the most likely outcome.",
+     "reasoning_zh": "灰熊在賽季淨勝分、近期攻防效率與客場戰績上都明顯占優，且預計能排出慣用先發五人，而快艇則缺少Garland。主場優勢與快艇近期擊敗勇士的表現略為縮小差距，但灰熊以約10分之差獲勝仍是最可能的結果。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "MEM",
+     "pick_zh": "灰熊",
+     "pick_en": "Grizzlies",
+     "home_win_prob": 0.19,
+     "pred_margin": -12.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "The Grizzlies are one of the best road teams in the league and boast a massive statistical advantage over the struggling Clippers. With Los Angeles missing their primary playmaker in Darius Garland, Memphis should control the pace and secure a comfortable victory.",
+     "reasoning_zh": "灰熊是聯盟中客場戰績最佳的球隊之一，在各項數據上都大幅領先狀態低迷的快艇。加上洛杉磯缺少了主力控衛 Darius Garland，曼菲斯應能掌控比賽節奏並輕鬆拿下勝利。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "MEM",
+     "pick_zh": "灰熊",
+     "pick_en": "Grizzlies",
+     "home_win_prob": 0.12,
+     "pred_margin": -12.0,
+     "pred_total": 220.0,
+     "confidence": "high",
+     "reasoning": "Memphis is significantly better on both ends, has a strong road record, and LAC is severely depleted by injuries. The quantitative modules all favor MEM, with lineup and pace matchup showing a large edge.",
+     "reasoning_zh": "曼菲斯在攻守兩端都明顯優於洛杉磯快艇，客場戰績強勢，且快艇因傷兵問題戰力嚴重受損。各項量化模組均看好曼菲斯，其中陣容與節奏對位顯示出巨大優勢。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "MEM",
+     "pick_zh": "灰熊",
+     "pick_en": "Grizzlies",
+     "home_win_prob": 0.14,
+     "pred_margin": -11.0,
+     "pred_total": 221.0,
+     "confidence": "high",
+     "reasoning": "Memphis holds overwhelming objective edges in net rating, roster health, and lineup strength against a depleted Clippers team that ranks 14th in the West. The Grizzlies' elite road record and intact core contrast sharply with Los Angeles's injury-depleted rotation and 2-8 slide, pointing to a decisive Memphis win.",
+     "reasoning_zh": "灰熊在淨效率、陣容健康與先發戰力上，對上傷兵滿營且西區排名第 14 的快艇擁有壓倒性優勢。曼菲斯頂級的客場戰績與完整核心，與洛杉磯殘缺的輪替和近 10 場 2 勝 8 敗的低迷形成強烈對比，客觀數據明確指向灰熊將取得決定性勝利。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "MEM",
+     "pick_zh": "灰熊",
+     "pick_en": "Grizzlies",
+     "home_win_prob": 0.22,
+     "pred_margin": -10.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "Memphis is the stronger side by record, net rating, and elite road form, and all three quantitative modules agree. Home court and a one-game Clippers win streak are real but small next to a double-digit efficiency gap and a downgraded LAC lineup without Garland. A Memphis win by about 10 points is the objective read.",
+     "reasoning_zh": "灰熊在戰績、淨效率與客場成績都明顯較佳，三項量化模組也一致看好客隊。快艇雖有主場優勢且剛結束一場勝利，但相對約兩位數的效率差距，以及缺少Garland後先發強度下滑，這些優勢並不足夠。客觀預期灰熊約以10分勝出。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "MEM",
+     "pick_zh": "灰熊",
+     "pick_en": "Grizzlies",
+     "home_win_prob": 0.18,
+     "pred_margin": -11.0,
+     "pred_total": 223.0,
+     "confidence": "high",
+     "reasoning": "All quantitative modules favor Memphis: superior net rating (+6.7 vs -7.5), 12-3 road record, a full-strength projected lineup (+0.53) against a depleted Clippers rotation missing Garland, Beal and Jackson, and a -14.6 per-100 matchup edge. With equal rest and Memphis riding a dominant 141-104 win, the Grizzlies should control this comfortably, though LAC's home-only competence and recent upset of Golden State keeps this from being a lock.",
+     "reasoning_zh": "所有量化模組皆偏向灰熊：淨效率值(+6.7 對 -7.5)、客場戰績 12 勝 3 敗、先發陣容完整(+0.53)，而快艇缺少 Garland、Beal 與 Jackson 等主力，預估先發戰力下滑(-0.47)，且對位每 100 回合落後 14.6 分。雙方休息天數相同，灰熊剛以 141 比 104 大勝暴龍，應能輕鬆掌控比賽；但快艇主場尚有競爭力且剛擊敗勇士，故並非穩贏。",
+     "odds": 1.25,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1124,13 +1094,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 7,
-    "fetched_at": "2026-12-27T00:35:03Z",
+    "n_books": 9,
+    "fetched_at": "2026-12-27T02:00:06Z",
     "ml_home": 1.1,
-    "ml_away": 7.75,
+    "ml_away": 7.3,
     "spread_line": -14.5,
-    "spread_home_odds": 1.89,
-    "spread_away_odds": 1.89
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
@@ -1154,9 +1124,11 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 3,
-    "fetched_at": "2026-12-27T00:35:03Z",
-    "spread_line": -13.0,
+    "n_books": 9,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.19,
+    "ml_away": 4.89,
+    "spread_line": -11.5,
     "spread_home_odds": 1.91,
     "spread_away_odds": 1.91
    },
@@ -1181,7 +1153,15 @@
    "away_en": "Hornets",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.23,
+    "ml_away": 4.25,
+    "spread_line": -9.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.93
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1203,7 +1183,15 @@
    "away_en": "Nets",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.21,
+    "ml_away": 4.35,
+    "spread_line": -10.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1225,7 +1213,15 @@
    "away_en": "Bucks",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.32,
+    "ml_away": 3.5,
+    "spread_line": -7.5,
+    "spread_home_odds": 1.9,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1247,7 +1243,15 @@
    "away_en": "Jazz",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 2.16,
+    "ml_away": 1.71,
+    "spread_line": 2.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.87
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1269,7 +1273,15 @@
    "away_en": "Trail Blazers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 6,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.67,
+    "ml_away": 2.26,
+    "spread_line": -3.5,
+    "spread_home_odds": 1.92,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1291,7 +1303,15 @@
    "away_en": "Hawks",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 6,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.42,
+    "ml_away": 3.0,
+    "spread_line": -6.5,
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1313,7 +1333,15 @@
    "away_en": "Pacers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 6,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.26,
+    "ml_away": 4.1,
+    "spread_line": -9.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1335,7 +1363,15 @@
    "away_en": "Timberwolves",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 2.04,
+    "ml_away": 1.8,
+    "spread_line": 2.0,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1379,7 +1415,15 @@
    "away_en": "Grizzlies",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 3,
+    "fetched_at": "2026-12-27T02:00:06Z",
+    "ml_home": 1.73,
+    "ml_away": 2.15,
+    "spread_line": -2.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -1387,6 +1431,152 @@
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-26_NOP@BKN",
+   "game_date": "2026-12-26",
+   "status": "final",
+   "commence_time": "2026-12-26T23:00:00Z",
+   "tw": "12/26(六) 16:00",
+   "home": "BKN",
+   "away": "NOP",
+   "home_zh": "籃網",
+   "away_zh": "鵜鶘",
+   "home_name": "Brooklyn Nets",
+   "away_name": "New Orleans Pelicans",
+   "home_en": "Nets",
+   "away_en": "Pelicans",
+   "home_score": 113,
+   "away_score": 110,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-26T22:00:07Z",
+    "ml_home": 1.78,
+    "ml_away": 2.09,
+    "spread_line": -1.5,
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
+   },
+   "consensus": {
+    "home_win_prob": 0.576,
+    "pred_margin": 3.3,
+    "pred_total": 221.0,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "BKN",
+    "fav_zh": "籃網",
+    "fav_en": "Nets",
+    "fav_prob": 0.576
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "BKN",
+     "pick_zh": "籃網",
+     "pick_en": "Nets",
+     "home_win_prob": 0.58,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Brooklyn's better recent form, home court, and stronger projected starting five give it a modest edge. New Orleans' healthier availability and Brooklyn's poor 4-11 home record make this a competitive game rather than a strong favorite spot.",
+     "reasoning_zh": "布魯克林近期狀態較佳，加上主場優勢與較強的預計先發陣容，因此略占上風。不過紐奧良的人員健康度較完整，而籃網主場戰績僅4勝11敗，預期仍會是一場差距不大的比賽。",
+     "odds": 1.77,
+     "result": "WON",
+     "pnl": 77.0
+    },
+    {
+     "name": "Claude",
+     "pick": "BKN",
+     "pick_zh": "籃網",
+     "pick_en": "Nets",
+     "home_win_prob": 0.59,
+     "pred_margin": 3.0,
+     "pred_total": 221.0,
+     "confidence": "low",
+     "reasoning": "Brooklyn has the better recent form, a stronger season point differential (-4.4 vs -6.3) and a clear last-10 efficiency edge, with rest even. However, its 4-11 home record, Traore's absence and Zion Williamson's projected return keep this close, so Brooklyn is only a modest favorite.",
+     "reasoning_zh": "籃網近況較佳，賽季淨勝分（-4.4 對 -6.3）與近10場攻守效率均優於鵜鶘，且雙方休息天數相同。不過籃網主場僅4勝11敗、Traore缺陣，加上Zion Williamson預計回歸先發，比賽應相當接近，因此僅小幅看好籃網。",
+     "odds": 1.77,
+     "result": "WON",
+     "pnl": 77.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "BKN",
+     "pick_zh": "籃網",
+     "pick_en": "Nets",
+     "home_win_prob": 0.56,
+     "pred_margin": 4.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "The Nets have shown better recent form, going 6-4 in their last 10 games, while the Pelicans are struggling through a 6-game losing streak with a dismal 1-9 recent record. Brooklyn's superior offensive efficiency and New Orleans' porous defense give the home team a slight edge despite their own poor home record.",
+     "reasoning_zh": "籃網近期的狀態明顯較佳（近10場6勝4敗），而鵜鶘則深陷6連敗的泥淖（近10場僅1勝9敗）。儘管籃網主場戰績不佳，但他們較好的進攻效率以及鵜鶘破洞百出的防守，讓主隊在這場對決中佔有微幅優勢。",
+     "odds": 1.77,
+     "result": "WON",
+     "pnl": 77.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "BKN",
+     "pick_zh": "籃網",
+     "pick_en": "Nets",
+     "home_win_prob": 0.58,
+     "pred_margin": 4.0,
+     "pred_total": 220.0,
+     "confidence": "low",
+     "reasoning": "Brooklyn's stronger recent form and lineup efficiency edge outweigh New Orleans' slight rest advantage, though NOP's injury advantage and Zion Williamson's presence keep this close. The Nets' home-court edge and better net rating in the last 10 games suggest a narrow home win.",
+     "reasoning_zh": "布魯克林近期狀態較佳且陣容效率略勝一籌，雖然紐奧良在傷兵與休息上稍有優勢，但鵜鶘近況極差且客場戰績不佳。籃網主場作戰與近十場淨效率較高，預期小勝。",
+     "odds": 1.77,
+     "result": "WON",
+     "pnl": 77.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "BKN",
+     "pick_zh": "籃網",
+     "pick_en": "Nets",
+     "home_win_prob": 0.59,
+     "pred_margin": 2.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "Brooklyn's superior lineup strength and recent form offset the injury-minute loss to Traore, while New Orleans enters in a deep slump with poor defensive efficiency.",
+     "reasoning_zh": "籃網的陣容強度與近期狀態彌補了Traore缺陣的損失，而鵜鶘正處於深度低潮且防守效率不佳，使籃網成為小幅看好的一方。",
+     "odds": 1.77,
+     "result": "WON",
+     "pnl": 77.0
+    },
+    {
+     "name": "Grok",
+     "pick": "BKN",
+     "pick_zh": "籃網",
+     "pick_en": "Nets",
+     "home_win_prob": 0.56,
+     "pred_margin": 3.0,
+     "pred_total": 221.0,
+     "confidence": "med",
+     "reasoning": "Brooklyn’s better recent form and a roughly +5 per-100 efficiency edge outweigh New Orleans’ injury advantage from Traore’s absence. Even rest and Brooklyn’s poor 4-11 home record keep the lean narrow, so this is a small home win rather than a rout.",
+     "reasoning_zh": "籃網近期狀態較佳，效率對位約每百回合淨勝5分，足以壓過鵜鶘因特拉奧雷缺陣取得的傷兵優勢。兩隊休息相同，且籃網主場僅4勝11敗，因此只是小幅看好主隊小勝，而非大勝。",
+     "odds": 1.77,
+     "result": "WON",
+     "pnl": 77.0
+    },
+    {
+     "name": "GLM",
+     "pick": "BKN",
+     "pick_zh": "籃網",
+     "pick_en": "Nets",
+     "home_win_prob": 0.57,
+     "pred_margin": 4.0,
+     "pred_total": 220.0,
+     "confidence": "med",
+     "reasoning": "BKN's clearly superior recent form (6-4 vs 1-9) and per-100 matchup edge (+5.0) outweigh the injury swing toward NOP (Traore out, Zion returning). However, BKN's poor home record (4-11) and Zion's return keep this close, so a modest home edge around 57% with a narrow 4-point margin is warranted.",
+     "reasoning_zh": "籃網近10場6勝4敗，明顯優於1勝9敗且六連敗的鵜鶘，對位每100回合淨效率也高出約5.0分；雖然籃網少了Traore、鵜鶘迎回Zion，傷病面偏向鵜鶘，但整體數據仍支持主場籃網小勝。考量籃網主場戰績不佳（4勝11敗）且Zion回歸，比分應相當接近，預估籃網約57%勝率、小勝4分。",
+     "odds": 1.77,
+     "result": "WON",
+     "pnl": 77.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-26_IND@UTA",
    "game_date": "2026-12-26",
@@ -1436,8 +1626,8 @@
      "reasoning": "Indiana's 7-3 last-10 record, positive season point differential, and substantial recent efficiency advantage outweigh Utah's home court. Haliburton's absence limits confidence, but Utah's defensive weakness and multiple rotation absences still favor the Pacers.",
      "reasoning_zh": "印第安納近10場7勝3敗、球季得失分差為正，且近期攻防效率明顯優於猶他，足以抵銷爵士的主場優勢。哈利伯頓缺陣降低了預測信心，但爵士防守不佳且多名輪替球員缺席，整體仍較有利於溜馬。",
      "odds": 1.75,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 75.0
     },
     {
      "name": "Claude",
@@ -1451,8 +1641,8 @@
      "reasoning": "Indiana has the better season point differential and clearly superior last-10 efficiency on both ends, while Utah is 3-12 at home and missing three rotation players. Haliburton's absence, home court and Utah's rout of the Knicks with Markkanen available keep this a fairly close game, so Indiana is a moderate rather than strong pick.",
      "reasoning_zh": "溜馬本季淨勝分較佳，近10場攻守效率也明顯優於爵士，而爵士主場僅3勝12敗，且有三名輪替球員缺陣。不過Haliburton缺賽、爵士擁有主場優勢，加上Markkanen可出賽且球隊剛大勝尼克，比賽應相當接近，因此僅中度看好溜馬。",
      "odds": 1.75,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 75.0
     },
     {
      "name": "Gemini",
@@ -1466,8 +1656,8 @@
      "reasoning": "Despite missing Tyrese Haliburton, the Pacers have found their rhythm, winning 7 of their last 10 games and boasting a strong 118.1 offensive rating in that span. The Jazz are struggling significantly at home (3-12) and their porous defense will have a hard time containing Indiana's balanced attack, especially with multiple key rotation players out for Utah.",
      "reasoning_zh": "儘管缺少了 Tyrese Haliburton，溜馬近期仍找回了節奏，在過去10場比賽中拿下7勝，且進攻效率值高達 118.1。爵士本季在主場表現掙扎（僅3勝12敗），加上多名主力輪替球員缺陣，他們破綻百出的防守將難以抵擋溜馬均衡的攻勢。",
      "odds": 1.75,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 75.0
     },
     {
      "name": "DeepSeek",
@@ -1481,8 +1671,8 @@
      "reasoning": "Indiana has been much better recently and the lineup/pace matchup strongly favors them, while Utah's poor home record and larger injury losses offset their rest advantage. The Pacers' defensive improvement and Utah's inability to defend at home make Indiana the likely winner.",
      "reasoning_zh": "印第安納近期狀態明顯較佳，且陣容與節奏對位大幅有利，猶他主場戰績不佳且傷兵損失較大，抵銷了休息優勢。溜馬防守進步加上爵士主場防守不力，使印第安納成為較可能的勝方。",
      "odds": 1.75,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 75.0
     },
     {
      "name": "Kimi",
@@ -1496,8 +1686,8 @@
      "reasoning": "Indiana's significantly superior offensive and defensive efficiency over the last 10 games gives them a clear edge against a struggling Utah squad, and although both teams are missing key rotation pieces, the availability-weighted player data and injury totals still tilt toward the Pacers.",
      "reasoning_zh": "印第安納在過去10場比賽的進攻與防守效率明顯優於猶他，儘管雙方都有主力缺陣，但依可用陣容加權的球員數據與傷病總量仍傾向溜馬。",
      "odds": 1.75,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 75.0
     },
     {
      "name": "Grok",
@@ -1511,8 +1701,8 @@
      "reasoning": "All three quantitative modules favor Indiana, led by a large last-10 efficiency gap, and Utah’s 3-12 home record blunts the usual home edge. Both clubs are shorthanded and Utah just routed the Knicks, so the margin stays modest rather than a blowout.",
      "reasoning_zh": "三項量化模組都偏向溜馬，近十場效率差距尤其明顯，爵士主場僅3勝12敗也削弱主場優勢。雙方都有重要傷兵，且爵士剛大勝尼克，因此預估溜馬小勝而非大勝。",
      "odds": 1.75,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 75.0
     },
     {
      "name": "GLM",
@@ -1526,8 +1716,8 @@
      "reasoning": "All three quantitative modules favor Indiana, driven by a ~12.7 per-100 possession net rating gap over the last 10 and Utah's dismal 3-12 home record, while Indiana just blew out Phoenix by 29 even shorthanded. However, Haliburton's absence removes Indiana's best player, and Utah enters off an emotional road rout of the Knicks with Markkanen available, so the edge is moderate rather than lopsided.",
      "reasoning_zh": "三個量化模組均傾向溜馬：近10場淨效率差距約每100回合12.7分，爵士主場戰績僅3勝12敗，且溜馬在傷兵情況下仍大勝太陽29分。不過哈里伯頓缺陣讓溜馬失去最佳球員，而爵士剛在麥迪遜廣場花園大勝尼克、馬卡南健康出賽，因此溜馬優勢屬中等而非壓倒性。",
      "odds": 1.75,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 75.0
     }
    ],
    "recs": [
@@ -1541,11 +1731,11 @@
      "edge": null,
      "confidence": "med",
      "why": "共識分差 -5.6 vs 盤口 +2（差 3.6 分）",
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 91.0
     }
    ],
-   "hits": null
+   "hits": "7/7"
   },
   {
    "game_id": "2026-12-26_CHA@ATL",
