@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:00:06-07:00",
+ "generated_at": "2026-12-28T08:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -532,7 +532,15 @@
    "away_en": "Pelicans",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-28T15:00:06Z",
+    "ml_home": 1.54,
+    "ml_away": 2.5,
+    "spread_line": -4.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -554,7 +562,15 @@
    "away_en": "Cavaliers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-28T15:00:06Z",
+    "ml_home": 1.25,
+    "ml_away": 4.19,
+    "spread_line": -10.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.88
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -576,7 +592,15 @@
    "away_en": "Warriors",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-28T15:00:06Z",
+    "ml_home": 1.27,
+    "ml_away": 3.9,
+    "spread_line": -9.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -598,7 +622,15 @@
    "away_en": "Timberwolves",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 7,
+    "fetched_at": "2026-12-28T15:00:06Z",
+    "ml_home": 1.46,
+    "ml_away": 2.76,
+    "spread_line": -5.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.91
+   },
    "consensus": null,
    "models": [],
    "recs": [],
