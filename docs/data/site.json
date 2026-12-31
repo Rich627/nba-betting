@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:00:47-07:00",
+ "generated_at": "2026-12-31T15:02:32-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -13,7 +13,7 @@
  ],
  "stake": 100,
  "summary": {
-  "n_predicted_games": 384,
+  "n_predicted_games": 386,
   "n_recs": 75,
   "recs_won": 36,
   "recs_graded": 75,
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 372,
-   "wins": 250,
-   "pnl": -720.0
+   "bets": 373,
+   "wins": 251,
+   "pnl": -692.0
   },
   {
    "model": "GPT",
-   "bets": 377,
-   "wins": 252,
-   "pnl": -754.0
+   "bets": 378,
+   "wins": 253,
+   "pnl": -726.0
   },
   {
    "model": "DeepSeek",
-   "bets": 366,
-   "wins": 243,
-   "pnl": -801.0
+   "bets": 367,
+   "wins": 244,
+   "pnl": -773.0
   },
   {
    "model": "Gemini",
-   "bets": 376,
-   "wins": 249,
-   "pnl": -1146.0
+   "bets": 377,
+   "wins": 250,
+   "pnl": -1118.0
   },
   {
    "model": "GLM",
-   "bets": 376,
-   "wins": 245,
-   "pnl": -1539.0
+   "bets": 377,
+   "wins": 246,
+   "pnl": -1511.0
   },
   {
    "model": "Grok",
-   "bets": 376,
-   "wins": 243,
-   "pnl": -1567.0
+   "bets": 377,
+   "wins": 244,
+   "pnl": -1539.0
   },
   {
    "model": "Kimi",
-   "bets": 376,
-   "wins": 238,
-   "pnl": -1884.0
+   "bets": 377,
+   "wins": 239,
+   "pnl": -1856.0
   }
  ],
  "wallet_history": {
@@ -181,7 +181,7 @@
     -1078.0,
     -1068.0,
     -797.0,
-    -720.0
+    -692.0
    ],
    "DeepSeek": [
     61.0,
@@ -240,7 +240,7 @@
     -1203.0,
     -1349.0,
     -878.0,
-    -801.0
+    -773.0
    ],
    "GLM": [
     46.0,
@@ -299,7 +299,7 @@
     -1795.0,
     -1941.0,
     -1616.0,
-    -1539.0
+    -1511.0
    ],
    "GPT": [
     61.0,
@@ -358,7 +358,7 @@
     -1112.0,
     -1102.0,
     -831.0,
-    -754.0
+    -726.0
    ],
    "Gemini": [
     61.0,
@@ -417,7 +417,7 @@
     -1299.0,
     -1289.0,
     -1223.0,
-    -1146.0
+    -1118.0
    ],
    "Grok": [
     61.0,
@@ -476,7 +476,7 @@
     -1574.0,
     -1564.0,
     -1644.0,
-    -1567.0
+    -1539.0
    ],
    "Kimi": [
     61.0,
@@ -535,161 +535,15 @@
     -1806.0,
     -1952.0,
     -1827.0,
-    -1884.0
+    -1856.0
    ]
   }
  },
  "upcoming": [
   {
-   "game_id": "2026-12-31_SAS@CHA",
-   "game_date": "2026-12-31",
-   "status": "live",
-   "commence_time": "2026-12-31T18:00:00Z",
-   "tw": "12/31(四) 11:00",
-   "home": "CHA",
-   "away": "SAS",
-   "home_zh": "黃蜂",
-   "away_zh": "馬刺",
-   "home_name": "Charlotte Hornets",
-   "away_name": "San Antonio Spurs",
-   "home_en": "Hornets",
-   "away_en": "Spurs",
-   "home_score": 73,
-   "away_score": 86,
-   "odds": {
-    "n_books": 9,
-    "fetched_at": "2026-12-31T18:00:07Z",
-    "ml_home": 3.9,
-    "ml_away": 1.28,
-    "spread_line": 8.5,
-    "spread_home_odds": 1.95,
-    "spread_away_odds": 1.87
-   },
-   "consensus": {
-    "home_win_prob": 0.266,
-    "pred_margin": -8.0,
-    "pred_total": 216.3,
-    "agreement": 1.0,
-    "n_models": 7,
-    "fav": "SAS",
-    "fav_zh": "馬刺",
-    "fav_en": "Spurs",
-    "fav_prob": 0.734
-   },
-   "models": [
-    {
-     "name": "GPT",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.24,
-     "pred_margin": -9.0,
-     "pred_total": 217.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's elite point differential, road performance, defensive matchup, and stronger available lineup outweigh Charlotte's recent five-game winning streak. The Hornets' strong recent form and the Spurs' missing rotation players give Charlotte upset potential, but SAS remains the objectively likelier winner.",
-     "reasoning_zh": "聖安東尼奧在得失分差、客場表現、防守對位與可用陣容強度上都占優，足以壓過夏洛特近期的五連勝氣勢。黃蜂近況出色，加上馬刺缺少 De'Aaron Fox 與 Keldon Johnson，仍具爆冷機會，但客隊仍是較可能獲勝的一方。",
-     "odds": 1.28,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Claude",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.26,
-     "pred_margin": -7.0,
-     "pred_total": 215.0,
-     "confidence": "med",
-     "reasoning": "San Antonio has the better season-long profile, an outstanding road record and a last-10 matchup edge of about 3 points per 100 possessions, with Wembanyama anchoring an elite defense. Charlotte's 9-1 surge, home court and Fox's absence should keep it closer than the season differentials imply, so the Spurs are favored to win but the Hornets have a reasonable chance to stay within 9.",
-     "reasoning_zh": "馬刺整季表現明顯較佳，客場戰績出色，近10場對位數據每百回合約有3分優勢，且有Wembanyama坐鎮頂級防線。不過黃蜂近10場9勝1敗、擁有主場優勢，加上Fox缺陣，比分差距應會小於整季得失分差所顯示的幅度，因此看好馬刺勝出，但黃蜂有不錯的機會將分差控制在9分以內。",
-     "odds": 1.28,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Gemini",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.24,
-     "pred_margin": -10.0,
-     "pred_total": 218.0,
-     "confidence": "high",
-     "reasoning": "Despite Charlotte's impressive 9-1 run in their last 10 games, they face a buzzsaw in San Antonio, who boasts a 16-2 road record and a league-best +10.7 point differential. The Spurs' elite defense, anchored by Victor Wembanyama, should be able to stifle the Hornets, especially with Coby White sidelined for Charlotte. San Antonio's depth and top-tier talent will likely overpower the Hornets to secure a comfortable road victory.",
-     "reasoning_zh": "儘管黃蜂在過去10場比賽中打出9勝1負的佳績，但他們將面對的是客場戰績高達16勝2負、場均淨勝分聯盟第一（+10.7）的馬刺。在文班亞馬（Victor Wembanyama）坐鎮下，馬刺的頂級防守預計能有效壓制缺少主力後衛懷特（Coby White）的黃蜂。憑藉更深厚的陣容與天賦優勢，馬刺有望在客場輕鬆取勝並延續連勝。",
-     "odds": 1.28,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "DeepSeek",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.24,
-     "pred_margin": -9.0,
-     "pred_total": 217.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's superior record, point differential, and lineup strength outweigh Charlotte's recent hot streak. The Spurs are 16-2 on the road and have a stronger net rating, while the Hornets are missing key players like Coby White. Expect a competitive game but SAS should pull away.",
-     "reasoning_zh": "聖安東尼奧馬刺隊的戰績、得失分差和陣容強度都優於夏洛特黃蜂隊，即使黃蜂近期五連勝，但主場僅9勝9敗，且缺少Coby White等主力。馬刺客場16勝2敗，整體實力較強，預期能贏下比賽。",
-     "odds": 1.28,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Kimi",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.37,
-     "pred_margin": -3.0,
-     "pred_total": 217.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's elite road defense and stronger starting five project a tight win, but Charlotte's identical injury load, equal rest, and red-hot 9-1 run featuring a 116.7 offensive rating compress the margin to a single-digit contest.",
-     "reasoning_zh": "聖安東尼奧的頂級客場防守與更強的先發陣容預示著一場險勝，但夏洛特對等的傷病負擔、相同休息天數，以及附帶116.7進攻效率的9勝1負火燙氣勢，將勝負差距壓縮在個位數。",
-     "odds": 1.28,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "Grok",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.27,
-     "pred_margin": -9.0,
-     "pred_total": 217.0,
-     "confidence": "med",
-     "reasoning": "San Antonio’s elite net rating, 16-2 road record, and stronger available lineup outweigh Charlotte’s home court and five-game win streak. Absences are similar in minutes and rest is even, so the Spurs remain clear favorites by about nine points.",
-     "reasoning_zh": "馬刺淨效率、客場16勝2敗與較強的可用先發，仍優於黃蜂的主場與五連勝。雙方缺陣分鐘數接近且都休息兩天，預期馬刺以約九分之差取勝。",
-     "odds": 1.28,
-     "result": null,
-     "pnl": null
-    },
-    {
-     "name": "GLM",
-     "pick": "SAS",
-     "pick_zh": "馬刺",
-     "pick_en": "Spurs",
-     "home_win_prob": 0.24,
-     "pred_margin": -9.0,
-     "pred_total": 213.0,
-     "confidence": "med",
-     "reasoning": "San Antonio's massive season-long quality gap (29-6, +10.7 net, 16-2 road) and Wembanyama-led elite defense outweigh Charlotte's 5-game home surge; injuries are roughly even in minutes, but SAS's projected lineup retains full strength while CHA downgrades without Coby White. Expect the Spurs to win by around 9 in a moderate-paced game.",
-     "reasoning_zh": "馬刺本季戰績 29 勝 6 敗、淨勝分 +10.7、客場 16 勝 2 敗，整體實力明顯優於黃蜂，加上溫班亞瑪（Wembanyama）攻守兩端的宰制力與近 10 場頂級防守（DRTG 102.3），足以壓過黃蜂的主場 5 連勝氣勢；兩隊傷停分鐘數相當，但馬刺預計先發戰力不減，黃蜂則少了 Coby White。預期馬刺以約 9 分之差、中低節奏的比賽中取勝。",
-     "odds": 1.28,
-     "result": null,
-     "pnl": null
-    }
-   ],
-   "recs": [],
-   "hits": null
-  },
-  {
    "game_id": "2026-12-31_MIL@ATL",
    "game_date": "2026-12-31",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-31T20:00:00Z",
    "tw": "12/31(四) 13:00",
    "home": "ATL",
@@ -700,8 +554,8 @@
    "away_name": "Milwaukee Bucks",
    "home_en": "Hawks",
    "away_en": "Bucks",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 106,
+   "away_score": 92,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-31T20:00:07Z",
@@ -835,7 +689,7 @@
   {
    "game_id": "2026-12-31_LAC@CLE",
    "game_date": "2026-12-31",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-31T20:00:00Z",
    "tw": "12/31(四) 13:00",
    "home": "CLE",
@@ -846,8 +700,8 @@
    "away_name": "Los Angeles Clippers",
    "home_en": "Cavaliers",
    "away_en": "Clippers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 112,
+   "away_score": 91,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-31T20:00:07Z",
@@ -981,7 +835,7 @@
   {
    "game_id": "2026-12-31_ORL@IND",
    "game_date": "2026-12-31",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-31T20:00:00Z",
    "tw": "12/31(四) 13:00",
    "home": "IND",
@@ -992,8 +846,8 @@
    "away_name": "Orlando Magic",
    "home_en": "Pacers",
    "away_en": "Magic",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 78,
+   "away_score": 98,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-31T20:00:07Z",
@@ -1127,7 +981,7 @@
   {
    "game_id": "2026-12-31_DEN@MIN",
    "game_date": "2026-12-31",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2026-12-31T21:00:00Z",
    "tw": "12/31(四) 14:00",
    "home": "MIN",
@@ -1138,8 +992,8 @@
    "away_name": "Denver Nuggets",
    "home_en": "Timberwolves",
    "away_en": "Nuggets",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 39,
+   "away_score": 43,
    "odds": {
     "n_books": 9,
     "fetched_at": "2026-12-31T20:00:07Z",
@@ -1288,12 +1142,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-31T20:00:07Z",
-    "ml_home": 2.66,
+    "fetched_at": "2026-12-31T22:00:07Z",
+    "ml_home": 2.67,
     "ml_away": 1.51,
     "spread_line": 5.0,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.88
    },
    "consensus": {
     "home_win_prob": 0.319,
@@ -1434,15 +1288,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-31T20:00:07Z",
-    "ml_home": 5.24,
+    "fetched_at": "2026-12-31T22:00:07Z",
+    "ml_home": 5.21,
     "ml_away": 1.18,
     "spread_line": 10.5,
     "spread_home_odds": 1.93,
     "spread_away_odds": 1.87
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.143,
+    "pred_margin": -13.1,
+    "pred_total": 225.1,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "LAL",
+    "fav_zh": "湖人",
+    "fav_en": "Lakers",
+    "fav_prob": 0.857
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.14,
+     "pred_margin": -12.0,
+     "pred_total": 226.0,
+     "confidence": "high",
+     "reasoning": "LAL owns clear advantages in form, lineup quality, availability, and rest. NOP's depleted roster and weak recent efficiency make it unlikely to keep pace with Luka Doncic and the Lakers' offense.",
+     "reasoning_zh": "湖人在近況、陣容品質、球員可用性與休息條件上都明顯占優。鵜鶘陣容不整且近期攻守效率偏弱，較難跟上 Luka Dončić 與湖人的進攻火力。",
+     "odds": 1.18,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.15,
+     "pred_margin": -11.0,
+     "pred_total": 225.0,
+     "confidence": "high",
+     "reasoning": "The Lakers have the better offense, a rest advantage and a strong road record against a Pelicans team on a nine-game losing streak, playing a back-to-back without Zion Williamson. Home court and LAL's ordinary recent defense keep an upset possible, and the projected margin of about 11 is close to the market spread, so the edge is on the winner rather than the handicap.",
+     "reasoning_zh": "湖人進攻火力較佳、休息較充足，客場戰績也很出色，而鵜鶘正陷入九連敗，又是背靠背出賽且缺少Zion Williamson。不過鵜鶘有主場優勢，加上湖人近期防守表現普通，仍有爆冷的可能；預測分差約11分，與市場讓分相近，因此優勢主要在勝負而非讓分盤。",
+     "odds": 1.18,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.15,
+     "pred_margin": -18.0,
+     "pred_total": 226.0,
+     "confidence": "high",
+     "reasoning": "The Lakers are vastly superior in form and talent, led by Luka Dončić, while the Pelicans are reeling on a nine-game losing streak. New Orleans is also heavily disadvantaged by playing on a back-to-back without their star Zion Williamson, making a Lakers blowout highly likely.",
+     "reasoning_zh": "湖人在近況與陣容天賦上佔有絕對優勢，由 Luka Dončić 領軍，而鵜鶘正處於慘淡的九連敗。紐奧良不僅面臨背靠背出賽的體能劣勢，還缺少了主力球星 Zion Williamson，這讓湖人極有機會輕鬆大勝。",
+     "odds": 1.18,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.14,
+     "pred_margin": -12.0,
+     "pred_total": 226.0,
+     "confidence": "high",
+     "reasoning": "The Lakers are fresher, much stronger on the road, and face a Pelicans team on a nine-game losing streak that is missing Zion Williamson. All quantitative modules point toward a comfortable Lakers win. I project a double-digit margin.",
+     "reasoning_zh": "湖人客場戰力明顯較佳且休息較充足，鵜鶘處於九連敗、背靠背且缺少 Zion Williamson。各項數據均指向湖人輕鬆獲勝，因此預測湖人以雙位數分差取勝。",
+     "odds": 1.18,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.14,
+     "pred_margin": -12.0,
+     "pred_total": 224.0,
+     "confidence": "high",
+     "reasoning": "The Lakers are heavily favored because the Pelicans are on a back-to-back without Zion Williamson and mired in a nine-game losing streak, while Los Angeles is well-rested, boasts a dominant road record, and holds a massive starting lineup advantage.",
+     "reasoning_zh": "湖人隊佔據絕對優勢，因為鵜鶘隊在背靠背賽程中缺少錫安·威廉森，且正處於九連敗的低潮；而湖人隊休息充足，客場戰績強勢，先發陣容強度也遠勝對手。",
+     "odds": 1.18,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.18,
+     "pred_margin": -12.0,
+     "pred_total": 226.0,
+     "confidence": "high",
+     "reasoning": "The Lakers are the clearly better side on form, road results, rest, and matchup efficiency, while New Orleans is on a nine-game skid and a back-to-back without Zion and with several other regulars questionable. A double-digit Lakers win is the objective read, with some variance left because a few Pelicans are only questionable and NBA games are noisy.",
+     "reasoning_zh": "湖人在戰績、客場成績、休息與對位效率上都明顯占優；鵜鶘九連敗且背靠背，錫安確定缺陣，另有多名主力出賽成疑。客觀上應看好湖人雙位數取勝，但仍須保留部分不確定性，因為部分鵜鶘球員僅為出賽成疑，且單場比賽本身有波動。",
+     "odds": 1.18,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "LAL",
+     "pick_zh": "湖人",
+     "pick_en": "Lakers",
+     "home_win_prob": 0.1,
+     "pred_margin": -15.0,
+     "pred_total": 223.0,
+     "confidence": "high",
+     "reasoning": "All three quantitative modules strongly favor the Lakers: NOP is shorthanded without Zion on a back-to-back, carries a 9-game losing streak, and projects a -10.5 net rating disadvantage against an elite LAL road team led by Doncic. With LAL also enjoying a rest edge and superior recent form, this is a clear away win with a comfortable margin.",
+     "reasoning_zh": "三項量化指標皆強烈傾向湖人：鵜鶘背靠背出賽且少了 Zion，正處於 9 連敗，對戰淨效率值落後 10.5；而湖人客場戰績 13 勝 3 敗，Doncic 剛砍下 40 分並多休一天。整體數據顯示湖人應能輕鬆取勝。",
+     "odds": 1.18,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1464,15 +1434,131 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-31T20:00:07Z",
+    "fetched_at": "2026-12-31T22:00:07Z",
     "ml_home": 1.77,
     "ml_away": 2.1,
     "spread_line": -2.0,
-    "spread_home_odds": 1.91,
+    "spread_home_odds": 1.9,
     "spread_away_odds": 1.91
    },
-   "consensus": null,
-   "models": [],
+   "consensus": {
+    "home_win_prob": 0.586,
+    "pred_margin": 3.7,
+    "pred_total": 225.1,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "OKC",
+    "fav_zh": "雷霆",
+    "fav_en": "Thunder",
+    "fav_prob": 0.586
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.58,
+     "pred_margin": 4.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "OKC's recent two-way performance, home record, and lineup matchup narrowly outweigh its severe injury burden. Miami's healthier Giannis-Adebayo core keeps the game competitive, so the Thunder are only a modest favorite.",
+     "reasoning_zh": "雷霆近期攻守表現、主場戰績與陣容對位優勢，略微蓋過嚴重傷兵帶來的影響。熱火較健康的 Giannis Antetokounmpo 與 Bam Adebayo 核心足以讓比賽保持接近，因此雷霆僅是小幅占優。",
+     "odds": 1.77,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Claude",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.62,
+     "pred_margin": 4.0,
+     "pred_total": 228.0,
+     "confidence": "med",
+     "reasoning": "OKC has the better point differential, much stronger recent two-way efficiency, home court and a hot streak, while Miami has lost four straight and is below .500 on the road. OKC's heavy injury list and the Giannis-Adebayo frontcourt keep this close, but the projected OKC starters match its usual recent five, so much of the absence impact may already be reflected in its recent form.",
+     "reasoning_zh": "雷霆的得失分差較佳，近10場攻守效率明顯領先，又有主場優勢與連勝氣勢，而熱火目前四連敗，客場勝率也不到五成。雷霆傷兵眾多，加上熱火有字母哥與Adebayo的禁區組合，比賽應會接近，但雷霆預計先發與近期常用五人相同，缺陣影響可能大多已反映在近期表現中。",
+     "odds": 1.77,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Gemini",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.54,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "Although Oklahoma City is heavily depleted by long-term injuries to key players like Chet Holmgren and Jalen Williams, they have maintained excellent form, winning 8 of their last 10 games behind Shai Gilgeous-Alexander's stellar play. Miami boasts a dominant frontcourt with Giannis and Bam, but their current four-game losing streak and leaky defense make them hard to trust on the road.",
+     "reasoning_zh": "儘管奧克拉荷馬雷霆因霍姆格倫（Chet Holmgren）和威廉斯（Jalen Williams）等核心球員長期缺陣而戰力受損，但他們在亞歷山大（SGA）的帶領下依然保持極佳狀態，近10戰拿下8勝。邁阿密熱火雖然擁有字母哥與阿德巴約的頂級前場組合，但近期苦吞四連敗且防守端漏洞百出，客場作戰難以高估。",
+     "odds": 1.77,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.62,
+     "pred_margin": 4.0,
+     "pred_total": 222.0,
+     "confidence": "med",
+     "reasoning": "OKC's strong recent form, home court, and significant lineup/pace matchup edge outweigh Miami's injury advantage. The Thunder's +11.1 net rating differential and 4-game win streak suggest they can cover the -2 spread, though Miami's rest and OKC's missing players keep confidence at medium.",
+     "reasoning_zh": "雷霆近期狀態強勢、主場優勢及陣容節奏對位上的明顯優勢，蓋過了熱火的傷病利多。雷霆+11.1的淨效率差與四連勝顯示他們能贏過讓分，但熱火休息充足且雷霆缺兵少將，因此信心僅為中等。",
+     "odds": 1.77,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Kimi",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.6,
+     "pred_margin": 4.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Although Oklahoma City is missing significantly more minutes to injury, its last-10 efficiency data already accounts for those absences and shows a net rating 11.1 points per 100 possessions better than Miami's. Miami's four-game losing streak and subpar road record further tilt the objective data toward a Thunder home win.",
+     "reasoning_zh": "儘管雷霆傷兵滿營且缺陣分鐘數遠高於熱火，但近10場效率數據已反映這些傷缺，其淨效率值仍比熱火高出每100回合11.1分。加上熱火正處四連敗且客場戰績平平，客觀數據偏向雷霆在主場勝出。",
+     "odds": 1.77,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "Grok",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.57,
+     "pred_margin": 4.0,
+     "pred_total": 224.0,
+     "confidence": "med",
+     "reasoning": "Oklahoma City's recent efficiency and four-game win streak already include life without Holmgren, Jalen Williams and the other long-term outs, and that profile still crushes Miami's poor defense. Miami's negative differential, 7-8 road record and four-game skid limit how far the 107 missing minutes can swing this game, though Giannis and Adebayo against a thin frontcourt keep it close.",
+     "reasoning_zh": "雷霆近況效率與四連勝，已反映霍姆格倫、傑倫·威廉斯等長期缺陣後的陣容，這套數據仍明顯壓過熱火疲軟的防守。熱火淨勝分為負、客場7勝8敗且連敗4場，因此約107分鐘的傷兵優勢難以完全翻盤；不過字母哥與阿德巴約面對薄弱前場，比賽仍會很接近。",
+     "odds": 1.77,
+     "result": null,
+     "pnl": null
+    },
+    {
+     "name": "GLM",
+     "pick": "OKC",
+     "pick_zh": "雷霆",
+     "pick_en": "Thunder",
+     "home_win_prob": 0.57,
+     "pred_margin": 3.0,
+     "pred_total": 225.0,
+     "confidence": "med",
+     "reasoning": "OKC's 8-2 recent form with a four-game win streak appears to already reflect most of its long-term injuries, and Shai's dominance against a slumping Miami defense (116.6 DRTG last 10, four straight losses) tilts the home matchup toward the Thunder. However, the sheer volume of OKC absences (-107 mpg) and Miami's Giannis-Bam frontcourt advantage keep it close, so a narrow OKC win is the call.",
+     "reasoning_zh": "雷霆近10場8勝2敗、4連勝，且多數傷兵（Mitchell前十字韌帶撕裂、Wallace肩部手術）屬長期缺陣，近期數據已大致反映缺陣影響，加上Shai上一場砍下40分、熱火近況低迷（4連敗、近10場防守效率116.6），主場出擊的雷霆略佔上風。但雷霆傷兵規模龐大（每場約損失107分鐘），且熱火擁有Giannis與Bam的內線優勢，比賽將十分膠著，預期雷霆小勝。",
+     "odds": 1.77,
+     "result": null,
+     "pnl": null
+    }
+   ],
    "recs": [],
    "hits": null
   },
@@ -1494,12 +1580,12 @@
    "away_score": null,
    "odds": {
     "n_books": 9,
-    "fetched_at": "2026-12-31T20:00:07Z",
-    "ml_home": 2.16,
-    "ml_away": 1.74,
-    "spread_line": 2.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "fetched_at": "2026-12-31T22:00:07Z",
+    "ml_home": 1.77,
+    "ml_away": 2.1,
+    "spread_line": -1.5,
+    "spread_home_odds": 1.89,
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -1640,6 +1726,152 @@
   }
  ],
  "results": [
+  {
+   "game_id": "2026-12-31_SAS@CHA",
+   "game_date": "2026-12-31",
+   "status": "final",
+   "commence_time": "2026-12-31T18:00:00Z",
+   "tw": "12/31(四) 11:00",
+   "home": "CHA",
+   "away": "SAS",
+   "home_zh": "黃蜂",
+   "away_zh": "馬刺",
+   "home_name": "Charlotte Hornets",
+   "away_name": "San Antonio Spurs",
+   "home_en": "Hornets",
+   "away_en": "Spurs",
+   "home_score": 93,
+   "away_score": 115,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2026-12-31T18:00:07Z",
+    "ml_home": 3.9,
+    "ml_away": 1.28,
+    "spread_line": 8.5,
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.87
+   },
+   "consensus": {
+    "home_win_prob": 0.266,
+    "pred_margin": -8.0,
+    "pred_total": 216.3,
+    "agreement": 1.0,
+    "n_models": 7,
+    "fav": "SAS",
+    "fav_zh": "馬刺",
+    "fav_en": "Spurs",
+    "fav_prob": 0.734
+   },
+   "models": [
+    {
+     "name": "GPT",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.24,
+     "pred_margin": -9.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's elite point differential, road performance, defensive matchup, and stronger available lineup outweigh Charlotte's recent five-game winning streak. The Hornets' strong recent form and the Spurs' missing rotation players give Charlotte upset potential, but SAS remains the objectively likelier winner.",
+     "reasoning_zh": "聖安東尼奧在得失分差、客場表現、防守對位與可用陣容強度上都占優，足以壓過夏洛特近期的五連勝氣勢。黃蜂近況出色，加上馬刺缺少 De'Aaron Fox 與 Keldon Johnson，仍具爆冷機會，但客隊仍是較可能獲勝的一方。",
+     "odds": 1.28,
+     "result": "WON",
+     "pnl": 28.0
+    },
+    {
+     "name": "Claude",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.26,
+     "pred_margin": -7.0,
+     "pred_total": 215.0,
+     "confidence": "med",
+     "reasoning": "San Antonio has the better season-long profile, an outstanding road record and a last-10 matchup edge of about 3 points per 100 possessions, with Wembanyama anchoring an elite defense. Charlotte's 9-1 surge, home court and Fox's absence should keep it closer than the season differentials imply, so the Spurs are favored to win but the Hornets have a reasonable chance to stay within 9.",
+     "reasoning_zh": "馬刺整季表現明顯較佳，客場戰績出色，近10場對位數據每百回合約有3分優勢，且有Wembanyama坐鎮頂級防線。不過黃蜂近10場9勝1敗、擁有主場優勢，加上Fox缺陣，比分差距應會小於整季得失分差所顯示的幅度，因此看好馬刺勝出，但黃蜂有不錯的機會將分差控制在9分以內。",
+     "odds": 1.28,
+     "result": "WON",
+     "pnl": 28.0
+    },
+    {
+     "name": "Gemini",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.24,
+     "pred_margin": -10.0,
+     "pred_total": 218.0,
+     "confidence": "high",
+     "reasoning": "Despite Charlotte's impressive 9-1 run in their last 10 games, they face a buzzsaw in San Antonio, who boasts a 16-2 road record and a league-best +10.7 point differential. The Spurs' elite defense, anchored by Victor Wembanyama, should be able to stifle the Hornets, especially with Coby White sidelined for Charlotte. San Antonio's depth and top-tier talent will likely overpower the Hornets to secure a comfortable road victory.",
+     "reasoning_zh": "儘管黃蜂在過去10場比賽中打出9勝1負的佳績，但他們將面對的是客場戰績高達16勝2負、場均淨勝分聯盟第一（+10.7）的馬刺。在文班亞馬（Victor Wembanyama）坐鎮下，馬刺的頂級防守預計能有效壓制缺少主力後衛懷特（Coby White）的黃蜂。憑藉更深厚的陣容與天賦優勢，馬刺有望在客場輕鬆取勝並延續連勝。",
+     "odds": 1.28,
+     "result": "WON",
+     "pnl": 28.0
+    },
+    {
+     "name": "DeepSeek",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.24,
+     "pred_margin": -9.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's superior record, point differential, and lineup strength outweigh Charlotte's recent hot streak. The Spurs are 16-2 on the road and have a stronger net rating, while the Hornets are missing key players like Coby White. Expect a competitive game but SAS should pull away.",
+     "reasoning_zh": "聖安東尼奧馬刺隊的戰績、得失分差和陣容強度都優於夏洛特黃蜂隊，即使黃蜂近期五連勝，但主場僅9勝9敗，且缺少Coby White等主力。馬刺客場16勝2敗，整體實力較強，預期能贏下比賽。",
+     "odds": 1.28,
+     "result": "WON",
+     "pnl": 28.0
+    },
+    {
+     "name": "Kimi",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.37,
+     "pred_margin": -3.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's elite road defense and stronger starting five project a tight win, but Charlotte's identical injury load, equal rest, and red-hot 9-1 run featuring a 116.7 offensive rating compress the margin to a single-digit contest.",
+     "reasoning_zh": "聖安東尼奧的頂級客場防守與更強的先發陣容預示著一場險勝，但夏洛特對等的傷病負擔、相同休息天數，以及附帶116.7進攻效率的9勝1負火燙氣勢，將勝負差距壓縮在個位數。",
+     "odds": 1.28,
+     "result": "WON",
+     "pnl": 28.0
+    },
+    {
+     "name": "Grok",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.27,
+     "pred_margin": -9.0,
+     "pred_total": 217.0,
+     "confidence": "med",
+     "reasoning": "San Antonio’s elite net rating, 16-2 road record, and stronger available lineup outweigh Charlotte’s home court and five-game win streak. Absences are similar in minutes and rest is even, so the Spurs remain clear favorites by about nine points.",
+     "reasoning_zh": "馬刺淨效率、客場16勝2敗與較強的可用先發，仍優於黃蜂的主場與五連勝。雙方缺陣分鐘數接近且都休息兩天，預期馬刺以約九分之差取勝。",
+     "odds": 1.28,
+     "result": "WON",
+     "pnl": 28.0
+    },
+    {
+     "name": "GLM",
+     "pick": "SAS",
+     "pick_zh": "馬刺",
+     "pick_en": "Spurs",
+     "home_win_prob": 0.24,
+     "pred_margin": -9.0,
+     "pred_total": 213.0,
+     "confidence": "med",
+     "reasoning": "San Antonio's massive season-long quality gap (29-6, +10.7 net, 16-2 road) and Wembanyama-led elite defense outweigh Charlotte's 5-game home surge; injuries are roughly even in minutes, but SAS's projected lineup retains full strength while CHA downgrades without Coby White. Expect the Spurs to win by around 9 in a moderate-paced game.",
+     "reasoning_zh": "馬刺本季戰績 29 勝 6 敗、淨勝分 +10.7、客場 16 勝 2 敗，整體實力明顯優於黃蜂，加上溫班亞瑪（Wembanyama）攻守兩端的宰制力與近 10 場頂級防守（DRTG 102.3），足以壓過黃蜂的主場 5 連勝氣勢；兩隊傷停分鐘數相當，但馬刺預計先發戰力不減，黃蜂則少了 Coby White。預期馬刺以約 9 分之差、中低節奏的比賽中取勝。",
+     "odds": 1.28,
+     "result": "WON",
+     "pnl": 28.0
+    }
+   ],
+   "recs": [],
+   "hits": "7/7"
+  },
   {
    "game_id": "2026-12-30_HOU@GSW",
    "game_date": "2026-12-30",
