@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:36:09-07:00",
+ "generated_at": "2026-12-31T19:00:06-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -22,45 +22,45 @@
  "wallet": [
   {
    "model": "Claude",
-   "bets": 377,
-   "wins": 254,
-   "pnl": -673.0
+   "bets": 378,
+   "wins": 255,
+   "pnl": -622.0
   },
   {
    "model": "GPT",
-   "bets": 382,
-   "wins": 256,
-   "pnl": -707.0
+   "bets": 383,
+   "wins": 257,
+   "pnl": -656.0
   },
   {
    "model": "DeepSeek",
-   "bets": 371,
-   "wins": 247,
-   "pnl": -754.0
+   "bets": 372,
+   "wins": 248,
+   "pnl": -703.0
   },
   {
    "model": "Gemini",
-   "bets": 381,
-   "wins": 253,
-   "pnl": -1099.0
+   "bets": 382,
+   "wins": 254,
+   "pnl": -1048.0
   },
   {
    "model": "GLM",
-   "bets": 381,
-   "wins": 249,
-   "pnl": -1492.0
+   "bets": 382,
+   "wins": 250,
+   "pnl": -1441.0
   },
   {
    "model": "Grok",
-   "bets": 381,
-   "wins": 247,
-   "pnl": -1520.0
+   "bets": 382,
+   "wins": 248,
+   "pnl": -1469.0
   },
   {
    "model": "Kimi",
-   "bets": 381,
-   "wins": 242,
-   "pnl": -1837.0
+   "bets": 382,
+   "wins": 243,
+   "pnl": -1786.0
   }
  ],
  "wallet_history": {
@@ -183,7 +183,7 @@
     -1068.0,
     -797.0,
     -692.0,
-    -673.0
+    -622.0
    ],
    "DeepSeek": [
     61.0,
@@ -243,7 +243,7 @@
     -1349.0,
     -878.0,
     -773.0,
-    -754.0
+    -703.0
    ],
    "GLM": [
     46.0,
@@ -303,7 +303,7 @@
     -1941.0,
     -1616.0,
     -1511.0,
-    -1492.0
+    -1441.0
    ],
    "GPT": [
     61.0,
@@ -363,7 +363,7 @@
     -1102.0,
     -831.0,
     -726.0,
-    -707.0
+    -656.0
    ],
    "Gemini": [
     61.0,
@@ -423,7 +423,7 @@
     -1289.0,
     -1223.0,
     -1118.0,
-    -1099.0
+    -1048.0
    ],
    "Grok": [
     61.0,
@@ -483,7 +483,7 @@
     -1564.0,
     -1644.0,
     -1539.0,
-    -1520.0
+    -1469.0
    ],
    "Kimi": [
     61.0,
@@ -543,7 +543,7 @@
     -1952.0,
     -1827.0,
     -1856.0,
-    -1837.0
+    -1786.0
    ]
   }
  },
@@ -562,8 +562,8 @@
    "away_name": "Los Angeles Lakers",
    "home_en": "Pelicans",
    "away_en": "Lakers",
-   "home_score": 28,
-   "away_score": 32,
+   "home_score": 49,
+   "away_score": 55,
    "odds": {
     "n_books": 9,
     "fetched_at": "2027-01-01T00:35:03Z",
@@ -722,8 +722,8 @@
    "away_name": "Miami Heat",
    "home_en": "Thunder",
    "away_en": "Heat",
-   "home_score": 23,
-   "away_score": 22,
+   "home_score": 45,
+   "away_score": 41,
    "odds": {
     "n_books": 9,
     "fetched_at": "2027-01-01T00:35:03Z",
@@ -1213,8 +1213,8 @@
      "reasoning": "Brooklyn holds clear advantages in season performance, recent efficiency, lineup strength, and player availability. Sacramento's home court has provided little benefit, so the Nets are projected to win by roughly eight points.",
      "reasoning_zh": "布魯克林在本季整體表現、近期攻防效率、先發強度與球員可用性方面均占優勢。沙加緬度本季主場優勢有限，因此預估籃網可贏約8分。",
      "odds": 1.51,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 51.0
     },
     {
      "name": "Claude",
@@ -1228,8 +1228,8 @@
      "reasoning": "Brooklyn has the clearly better point differential, stronger recent efficiency and fewer rotation absences, while Sacramento is 2-16 at home and on a five-game skid. Home court and Brooklyn's own weak form (4-6 last 10, two straight losses) keep this from being a lopsided call, with the projected margin close to the market spread.",
      "reasoning_zh": "籃網的淨勝分明顯較佳，近況攻守效率較好，輪替球員缺陣也較少，而國王主場僅2勝16敗且正陷入五連敗。不過國王有主場優勢，加上籃網本身狀態也不佳（近10場4勝6敗、目前二連敗），因此並非一面倒的對決，預測分差與市場讓分相近。",
      "odds": 1.51,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 51.0
     },
     {
      "name": "Gemini",
@@ -1243,8 +1243,8 @@
      "reasoning": "The Kings are struggling immensely this season with a 4-27 record and a league-worst point differential, compounded by the absence of De'Andre Hunter. The Nets, while not spectacular, have been much more competitive and hold a significant matchup advantage against Sacramento's porous defense.",
      "reasoning_zh": "國王本季表現極度掙扎，戰績僅4勝27敗且淨勝分墊底，加上主力側翼杭特（De'Andre Hunter）缺陣更是雪上加霜。籃網雖然戰績平平，但競爭力明顯較佳，面對國王破洞百出的防守將握有顯著優勢。",
      "odds": 1.51,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 51.0
     },
     {
      "name": "DeepSeek",
@@ -1258,8 +1258,8 @@
      "reasoning": "Brooklyn's superior efficiency and Sacramento's severe injury losses outweigh Sacramento's home-court advantage. The Kings' 2-16 home record and -12.7 net differential make an upset unlikely.",
      "reasoning_zh": "布魯克林整體效率較佳，且沙加緬度主場 2 勝 16 敗、多名輪替球員缺陣，抵銷了主場優勢。國王淨勝分 -12.7、近況差，看好籃網客場獲勝。",
      "odds": 1.51,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 51.0
     },
     {
      "name": "Kimi",
@@ -1273,8 +1273,8 @@
      "reasoning": "Brooklyn holds clear advantages in health, net rating, and lineup quality against a Sacramento team that is 4-27 with the worst home record in the league and on a five-game losing streak. All quantitative modules favor the Nets by meaningful margins, pointing to a road victory.",
      "reasoning_zh": "布魯克林在健康狀況、淨評分與陣容品質上明顯佔優，而沙加緬度僅4勝27敗、主場戰績聯盟最差且正處於五連敗。各項量化模型皆顯著看好籃網，預期客場勝出。",
      "odds": 1.51,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 51.0
     },
     {
      "name": "Grok",
@@ -1288,8 +1288,8 @@
      "reasoning": "Sacramento’s record, home futility, and heavier injury load outweigh any home-court bump, while both teams are equally rested. Brooklyn’s better net rating and the -8.4 per-100 matchup edge point to a modest road win rather than a toss-up.",
      "reasoning_zh": "國王戰績、主場2勝16敗與更重的傷兵負擔，抵銷了主場優勢，且雙方休息天數相同。籃網淨效率較佳，對位每百回合約落後8.4分，較合理的結果是客隊小勝，而非五五波。",
      "odds": 1.51,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 51.0
     },
     {
      "name": "GLM",
@@ -1303,12 +1303,12 @@
      "reasoning": "All three quantitative modules favor Brooklyn: Sacramento's injury load (-62 mpg, including 34-mpg De'Andre Hunter) is far heavier, the per-100 matchup edge is -8.4 for the Kings, and Sacramento is a 2-16 home team on a five-game skid. Home court and equal rest are the only edges for SAC, which is insufficient against a modestly better Nets road side; projected margin ~6 points for BKN.",
      "reasoning_zh": "三項量化模組皆指向籃網：國王傷兵嚴重（缺陣約62分鐘，含場均34分鐘的Hunter），每百回合對位淨值落後8.4分，且國王主場僅2勝16敗並處於五連敗。主場優勢與雙方休息天數相同是國王僅有的利多，不足以扭轉局面，預估籃網贏約6分。",
      "odds": 1.51,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 51.0
     }
    ],
    "recs": [],
-   "hits": null
+   "hits": "7/7"
   },
   {
    "game_id": "2026-12-31_DEN@MIN",
