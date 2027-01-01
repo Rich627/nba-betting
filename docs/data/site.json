@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:00:07-07:00",
+ "generated_at": "2027-01-01T08:00:08-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -564,7 +564,15 @@
    "away_en": "Spurs",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2027-01-01T15:00:08Z",
+    "ml_home": 6.15,
+    "ml_away": 1.14,
+    "spread_line": 12.5,
+    "spread_home_odds": 1.95,
+    "spread_away_odds": 1.88
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -586,7 +594,15 @@
    "away_en": "Magic",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2027-01-01T15:00:08Z",
+    "ml_home": 1.38,
+    "ml_away": 3.18,
+    "spread_line": -7.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.88
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -608,7 +624,15 @@
    "away_en": "Clippers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2027-01-01T15:00:08Z",
+    "ml_home": 1.29,
+    "ml_away": 3.77,
+    "spread_line": -9.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.89
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -630,7 +654,15 @@
    "away_en": "76ers",
    "home_score": null,
    "away_score": null,
-   "odds": null,
+   "odds": {
+    "n_books": 9,
+    "fetched_at": "2027-01-01T15:00:08Z",
+    "ml_home": 5.81,
+    "ml_away": 1.15,
+    "spread_line": 12.5,
+    "spread_home_odds": 1.93,
+    "spread_away_odds": 1.88
+   },
    "consensus": null,
    "models": [],
    "recs": [],
@@ -653,13 +685,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 6,
-    "fetched_at": "2027-01-01T01:35:05Z",
-    "ml_home": 1.08,
-    "ml_away": 8.3,
-    "spread_line": -16.5,
-    "spread_home_odds": 1.91,
-    "spread_away_odds": 1.91
+    "n_books": 9,
+    "fetched_at": "2027-01-01T15:00:08Z",
+    "ml_home": 1.13,
+    "ml_away": 6.49,
+    "spread_line": -13.5,
+    "spread_home_odds": 1.88,
+    "spread_away_odds": 1.93
    },
    "consensus": null,
    "models": [],
@@ -683,13 +715,13 @@
    "home_score": null,
    "away_score": null,
    "odds": {
-    "n_books": 6,
-    "fetched_at": "2027-01-01T01:35:05Z",
-    "ml_home": 3.2,
-    "ml_away": 1.35,
-    "spread_line": 7.5,
-    "spread_home_odds": 1.89,
-    "spread_away_odds": 1.94
+    "n_books": 9,
+    "fetched_at": "2027-01-01T15:00:08Z",
+    "ml_home": 3.8,
+    "ml_away": 1.29,
+    "spread_line": 8.5,
+    "spread_home_odds": 1.91,
+    "spread_away_odds": 1.91
    },
    "consensus": null,
    "models": [],
