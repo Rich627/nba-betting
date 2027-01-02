@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:05:43-07:00",
+ "generated_at": "2027-01-01T19:00:08-07:00",
  "timezone": "America/Phoenix",
  "season": "2026-27",
  "models": [
@@ -16,51 +16,51 @@
   "n_predicted_games": 393,
   "n_recs": 79,
   "recs_won": 37,
-  "recs_graded": 77,
-  "recs_pnl": -541.0
+  "recs_graded": 78,
+  "recs_pnl": -641.0
  },
  "wallet": [
   {
    "model": "Claude",
-   "bets": 381,
-   "wins": 258,
-   "pnl": -431.0
+   "bets": 382,
+   "wins": 259,
+   "pnl": -414.0
   },
   {
    "model": "GPT",
-   "bets": 386,
-   "wins": 260,
-   "pnl": -465.0
+   "bets": 387,
+   "wins": 261,
+   "pnl": -448.0
   },
   {
    "model": "DeepSeek",
-   "bets": 375,
-   "wins": 251,
-   "pnl": -512.0
+   "bets": 376,
+   "wins": 252,
+   "pnl": -495.0
   },
   {
    "model": "Gemini",
-   "bets": 385,
-   "wins": 256,
-   "pnl": -1057.0
+   "bets": 386,
+   "wins": 257,
+   "pnl": -1040.0
   },
   {
    "model": "GLM",
-   "bets": 385,
-   "wins": 253,
-   "pnl": -1250.0
+   "bets": 386,
+   "wins": 254,
+   "pnl": -1233.0
   },
   {
    "model": "Grok",
-   "bets": 385,
-   "wins": 251,
-   "pnl": -1278.0
+   "bets": 386,
+   "wins": 252,
+   "pnl": -1261.0
   },
   {
    "model": "Kimi",
-   "bets": 385,
-   "wins": 246,
-   "pnl": -1595.0
+   "bets": 386,
+   "wins": 247,
+   "pnl": -1578.0
   }
  ],
  "wallet_history": {
@@ -185,7 +185,7 @@
     -797.0,
     -692.0,
     -431.0,
-    -431.0
+    -414.0
    ],
    "DeepSeek": [
     61.0,
@@ -246,7 +246,7 @@
     -878.0,
     -773.0,
     -512.0,
-    -512.0
+    -495.0
    ],
    "GLM": [
     46.0,
@@ -307,7 +307,7 @@
     -1616.0,
     -1511.0,
     -1250.0,
-    -1250.0
+    -1233.0
    ],
    "GPT": [
     61.0,
@@ -368,7 +368,7 @@
     -831.0,
     -726.0,
     -465.0,
-    -465.0
+    -448.0
    ],
    "Gemini": [
     61.0,
@@ -429,7 +429,7 @@
     -1223.0,
     -1118.0,
     -1057.0,
-    -1057.0
+    -1040.0
    ],
    "Grok": [
     61.0,
@@ -490,7 +490,7 @@
     -1644.0,
     -1539.0,
     -1278.0,
-    -1278.0
+    -1261.0
    ],
    "Kimi": [
     61.0,
@@ -551,7 +551,7 @@
     -1827.0,
     -1856.0,
     -1595.0,
-    -1595.0
+    -1578.0
    ]
   }
  },
@@ -570,8 +570,8 @@
    "away_name": "Orlando Magic",
    "home_en": "Pistons",
    "away_en": "Magic",
-   "home_score": 34,
-   "away_score": 20,
+   "home_score": 67,
+   "away_score": 57,
    "odds": {
     "n_books": 9,
     "fetched_at": "2027-01-02T00:35:04Z",
@@ -716,8 +716,8 @@
    "away_name": "Los Angeles Clippers",
    "home_en": "Raptors",
    "away_en": "Clippers",
-   "home_score": 31,
-   "away_score": 21,
+   "home_score": 73,
+   "away_score": 51,
    "odds": {
     "n_books": 9,
     "fetched_at": "2027-01-02T00:35:04Z",
@@ -851,7 +851,7 @@
   {
    "game_id": "2027-01-01_PHI@MIL",
    "game_date": "2027-01-01",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2027-01-02T01:00:00Z",
    "tw": "1/1(五) 18:00",
    "home": "MIL",
@@ -862,8 +862,8 @@
    "away_name": "Philadelphia 76ers",
    "home_en": "Bucks",
    "away_en": "76ers",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 34,
+   "away_score": 43,
    "odds": {
     "n_books": 9,
     "fetched_at": "2027-01-02T01:05:03Z",
@@ -997,7 +997,7 @@
   {
    "game_id": "2027-01-01_DAL@HOU",
    "game_date": "2027-01-01",
-   "status": "scheduled",
+   "status": "live",
    "commence_time": "2027-01-02T01:30:00Z",
    "tw": "1/1(五) 18:30",
    "home": "HOU",
@@ -1008,8 +1008,8 @@
    "away_name": "Dallas Mavericks",
    "home_en": "Rockets",
    "away_en": "Mavericks",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 18,
+   "away_score": 22,
    "odds": {
     "n_books": 9,
     "fetched_at": "2027-01-02T01:05:03Z",
@@ -1619,8 +1619,8 @@
      "reasoning": "San Antonio's superior record, road performance, recent form, and defensive matchup make it the more likely winner. Washington's rest advantage and San Antonio's multiple rotation absences should keep the game closer than the teams' full-season profiles suggest.",
      "reasoning_zh": "聖安東尼奧在戰績、客場表現、近期狀態與防守對位上都明顯占優，因此勝率較高。不過華盛頓擁有休息優勢，加上馬刺多名輪替球員缺陣，預期分差會比兩隊完整賽季數據所顯示的更小。",
      "odds": 1.17,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 17.0
     },
     {
      "name": "Claude",
@@ -1634,8 +1634,8 @@
      "reasoning": "San Antonio's depleted backcourt and wing rotation plus the back-to-back create real upset risk and should trim the margin. Even so, Wembanyama, an elite defense and a much stronger season profile should be enough against a short-handed Wizards team that appears to have lost Anthony Davis.",
      "reasoning_zh": "馬刺後場與側翼輪替大量缺陣，加上背靠背出賽，確實增加爆冷風險，也可能縮小分差。不過馬刺有 Wembanyama 坐鎮、防守頂尖，整季表現也遠勝對手，面對同樣人手不足、且看來已送走 Anthony Davis 的巫師，仍應能贏球。",
      "odds": 1.17,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 17.0
     },
     {
      "name": "Gemini",
@@ -1649,8 +1649,8 @@
      "reasoning": "The Spurs are on the second night of a back-to-back and are missing over 110 minutes of regular rotation production due to rest and injuries. The Wizards have a clear rest advantage at home, which should help them keep the game relatively competitive. However, San Antonio's elite defense anchored by Victor Wembanyama and their overall superior system should still be enough to secure the victory.",
      "reasoning_zh": "馬刺處於背靠背的第二場，且因輪休和傷病缺少了超過110分鐘的常規輪替戰力（包含卡斯爾和福克斯等人）。巫師在主場擁有明顯的體能與休息優勢，這將有助於他們咬緊比分。然而，馬刺由文班亞馬領軍的頂級防守以及整體更佳的戰術體系，預計仍足以讓他們拿下勝利。",
      "odds": 1.17,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 17.0
     },
     {
      "name": "DeepSeek",
@@ -1664,8 +1664,8 @@
      "reasoning": "Despite heavy Spurs absences and a road back-to-back, San Antonio's per-100 profile and Wembanyama edge should be enough to beat a short-handed Wizards team, but the margin is likely closer than the market spread.",
      "reasoning_zh": "儘管馬刺多名主力缺陣且背靠背客場，但馬刺的每百回合攻防與溫班亞瑪仍占優，應足以擊敗同樣缺兵少將的巫師，但勝分可能比盤口更接近。",
      "odds": 1.17,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 17.0
     },
     {
      "name": "Kimi",
@@ -1679,8 +1679,8 @@
      "reasoning": "Despite playing on a back-to-back and missing key rotation players, San Antonio's elite net rating, defensive efficiency, and road record provide too large a cushion for Washington's rest advantage to overcome, resulting in a double-digit Spurs win.",
      "reasoning_zh": "儘管聖安東尼奧馬刺面臨背靠背賽程且多名輪替球員缺陣，但球隊頂級的淨效率值、防守效率與客場戰績仍遠勝華盛頓巫師的體能優勢，預計馬刺將在客場以兩位數分差獲勝。",
      "odds": 1.17,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 17.0
     },
     {
      "name": "Grok",
@@ -1694,8 +1694,8 @@
      "reasoning": "San Antonio is still the side to win: the rating gap, 17-2 road record, and Wembanyama outweigh a 12-22 Wizards team that is also short-handed. Missing about 113 minutes on a back-to-back should shrink the margin and pull win probability below the market price.",
      "reasoning_zh": "馬刺仍較可能取勝，淨效率差距、客場17勝2敗與文班亞馬足以壓過同樣殘陣的12勝22敗巫師。不過背靠背且缺少約113分鐘輪替，會把分差與勝率都壓到低於盤口。",
      "odds": 1.17,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 17.0
     },
     {
      "name": "GLM",
@@ -1709,8 +1709,8 @@
      "reasoning": "San Antonio remains the clear pick given Wembanyama and a 30-6 elite system (17-2 on the road, W7), but the road back-to-back plus roughly 113 missing minutes (Fox, Castle, Keldon Johnson, Champagnie) shrinks their margin well below the market's 12 points. Washington's rest, home court and available stars (Davis, Young, Sarr) keep it competitive, but their 12-22 form and depleted depth likely fall short.",
      "reasoning_zh": "馬刺雖是客場背靠背，且缺少 Fox、Castle、Keldon Johnson、Champagnie 約113分鐘的輪替戰力，讓分優勢明顯縮水至遠低於盤口的12分，但 Wembanyama 與30勝6敗的頂級體系（客場17勝2敗、七連勝）仍足以取勝；巫師擁有主場、兩天休息與 Anthony Davis、Trae Young、Alex Sarr 可上陣的優勢，能咬住比數，但12勝22敗的近況與殘缺的陣容深度恐仍不足以翻盤。",
      "odds": 1.17,
-     "result": null,
-     "pnl": null
+     "result": "WON",
+     "pnl": 17.0
     }
    ],
    "recs": [
@@ -1724,11 +1724,11 @@
      "edge": null,
      "confidence": "med",
      "why": "共識分差 -8.9 vs 盤口 +12（差 3.1 分）",
-     "result": null,
-     "pnl": null
+     "result": "LOST",
+     "pnl": -100.0
     }
    ],
-   "hits": null
+   "hits": "7/7"
   },
   {
    "game_id": "2026-12-31_NYK@PHX",
